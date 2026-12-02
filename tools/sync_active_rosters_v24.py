@@ -166,7 +166,7 @@ def roster_entry(player,team,league,season):
     position=player.get("position") or {}
     if isinstance(position,str):position={"name":position}
     links=player.get("links") or []
-    card=next((link.get("href") for link in links if "playercard" in (link.get("rel") or []) and str(link.get("href","")).startswith("https://www.espn.com")),None)
+    card=next((link.get("href") for link in links if "playercard" in (link.get("rel") or []) and str(link.get("href","")).startswith("https://www.espn.com/")),None)
     jersey=valid_jersey(player.get("jersey"))
     height,weight=physical_measurements(player)
     return {
