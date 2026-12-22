@@ -4,7 +4,10 @@ const $=id=>document.getElementById(id);
 function hash(s){let n=2166136261;for(let i=0;i<s.length;i++)n=Math.imul(n^s.charCodeAt(i),16777619);return n>>>0;}
 function daily(date){
  if(!/^\d{4}-\d\d-\d\d$/.test(date))throw Error('Invalid date');
- const pool=opts.athletes.filter(x=>!x.edition_of&&!x.source_roster&&['Basketball','American Football','Baseball','Ice Hockey'].includes(x.sport));
+ // Only what every visitor has: no characters made or imported on this device, and no team snapshot, which
+ // changes daily and may not have loaded.
+ const local=x=>x.source_roster||x.collection_tags?.some(t=>t==='CUSTOM'||t==='ACTIVE_LEAGUES_V24');
+ const pool=opts.athletes.filter(x=>!x.edition_of&&!local(x)&&['Basketball','American Football','Baseball','Ice Hockey'].includes(x.sport));
  const ids=pool.map(x=>x.id).sort((a,b)=>hash(date+'|'+a)-hash(date+'|'+b)||a.localeCompare(b)).slice(0,12);
  return {date,ids,seed:hash('LL-DAY-'+date)%2147483647,arena:['WILDERNESS','CITY','RUINS','FROZEN'][hash(date)%4]};
 }

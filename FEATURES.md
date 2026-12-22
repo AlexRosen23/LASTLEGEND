@@ -122,7 +122,7 @@ Data flow: draft -> `Simulation.run()` computes the whole match (every event plu
 - **Terrain-aware routing** (V22): seeded routing around map obstacles (no physics collision). `ui/pathfinding-v22.js`
 - **Intents and tendencies**: heal, rest, approach, evade, observe or negotiate, weighted by five fictional tendencies.
 - **Alliances, ambushes, betrayals, traps** appear as recorded events.
-- **Optional rivalry AI** (V26) *(off by default)*: opponents remember encounters and adjust targeting. `ui/rival-ai-v26.js`, `tests/test_future_v30.cjs`
+- **Optional rivalry AI** (V26), on unless you untick it: opponents remember encounters and adjust targeting. `ui/rival-ai-v26.js`, `tests/test_future_v30.cjs`
 - **Event ledger**: every state change goes through `emit()`; `snapshot()` stores positions, HP, stamina, alliances and supplies each tick.
 
 ### Characters and abilities
@@ -155,10 +155,10 @@ Data flow: draft -> `Simulation.run()` computes the whole match (every event plu
 
 ### Sharing, analysis and extras (all device-local)
 
-- **Seeded challenge links** (V15): 2 to 12 ids plus seed, map and mode; loads the draft from the link. `ui/challenges-v15.js`
+- **Seeded challenge links** (V15): 2 to 12 ids plus seed, map and mode; loads the draft from the link. *(Merged, not live)*: waits for current team players to load, carries the rivalry AI setting, says on the page whether the link was copied, and refuses characters that exist only on your device. `ui/challenges-v15.js`
 - **Win-share lab** (V16): 16 seeded trials for 2 to 12 contestants; counts wins, mean placement and mean eliminations. Never changes the current match. `ui/analytics-v16.js`
 - **Tournaments** (V23): single elimination with 4, 8, 16, 32 or 64 unique athletes, results by round. `ui/tournaments-v23.js`
-- **Daily Draw** (V24): a UTC-day seed, 12 legends and arena, the same for everyone on this roster version; no ranking. `ui/daily-v24.js`
+- **Daily Draw** (V24): a UTC-day seed, 12 legends and arena, the same for everyone on this roster version; no ranking. *(Merged, not live)*: draws only from built-in athletes, because custom ones and the team snapshot differ between visitors. `ui/daily-v24.js`
 - **Replay bookmarks** (V25): bookmark frames, jump to key events. `ui/replay-v25.js`
 - **Character creator** (V27): up to 20 original fictional characters, template ratings, 4 sports, 5 specializations, stored in `localStorage`. `ui/creator-v27.js`
 - **JSON export** (V28) of local history and creator data. `ui/data-v28.js`
