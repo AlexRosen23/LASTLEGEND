@@ -10,3 +10,16 @@ assert(html.includes('advancedAI:!!document.getElementById'));
 assert(html.includes('this.rivalries=new Map()'));
 assert(html.includes('id="victory-home"'));
 console.log('V18–V30: module syntax, boot references, AI opt-in and V17 continuity passed');
+
+
+// 2026-12-21: the daily draw is the same for everyone, so it uses only what every visitor has.
+{
+ const base=Array.from({length:40},(_,i)=>({id:'base-'+i,sport:'Basketball',edition_of:null}));
+ const load=athletes=>{const window={};vm.runInNewContext(fs.readFileSync(path.join(root,'ui/daily-v24.js'),'utf8'),{window,opts:{athletes},document:{addEventListener(){},getElementById:()=>null}});return window.LastLegendDaily;};
+ const custom=Array.from({length:20},(_,i)=>({id:'custom-mine-'+i,sport:'Basketball',edition_of:null,verification_status:'CUSTOM',collection_tags:['CUSTOM']}));
+ const active=Array.from({length:400},(_,i)=>({id:'active-nba-'+i,sport:'Basketball',edition_of:null,collection_tags:['ACTIVE_LEAGUES_V24','ACTIVE_NBA_V24']}));
+ const expected=JSON.stringify(load(base).daily('2026-12-21'));
+ assert.equal(JSON.stringify(load([...base,...custom]).daily('2026-12-21')),expected,'own custom characters change nothing');
+ assert.equal(JSON.stringify(load([...base,...active]).daily('2026-12-21')),expected,'the roster snapshot changes nothing');
+ console.log('V24: the daily draw is the same with and without custom characters or the roster snapshot');
+}
