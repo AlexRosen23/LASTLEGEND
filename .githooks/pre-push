@@ -16,14 +16,26 @@ while read -r local_ref local_sha remote_ref remote_sha; do
     exit 1
   fi
   [ "$local_sha" = "$zero" ] && continue   # branch deletion: nothing to scan
+  # A remote tip this clone does not have (pushed from elsewhere, then force-pushed over without a fetch) cannot
+  # start a range: git log fails and gitleaks still exits 0. Treat it like a new branch.
+  git cat-file -e "$remote_sha^{commit}" 2>/dev/null || remote_sha=$zero
   if [ "$remote_sha" = "$zero" ]; then
     range="$local_sha --not --remotes=$remote"
   else
     range="$remote_sha..$local_sha"
   fi
-  if ! "$GITLEAKS" git --redact --no-banner --log-level warn --log-opts="$range" .; then
+  output=$("$GITLEAKS" git --redact --no-banner --no-color --log-level warn --log-opts="$range" . 2>&1)
+  status=$?
+  [ -n "$output" ] && printf '%s\n' "$output" >&2
+  if [ "$status" != 0 ]; then
     echo "pre-push: possible secret in the commits being pushed (values redacted above). Push blocked." >&2
     exit 1
   fi
+  # gitleaks exits 0 when the git log it reads fails, and only logs an ERR line: an incomplete scan is not a pass.
+  case "$output" in
+    *" ERR "*)
+      echo "pre-push: the gitleaks scan hit an error (above), so the commits were not fully scanned. Push blocked." >&2
+      exit 1 ;;
+  esac
 done
 exit 0

@@ -49,11 +49,11 @@ class TestHooksInARepo(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
-    def run_pre_push(self, remote_ref, env_extra=None):
+    def run_pre_push(self, remote_ref, env_extra=None, local_sha=ZERO, remote_sha=ZERO):
         env = {**os.environ, "PATH": os.environ.get("PATH", "") + os.pathsep + str(pathlib.Path(GITLEAKS).parent)}
         env.pop("ALLOW_MAIN_PUSH", None)
         env.update(env_extra or {})
-        line = f"refs/heads/work {ZERO} {remote_ref} {ZERO}\n"
+        line = f"refs/heads/work {local_sha} {remote_ref} {remote_sha}\n"
         return subprocess.run(["sh", str(self.repo / ".githooks" / "pre-push"), "origin"], input=line,
                               capture_output=True, text=True, cwd=self.repo, env=env)
 
@@ -83,6 +83,40 @@ class TestHooksInARepo(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertNotIn(fake, result.stdout + result.stderr)
         self.assertNotEqual(git(self.repo, "rev-parse", "-q", "--verify", "HEAD", check=False).returncode, 0)
+
+    def commit_unhooked(self, name, text):
+        """Commit without running pre-commit, so pre-push is the only guard under test. Returns the new sha."""
+        (self.repo / name).write_text(text)
+        git(self.repo, "add", "-A")
+        git(self.repo, "-c", "core.hooksPath=/dev/null", "commit", "-q", "-m", name)
+        return git(self.repo, "rev-parse", "HEAD").stdout.strip()
+
+    # A tip the remote has and this clone does not.
+    UNKNOWN_TIP = "1" * 40
+
+    @unittest.skipUnless(HAVE_GITLEAKS, "gitleaks not installed")
+    def test_pre_push_scans_when_the_remote_tip_is_unknown(self):
+        fake = "ghp_" + "Zx9Qw3Er7Ty1Ui5Op8As2Df6Gh4Jk0Lz3Xc7"  # 36 after the prefix, so the GitHub rule matches by itself
+        head = self.commit_unhooked("config.js", f'const token = "{fake}";\n')
+        result = self.run_pre_push("refs/heads/feature", local_sha=head, remote_sha=self.UNKNOWN_TIP)
+        self.assertNotEqual(result.returncode, 0, result.stderr)
+        self.assertIn("possible secret", result.stderr)
+        self.assertNotIn(fake, result.stdout + result.stderr)
+
+    @unittest.skipUnless(HAVE_GITLEAKS, "gitleaks not installed")
+    def test_pre_push_allows_a_clean_push_over_an_unknown_tip(self):
+        head = self.commit_unhooked("notes.txt", "hello\n")
+        result = self.run_pre_push("refs/heads/feature", local_sha=head, remote_sha=self.UNKNOWN_TIP)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    @unittest.skipUnless(HAVE_GITLEAKS, "gitleaks not installed")
+    def test_pre_push_blocks_when_the_scan_errors(self):
+        head = self.commit_unhooked("notes.txt", "hello\n")
+        blob = git(self.repo, "rev-parse", "HEAD:notes.txt").stdout.strip()
+        (self.repo / ".git" / "objects" / blob[:2] / blob[2:]).unlink()  # git log -p now fails part way
+        result = self.run_pre_push("refs/heads/feature", local_sha=head)
+        self.assertNotEqual(result.returncode, 0, result.stderr)
+        self.assertIn("not fully scanned", result.stderr)
 
 
 if __name__ == "__main__":
