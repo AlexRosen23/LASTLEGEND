@@ -19,9 +19,9 @@ bypass the hooks with `--no-verify`. A narrowly scoped false positive goes in `.
 ## Tests
 
 ```bash
-for f in tests/*.cjs; do node "$f" || echo "FAIL $f"; done   # Node feature tests
-python validate_package.py                                    # Python unit tests + 300-match smoke batch
-python -m unittest tests.test_git_hooks                       # the secret guard itself
+scripts/test          # Node feature tests + validate_package.py (browser tests included; needs requirements-dev.txt)
+scripts/test --fast   # Node feature tests + Python unit tests, no Playwright needed
 ```
 
-See "Testing and CI" in the README for the browser tests.
+`scripts/test --fast` is the gate verify-pr runs. CI (`gameplay-regressions.yml`) runs the browser tests on every
+pull request. See "Testing and CI" in the README for details.
