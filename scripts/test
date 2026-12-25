@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Repo test gate (used by people and by verify-pr).
+#   scripts/test          Node feature tests + validate_package.py (all Python unit tests, the browser
+#                         tests included, + the 300-match smoke batch). Needs requirements-dev.txt.
+#   scripts/test --fast   Node feature tests + the Python unit tests without tests/test_browser_*.py
+#                         (no Playwright needed). CI runs the browser tests on every pull request.
+set -uo pipefail
+cd "$(dirname "$0")/.."
+PY=${PYTHON:-python3}
+fast=0; [ "${1:-}" = "--fast" ] && fast=1
+
+fail=0; n=0
+for f in tests/*.cjs; do
+  n=$((n+1))
+  if ! node "$f" >/dev/null 2>&1; then echo "FAIL node $f"; fail=$((fail+1)); fi
+done
+echo "node: $((n-fail)) of $n passed"
+
+if [ "$fast" = 1 ]; then
+  "$PY" - <<'PYEOF' || fail=$((fail+1))
+import pathlib, sys, unittest
+loader = unittest.TestLoader()
+suite = unittest.TestSuite()
+for path in sorted(pathlib.Path("tests").glob("test_*.py")):
+    if path.name.startswith("test_browser_"):
+        continue
+    suite.addTests(loader.loadTestsFromName("tests." + path.stem))
+result = unittest.TextTestRunner(verbosity=1).run(suite)
+sys.exit(0 if result.wasSuccessful() else 1)
+PYEOF
+else
+  "$PY" validate_package.py >/dev/null || { echo "FAIL validate_package.py"; fail=$((fail+1)); }
+fi
+
+[ "$fail" = 0 ] && echo "scripts/test: all passed" || { echo "scripts/test: $fail failure(s)"; exit 1; }
