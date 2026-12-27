@@ -3,11 +3,11 @@
   "rating_version": "prototype_v0.1",
   "athletes": [
     {
-      "id": "cassius-veyner",
-      "display_name": "Cassius Veyner",
+      "id": "lebron-james",
+      "display_name": "LeBron James",
       "sport": "Basketball",
       "appearance": {
-        "edition_label": "Zephyrs 2015-16",
+        "edition_label": "Cavaliers 2015-16",
         "outfit_type": "basketball_jersey",
         "display_number": "23",
         "number_kind": "jersey_or_race",
@@ -55,11 +55,11 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "dario-brackster",
-      "display_name": "Dario Brackster",
+      "id": "michael-jordan",
+      "display_name": "Michael Jordan",
       "sport": "Basketball",
       "appearance": {
-        "edition_label": "Plainsmen 1995-96",
+        "edition_label": "Bulls 1995-96",
         "outfit_type": "basketball_jersey",
         "display_number": "23",
         "number_kind": "jersey_or_race",
@@ -107,11 +107,11 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "odessa-sablemore",
-      "display_name": "Odessa Sablemore",
+      "id": "kobe-bryant",
+      "display_name": "Kobe Bryant",
       "sport": "Basketball",
       "appearance": {
-        "edition_label": "Emberhawks 2007-08",
+        "edition_label": "Lakers 2007-08",
         "outfit_type": "basketball_jersey",
         "display_number": "24",
         "number_kind": "jersey_or_race",
@@ -159,11 +159,11 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "jensen-corrstead",
-      "display_name": "Jensen Corrstead",
+      "id": "tom-brady",
+      "display_name": "Tom Brady",
       "sport": "American Football",
       "appearance": {
-        "edition_label": "Egrets 2007",
+        "edition_label": "Patriots 2007",
         "outfit_type": "football_pads_jersey",
         "display_number": "12",
         "number_kind": "jersey_or_race",
@@ -211,11 +211,11 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "merritt-branmont",
-      "display_name": "Merritt Branmont",
+      "id": "tyreek-hill",
+      "display_name": "Tyreek Hill",
       "sport": "American Football",
       "appearance": {
-        "edition_label": "Crossbows 2023",
+        "edition_label": "Dolphins 2023",
         "outfit_type": "football_pads_jersey",
         "display_number": "10",
         "number_kind": "jersey_or_race",
@@ -263,11 +263,11 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "kieran-lommont",
-      "display_name": "Kieran Lommont",
+      "id": "lionel-messi",
+      "display_name": "Lionel Messi",
       "sport": "Association Football",
       "appearance": {
-        "edition_label": "Pinecliff Wanderers 2011-12",
+        "edition_label": "Barcelona 2011-12",
         "outfit_type": "soccer_kit",
         "display_number": "10",
         "number_kind": "jersey_or_race",
@@ -315,8 +315,8 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "avalon-quenmere",
-      "display_name": "Avalon Quenmere",
+      "id": "usain-bolt",
+      "display_name": "Usain Bolt",
       "sport": "Track & Field",
       "appearance": {
         "edition_label": "Jamaica sprint singlet",
@@ -367,8 +367,8 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "tobiah-thorning",
-      "display_name": "Tobiah Thorning",
+      "id": "mike-tyson",
+      "display_name": "Mike Tyson",
       "sport": "Boxing & MMA",
       "appearance": {
         "edition_label": "Boxing trunks",
@@ -419,8 +419,8 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "sloane-caling",
-      "display_name": "Sloane Caling",
+      "id": "muhammad-ali",
+      "display_name": "Muhammad Ali",
       "sport": "Boxing & MMA",
       "appearance": {
         "edition_label": "Boxing trunks",
@@ -471,8 +471,8 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "elric-ingleden",
-      "display_name": "Elric Ingleden",
+      "id": "michael-phelps",
+      "display_name": "Michael Phelps",
       "sport": "Swimming",
       "appearance": {
         "edition_label": "USA swim kit",
@@ -523,8 +523,8 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "calla-inglemore",
-      "display_name": "Calla Inglemore",
+      "id": "serena-williams",
+      "display_name": "Serena Williams",
       "sport": "Tennis",
       "appearance": {
         "edition_label": "Tennis kit",
@@ -575,8 +575,8 @@
       "note": "ILLUSTRATIVE GAME RATINGS ONLY. Not empirically established. Number is draft pending appearance source review."
     },
     {
-      "id": "bayo-hollinline",
-      "display_name": "Bayo Hollinline",
+      "id": "simone-biles",
+      "display_name": "Simone Biles",
       "sport": "Gymnastics",
       "appearance": {
         "edition_label": "Gymnastics leotard",

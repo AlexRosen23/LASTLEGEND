@@ -58,13 +58,13 @@ Tile has biome, traversal cost, cover, sightline, elevation, water depth, temper
 A believable map has a connected main traversable network, safe spawn separation, escape routes, varied risks, and no inescapable pockets except deliberately signaled hazards. Supply scarcity may introduce competition, but every competitor should have plausible initial choices.
 
 ## Dynamic story
-Each engine event is an immutable object with tick, actors, locations, intentions, attempted actions, check inputs, chosen outcomes and state deltas. Narrative templates render from this ledger only. Example: "Quenmere sees Odessa near the eastern cache. Quenmere breaks away. Odessa keeps the supplies." The writer MUST NOT add unsupported violence, relationships, motives, gear, movements or eliminations.
+Each engine event is an immutable object with tick, actors, locations, intentions, attempted actions, check inputs, chosen outcomes and state deltas. Narrative templates render from this ledger only. Example: "Bolt sees Kobe near the eastern cache. Bolt breaks away. Kobe keeps the supplies." The writer MUST NOT add unsupported violence, relationships, motives, gear, movements or eliminations.
 
 Narrative priority: critical elimination > multi-actor encounter > alliance shift > injury > hazard > major supplies > movement > ambient. Rate-limit low-value lines; preserve all in replay. Story scenes and map location are synced by event ID.
 
 ## Uniform / number truth rules
-- HBL/HBLW, GFL, soccer, DBL, FHL, cricket and motorsport often support distinctive jersey/race numbers, **but the number may change by era/team**. Pick a documented *appearance edition*; never call one number universally correct across career.
-- Running race bibs and swimming lane labels are **event-specific**, not athlete-owned permanent numbers. Do not fabricate #1 for Quenmere or Ingleden.
+- NBA/WNBA, NFL, soccer, MLB, NHL, cricket and motorsport often support distinctive jersey/race numbers, **but the number may change by era/team**. Pick a documented *appearance edition*; never call one number universally correct across career.
+- Running race bibs and swimming lane labels are **event-specific**, not athlete-owned permanent numbers. Do not fabricate #1 for Bolt or Phelps.
 - Boxing, MMA, tennis, golf, gymnastics, judo, wrestling and many other sports do **not** use a permanent player number on the primary uniform. Render sport-correct apparel **without a made-up jersey number**. Every character still gets readable name label.
 - Historical affiliation logos and licensed likenesses are optional and must pass a separate rights review before commercial distribution. Generic sport silhouettes/unbranded uniform colors are safe provisional assets from a production standpoint, subject to legal review.
 - Exact display number is only shown when appearance_verification=VERIFIED; otherwise omit number and show a small "kit pending verification" admin flag, not a made-up numeral.

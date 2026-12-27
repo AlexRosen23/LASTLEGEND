@@ -10,7 +10,7 @@ function init(){
  const home=$('site-home');if(home&&!$('v30-options')){
  const x=read();apply(x);
  const box=document.createElement('section');box.id='v30-options';box.className='ll-future-panel';
- box.innerHTML='<div class="site-eyebrow">VERSION 30 / RELEASE CANDIDATE</div><h3>YOUR VIEWING SETTINGS</h3><p>Adjust Last Legend for your screen. Every HBL, GFL, DBL and FHL player and club is fictional and generated; authenticated online features remain separate work.</p><div class="v30-options"><label><input id="v30-contrast" type="checkbox"> HIGH-CONTRAST TEXT</label><label><input id="v30-still" type="checkbox"> REDUCE ARENA MOTION</label></div><p>Want to test every mode? Start a seeded challenge, open a character dossier, run the tournament bracket, create a fictional legend, and finish a battle to try Back to Home.</p>';
+ box.innerHTML='<div class="site-eyebrow">VERSION 30 / RELEASE CANDIDATE</div><h3>YOUR VIEWING SETTINGS</h3><p>Adjust Last Legend for your screen. Current NBA, NFL, MLB and NHL players are loaded from ESPN-reported rosters; official certification and authenticated online features remain separate work.</p><div class="v30-options"><label><input id="v30-contrast" type="checkbox"> HIGH-CONTRAST TEXT</label><label><input id="v30-still" type="checkbox"> REDUCE ARENA MOTION</label></div><p>Want to test every mode? Start a seeded challenge, open a character dossier, run the tournament bracket, create a fictional legend, and finish a battle to try Back to Home.</p>';
  home.appendChild(box);$('v30-contrast').checked=x.contrast;$('v30-still').checked=x.still;
  for(const [id,field] of [['v30-contrast','contrast'],['v30-still','still']])$(id).addEventListener('change',e=>apply({...read(),[field]:e.target.checked}));
  }

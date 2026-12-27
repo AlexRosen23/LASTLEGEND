@@ -6,10 +6,10 @@ The public `gh-pages/data/active_rosters_v24.json` feed was captured at `2026-10
 
 | League | Franchises | Unique ESPN-listed players | Roster memberships |
 | --- | ---: | ---: | ---: |
-| HBL | 30 | 517 | 517 |
-| GFL | 32 | 2,557 | 2,557 |
-| DBL | 30 | 1,119 | 1,119 |
-| FHL | 32 | 850 | 850 |
+| NBA | 30 | 517 | 517 |
+| NFL | 32 | 2,557 | 2,557 |
+| MLB | 30 | 1,119 | 1,119 |
+| NHL | 32 | 850 | 850 |
 | **Total** | **124** | **5,043** | **5,043** |
 
 Audited fields: `teamCount`, `playerCount`, all 124 team IDs/names, `rosterCount` per team, player IDs, unique membership/team, status, position, team code, source-date metadata. All 124 source team counts match recorded memberships.
@@ -23,7 +23,7 @@ Audited fields: `teamCount`, `playerCount`, all 124 team IDs/names, `rosterCount
 
 ## Scope limitations — do not overclaim
 
-- **Not official league eligibility verification.** ESPN's current reported team rosters can lag trades, call-ups and moves. No independent HBL/GFL/DBL/FHL official daily registration reconciliation has yet been completed.
+- **Not official league eligibility verification.** ESPN's current reported team rosters can lag trades, call-ups and moves. No independent NBA/NFL/MLB/NHL official daily registration reconciliation has yet been completed.
 - The feed may exclude certain practice-squad, minor-league, unsigned, contract-only, or otherwise affiliated athletes depending on ESPN's published roster definitions. All 124 teams being represented does **not** prove every eligible player is present.
 - Only one active-season game entry is generated per ESPN player ID, using that person's preferred active membership; previously implemented historical/career editions remain separate.
 - Jersey numbers, physical appearance, abilities, ratings and behavior require individual review where the product needs biographical accuracy. All generated ratings and personality/game behavior are fictional balance estimates.

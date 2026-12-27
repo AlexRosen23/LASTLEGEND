@@ -8,7 +8,7 @@ LAST LEGEND is a free browser game. Athletes, team mascots and other characters 
 - **Status:** Working and public, live on GitHub Pages · **Version:** the feature modules are named V2 to V30 · **`main`:** `297d283` (2026-11-15)
 - **Last updated:** 2026-11-15, written from the code, README, docs and tests.
 
-> **All characters are fictional.** Every athlete, mascot, club and league is generated (v31, `tools/fictional_cast.py`). Any resemblance to real people, teams or leagues is coincidental. Not affiliated with any league, team, school or athlete.
+> **Fictional game data.** The roster uses real names, but every rating, personality trait, ability and encounter is game design, not a claim about a real person. Mascot and character depictions are provisional interpretations, not licensed likenesses. The project is not affiliated with any league, team or athlete.
 
 **Status words** (a feature with no status word is live):
 
@@ -33,7 +33,7 @@ LAST LEGEND is a free browser game. Athletes, team mascots and other characters 
 | Tests (counted from source) | 24 Node scripts, 4 Python unit-test files (37 test functions), 9 Playwright browser tests |
 | Merged PRs | 30 merged, 1 closed (31 total, #1 to #31) |
 | CI | 3 GitHub Actions workflows (tests, daily roster sync, manual deploy) |
-| License | all rights reserved (LICENSE) |
+| License | none; all rights reserved |
 
 ## Contents
 
@@ -131,7 +131,7 @@ Data flow: draft -> `Simulation.run()` computes the whole match (every event plu
 - **Ability activations** (V19) are shown during recorded encounters. `ui/abilities-v19.js`
 - **Animated SVG characters**: styled athletes with sport uniforms and verified jersey numbers only; distinct mascot, horse, vehicle, aquatic and undead silhouettes; category-specific victory celebrations. `ui/character-renderer.js`, `ui/character-rebirth-v18.js`, `tests/test_v6.cjs` (1,203 profiles rendered when written)
 - **Jersey numbers only when sourced**; otherwise blank. `data/verified_jersey_v26.json`
-- **Sourced heights and weights** for HBL/GFL/DBL/FHL entries (V26). `tests/test_roster_physicals_v26.py`
+- **Sourced heights and weights** for NBA/NFL/MLB/NHL entries (V26). `tests/test_roster_physicals_v26.py`
 - **Historical team editions** (V22): 19 editions with ratings inherited from the base entry (not era-adjusted). `ui/eras-v22.js`
 - **Character Identity Lab**: searchable roster inspection page. `identity-lab.html`
 
@@ -164,13 +164,13 @@ Data flow: draft -> `Simulation.run()` computes the whole match (every event plu
 - **JSON export** (V28) of local history and creator data. `ui/data-v28.js`
 - **Display settings** (V30): high contrast and reduced motion *(off by default)*. `ui/polish-v30.js`
 
-### Current team rosters (HBL, GFL, DBL, FHL)
+### Current team rosters (NBA, NFL, MLB, NHL)
 
-- **Daily capture of all 124 team rosters** from ESPN's public feed, published as `data/active_rosters_v24.json` on `gh-pages`. Counts on 2026-11-09: 5,056 players (HBL 522, GFL 2,567, DBL 1,113, FHL 854). `tools/sync_active_rosters_v24.py`
-- **Fail-closed sync**: refuses a capture with a missing team or suspicious count; DBL off-season rule (at least 15 per club, at most 4 short clubs, league median at least 26). #23
+- **Daily capture of all 124 team rosters** from ESPN's public feed, published as `data/active_rosters_v24.json` on `gh-pages`. Counts on 2026-11-09: 5,056 players (NBA 522, NFL 2,567, MLB 1,113, NHL 854). `tools/sync_active_rosters_v24.py`
+- **Fail-closed sync**: refuses a capture with a missing team or suspicious count; MLB off-season rule (at least 15 per club, at most 4 short clubs, league median at least 26). #23
 - **Browser re-validation**: schema, per-team counts, duplicates, floors; installs all players at once or none; stale warning after 48 hours. `ui/active-rosters-v24.js`
 - **Snapshot gate in CI**: each new snapshot also passes the browser's validator before publishing. `tools/check_roster_snapshot_v24.cjs`
-- Published as fictional players on fictional clubs: only club sizes, positions, statuses, heights and weights come from the feed (v31).
+- Labelled "ESPN-reported", not official league registration.
 
 ### Python reference engine and tools
 
@@ -196,8 +196,8 @@ Data flow: draft -> `Simulation.run()` computes the whole match (every event plu
 
 - **No backend and no tracking.** Everything runs in the visitor's browser.
 - **Stored on the device** (`localStorage`): match history, created characters (`lastlegend.custom.v27`), display settings (`lastlegend.display.v30`). Nothing is sent anywhere.
-- **Fictional cast:** generated names, clubs, leagues, looks and jersey numbers; ratings are game design.
-- **Team roster shape** (sizes, positions, heights, weights) comes from ESPN's public feed; identities are generated.
+- **Fictional ratings** for real names; jersey numbers only with a recorded source; unreviewed appearances are labelled deterministic cartoon styling.
+- **Team rosters** come from ESPN's public feed and carry its attribution.
 - No secrets; `.gitleaks.toml` has one scoped allowlist for a racehorse's id that looked like a key.
 
 ## 7. Tests and evidence
@@ -238,12 +238,12 @@ Recorded results (from the README):
 | 2026-11-11 | #31 | Docs: all 24 node scripts listed, V8/V11 planning docs marked historical |
 | 2026-11-10 | #30 | Roster counters, browser validator gate in the roster sync, CI Playwright pin |
 | 2026-11-10 | #29 | Manual `main` to `gh-pages` deploy workflow and `docs/DEPLOY.md` |
-| 2026-11-10 | #28 | Browser validator accepts DBL off-season rosters (live rosters restored) |
+| 2026-11-10 | #28 | Browser validator accepts MLB off-season rosters (live rosters restored) |
 | 2026-11-10 | #27 | Full README write-up |
 | 2026-11-09 | #26 | `validate_package.py` passes from a clean checkout |
 | 2026-11-07 | #25 | Professional README |
 | 2026-11-04 | #24 | Scoped gitleaks allowlist for one false positive |
-| 2026-11-04 | #23 | Season-aware DBL roster guard in the sync |
+| 2026-11-04 | #23 | Season-aware MLB roster guard in the sync |
 | 2026-10-26 | #22 | Remove a stale v3 rules test |
 | 2026-10-23 | #21 | Integrate V18 to V30 features without losing V24 to V26 fixes |
 | 2026-10-23 | #20 | Fix live replay title and action text behind players |

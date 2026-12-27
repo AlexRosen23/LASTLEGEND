@@ -32,16 +32,15 @@ for(const entry of athletes){
  assert(!svg.includes('undefined'),entry.id+' has undefined literal');
 }
 const by=id=>opts.profiles.get(id);
-// v31: no curated real-person looks or numbers.
-assert.equal(legacyLook(by('cassius-veyner')).number,by('cassius-veyner').number);
-assert.equal(legacyLook(by('elric-dalcombe')).number,by('elric-dalcombe').number);
-assert(figure(by('cassius-veyner'),{large:true}).includes('<svg'));
-assert(figure(by('elric-dalcombe'),{large:true}).includes('<svg'));
-for(const [id,feature] of [['midnight-lantern','ll-leg-a'],['quillon-hollinman','ll-wheel'],['hopper-the-otter','ll-tail'],['hagen-garston','ll-undead']]){
+assert.equal(legacyLook(by('lebron-james')).number,23);
+assert.equal(legacyLook(by('trey-mcbride')).number,85);
+assert(figure(by('lebron-james'),{large:true}).includes('23'));
+assert(figure(by('trey-mcbride'),{large:true}).includes('85'));
+for(const [id,feature] of [['secretariat','ll-leg-a'],['lightning-mcqueen','ll-wheel'],['shamu','ll-tail'],['the-night-king','ll-undead']]){
  assert(figure(by(id),{large:true}).includes(feature),id+' missing unique anatomy');
 }
-assert.equal(context.LastLegendArt.modelOf(by('mascot-college-halbrook-sparrowhawks-gizmo-the-narwhal')),'bird');
-assert.equal(context.LastLegendArt.modelOf(by('mascot-college-crestview-sirens-flint-the-moose')),'feline');
+assert.equal(context.LastLegendArt.modelOf(by('mascot-college-florida-atlantic-owls-owlsley-the-owl')),'bird');
+assert.equal(context.LastLegendArt.modelOf(by('mascot-college-memphis-tigers-pouncer')),'feline');
 for(const size of [2,12,24,100]){
  const ids=athletes.slice(0,size).map(a=>a.id);
  const match=new Sim(ids,athletes,perks,{seed:20261023,arena:'WILDERNESS'}).run();opts.match=match;
@@ -55,9 +54,9 @@ for(const size of [2,12,24,100]){
  assert(markup.includes('FINAL HEALTH'));
  assert(markup.includes('AFFILIATION'));
 }
-const featured=['cassius-veyner','elric-dalcombe','midnight-lantern','quillon-hollinman','hopper-the-otter','hagen-garston'];
+const featured=['lebron-james','trey-mcbride','secretariat','lightning-mcqueen','shamu','the-night-king'];
 const mixed=new Sim(featured,athletes,perks,{seed:20261023,arena:'WILDERNESS'}).run();opts.match=mixed;
 context.renderMap(mixed.frames.at(-1));
 assert(document.getElementById('map').added.includes('ll-map-creature'),'nonhuman symbols must appear on arena map');
-assert(figure(by('midnight-lantern'),{victory:true}).includes('ll-victory'));
+assert(figure(by('secretariat'),{victory:true}).includes('ll-victory'));
 console.log('V6 PASS: 1203 rendered profiles, distinct nonhuman silhouettes, victory, live leaderboard, map overlays, match sizes 2/12/24/100');

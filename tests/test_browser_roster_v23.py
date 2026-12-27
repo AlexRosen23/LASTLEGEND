@@ -25,27 +25,27 @@ def run():
     assert page.locator('#collection-filter option[value="EXPANSION_V23"]').count()==1
     page.goto(url+"#/legends",wait_until="domcontentloaded",timeout=60000)
     page.wait_for_function("LastLegendWebsite.shell.route==='legends'")
-    page.locator("#site-legend-search").fill("Dorian Trestead")
-    assert page.locator('[data-site-profile="v23-dorian-trestead"]').count()==1
-    page.locator('[data-site-profile="v23-dorian-trestead"] .v11-show-stats').click()
+    page.locator("#site-legend-search").fill("Yao Ming")
+    assert page.locator('[data-site-profile="v23-yao-ming"]').count()==1
+    page.locator('[data-site-profile="v23-yao-ming"] .v11-show-stats').click()
     assert page.locator("#site-profile-dialog").evaluate("(el)=>el.open")
     assert page.locator("#site-profile-body .v11-stat-group .v11-stat").count()==20
     assert page.locator("#site-profile-body .v11-ability").count()>=3
-    page.locator('#site-profile-body [data-site-draft="v23-dorian-trestead"]').click()
+    page.locator('#site-profile-body [data-site-draft="v23-yao-ming"]').click()
     page.wait_for_function("LastLegendWebsite.shell.route==='play'")
-    assert page.evaluate("opts.selected.length===1 && opts.selected[0]==='v23-dorian-trestead'")
+    assert page.evaluate("opts.selected.length===1 && opts.selected[0]==='v23-yao-ming'")
     page.locator('#collection-filter').select_option('EXPANSION_V23')
-    page.locator('#search').fill("Mateo Calston")
-    assert page.locator('[data-athlete="v23-mateo-calston"]').count()==1
-    page.locator('[data-athlete="v23-mateo-calston"] [data-draft-add]').click()
-    assert page.evaluate("opts.selected.length===2 && opts.selected[1]==='v23-mateo-calston'")
+    page.locator('#search').fill("Sue Bird")
+    assert page.locator('[data-athlete="v23-sue-bird"]').count()==1
+    page.locator('[data-athlete="v23-sue-bird"] [data-draft-add]').click()
+    assert page.evaluate("opts.selected.length===2 && opts.selected[1]==='v23-sue-bird'")
     page.locator('#search').fill('')
     page.locator('#demo').click()
-    assert page.evaluate("opts.selected.length===12 && opts.selected[0]==='v23-dorian-trestead'")
+    assert page.evaluate("opts.selected.length===12 && opts.selected[0]==='v23-yao-ming'")
     page.locator('#start').click()
     page.locator('#battle-view:not(.hidden)').wait_for(timeout=60000)
     page.locator('#play').click()
-    assert page.evaluate("opts.match.roster.includes('v23-dorian-trestead') && opts.match.roster.includes('v23-mateo-calston')")
+    assert page.evaluate("opts.match.roster.includes('v23-yao-ming') && opts.match.roster.includes('v23-sue-bird')")
     assert page.locator('#map').is_visible()
     page.locator('#timeline').evaluate("(e)=>{e.value=e.max;e.dispatchEvent(new Event('input',{bubbles:true}));}")
     assert page.locator('#champion-banner').is_visible()

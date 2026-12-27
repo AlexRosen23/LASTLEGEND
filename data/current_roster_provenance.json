@@ -1,608 +1,608 @@
 {
   "as_of": "2026-10-23",
-  "nba_source": "",
-  "nfl_source": "",
+  "nba_source": "https://www.nba.com/news/2026-27-international-players-opening-night",
+  "nfl_source": "https://www.profootballnetwork.com/nfl-hq/depth-charts",
   "nba_names": [
-    "Wren Beling",
-    "Teodor Dalson",
-    "Anson Rosvale",
-    "Eira Lomridge",
-    "Emeka Ulmsby",
-    "Nash Sableford",
-    "Soren Kirkmore",
-    "Greer Ulmlow",
-    "Brennan Grimlow",
-    "Florian Ivesner",
-    "Nash Lindline",
-    "Obi Nevthorpe",
-    "Malcolm Kelett",
-    "Tamsin Dalson",
-    "Griffin Corrbrook",
-    "Declan Vanceford",
-    "Ardell Morby",
-    "Landry Rosham",
-    "Juno Selmont",
-    "Nico Cressmore",
-    "Greer Drathorpe",
-    "Aldric Lomline",
-    "Ambrose Selby",
-    "Ines Nevfield",
-    "Jonah Dalton",
-    "Cassius Veyvale",
-    "Galen Penson",
-    "Farah Oakden",
-    "Dashiell Sablener",
-    "Esme Rosbrook",
-    "Emeric Belden",
-    "Leander Ulmwell",
-    "Eamon Lindmere",
-    "Neve Veyfield",
-    "Lio Oakcroft",
-    "Lio Ashsby",
-    "Farah Duner",
-    "Zeke Cressholt",
-    "Quinn Jasham",
-    "Liora Wescroft",
-    "Ilan Vancefield",
-    "Ivo Rookley",
-    "Tobiah Orlwood",
-    "Lucan Dalstead",
-    "Xiomara Dunwick",
-    "Pascal Fenmore",
-    "Juno Rookridge",
-    "Cerys Dunham",
-    "Kasimir Garmont",
-    "Tomas Veysby",
-    "Tomas Veyman",
-    "Lark Draston",
-    "Dario Corrow",
-    "Kestrel Falthorpe",
-    "Paloma Kelner",
-    "Rhett Morbrook",
-    "Graham Corrsby",
-    "Nash Mormore",
-    "Lucan Galeham",
-    "Haru Galemont",
-    "Callum Yardale",
-    "Auden Marsby",
-    "Elric Corrson",
-    "Jun Oakvale",
-    "Adaeze Nevden",
-    "Malcolm Oaklow",
-    "Mateo Kelvale",
-    "Landry Brackett",
-    "Ambrose Oakbrook",
-    "Imara Branvale",
-    "Roarke Prydale",
-    "Nash Linder",
-    "Tristan Treby",
-    "Ines Hartvale",
-    "Lio Marridge",
-    "Gideon Jaston",
-    "Soren Fenham",
-    "Callum Roscroft",
-    "Graham Thornett",
-    "Neve Norley",
-    "Joaquin Yarthorpe",
-    "Ezra Yarhurst",
-    "Linus Lomley",
-    "Oriel Caldale",
-    "Wren Jorfield",
-    "Eira Garing",
-    "Ivo Jaswell",
-    "Quinn Lomham",
-    "Avalon Kirkwick",
-    "Vaughn Radwick",
-    "Talia Uxman",
-    "Ezra Trener",
-    "Emeka Sablehurst",
-    "Linus Freystead",
-    "Roarke Ivescombe",
-    "Neve Radhurst",
-    "Landry Wickholt",
-    "Ugo Calman",
-    "Lorcan Stanton",
-    "Emmett Nevner"
+    "Alperen Sengun",
+    "Jamal Murray",
+    "Pascal Siakam",
+    "Bennedict Mathurin",
+    "Andrew Wiggins",
+    "Lauri Markkanen",
+    "Rudy Gobert",
+    "Franz Wagner",
+    "Kristaps Porziņģis",
+    "Domantas Sabonis",
+    "Deni Avdija",
+    "OG Anunoby",
+    "Josh Giddey",
+    "RJ Barrett",
+    "Ivica Zubac",
+    "Jonathan Kuminga",
+    "Dyson Daniels",
+    "Zach Edey",
+    "Alex Sarr",
+    "VJ Edgecombe",
+    "Jusuf Nurkić",
+    "Luguentz Dort",
+    "Andrew Nembhard",
+    "Nickeil Alexander-Walker",
+    "Shaedon Sharpe",
+    "Deandre Ayton",
+    "Buddy Hield",
+    "Ben Simmons",
+    "Dillon Brooks",
+    "Trey Lyles",
+    "Clint Capela",
+    "Isaiah Hartenstein",
+    "Goga Bitadze",
+    "Rui Hachimura",
+    "Bogdan Bogdanović",
+    "Nikola Jović",
+    "Santi Aldama",
+    "Al Horford",
+    "Nick Richards",
+    "Tyrese Proctor",
+    "Jock Landale",
+    "Johnny Furphy",
+    "Rocco Zikarsky",
+    "Josh Green",
+    "Jakob Poeltl",
+    "Ajay Mitchell",
+    "Toumani Camara",
+    "Gui Santos",
+    "Yves Missi",
+    "Leonard Miller",
+    "Ryan Nembhard",
+    "Olivier-Maxence Prosper",
+    "Will Riley",
+    "Yang Hansen",
+    "Mario Hezonja",
+    "Karlo Matković",
+    "Vít Krejčí",
+    "Oscar Tshiebwe",
+    "David Jones Garcia",
+    "Henri Veesaar",
+    "Nolan Traoré",
+    "Moussa Diabaté",
+    "Tidjane Salaün",
+    "Noa Essengue",
+    "Zaccharie Risacher",
+    "Ousmane Dieng",
+    "Joan Beringer",
+    "Pacôme Dadiet",
+    "Mohamed Diawara",
+    "Noah Penda",
+    "Rayan Rupert",
+    "Sidy Cissoko",
+    "Maxime Raynaud",
+    "Bilal Coulibaly",
+    "Sandro Mamukelashvili",
+    "Moritz Wagner",
+    "Dennis Schröder",
+    "Hannes Steinbach",
+    "Tristan da Silva",
+    "Ariel Hukporti",
+    "Moussa Cissé",
+    "Ben Saraf",
+    "Simone Fontecchio",
+    "Kasparas Jakučionis",
+    "Karim López",
+    "Nikola Vučević",
+    "Tristan Enaruna",
+    "Malevy Leons",
+    "Quinten Post",
+    "Steven Adams",
+    "Ugonna Onyenso",
+    "Charles Bassey",
+    "Adem Bona",
+    "Precious Achiuwa",
+    "Josh Okogie",
+    "Felix Okpara",
+    "Neemias Queta",
+    "Egor Dёmin",
+    "Vladislav Goldin",
+    "Mouhamed Gueye"
   ],
   "nfl_players": [
     {
-      "name": "Galen Trecroft",
-      "team": "Cartographers",
+      "name": "Jacoby Brissett",
+      "team": "Cardinals",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Yara Lindthorpe",
-      "team": "Scouts",
+      "name": "Michael Penix Jr.",
+      "team": "Falcons",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Vaughn Jasson",
-      "team": "Foxhounds",
+      "name": "Tyler Huntley",
+      "team": "Ravens",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Bram Eskmore",
-      "team": "Nighthawks",
+      "name": "Bryce Young",
+      "team": "Panthers",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Tavish Fenlow",
-      "team": "Pioneers",
+      "name": "Caleb Williams",
+      "team": "Bears",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Paulo Freyford",
-      "team": "Jackrabbits",
+      "name": "Deshaun Watson",
+      "team": "Browns",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Kofi Pryston",
-      "team": "Magpies",
+      "name": "Dak Prescott",
+      "team": "Cowboys",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Bayo Marwick",
-      "team": "Scorpions",
+      "name": "Bo Nix",
+      "team": "Broncos",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Lark Morley",
-      "team": "Bowmen",
+      "name": "Jared Goff",
+      "team": "Lions",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Emeric Woldevale",
-      "team": "Quicksilver",
+      "name": "Jordan Love",
+      "team": "Packers",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Yuki Eskman",
-      "team": "Surveyors",
+      "name": "C.J. Stroud",
+      "team": "Texans",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Kieran Wescroft",
-      "team": "Windjammers",
+      "name": "Daniel Jones",
+      "team": "Colts",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Lachlan Selfield",
-      "team": "Woodsmen",
+      "name": "Trevor Lawrence",
+      "team": "Jaguars",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Nico Vanceridge",
-      "team": "Banshees",
+      "name": "Kirk Cousins",
+      "team": "Raiders",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Ilan Thornridge",
-      "team": "Paladins",
+      "name": "Justin Herbert",
+      "team": "Chargers",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Easton Lomham",
-      "team": "Corsairs",
+      "name": "Matthew Stafford",
+      "team": "Rams",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Dalia Everner",
-      "team": "Crossbows",
+      "name": "Malik Willis",
+      "team": "Dolphins",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Lucan Lomdale",
-      "team": "Minotaurs",
+      "name": "Kyler Murray",
+      "team": "Vikings",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Kofi Nevfield",
-      "team": "Egrets",
+      "name": "Drake Maye",
+      "team": "Patriots",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Eamon Quillster",
-      "team": "Outriders",
+      "name": "Tyler Shough",
+      "team": "Saints",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Wade Evering",
-      "team": "Crows",
+      "name": "J.J. McCarthy",
+      "team": "Giants",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Una Talsby",
-      "team": "Asteroids",
+      "name": "Geno Smith",
+      "team": "Jets",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Adaeze Freymont",
-      "team": "Vultures",
+      "name": "Tanner McKee",
+      "team": "Eagles",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Bastian Mormont",
-      "team": "Salamanders",
+      "name": "Sam Darnold",
+      "team": "Seahawks",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Wilder Ivesmont",
-      "team": "Kingfishers",
+      "name": "Jalon Daniels",
+      "team": "Buccaneers",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Kai Morsby",
-      "team": "Coyotes",
+      "name": "Cam Ward",
+      "team": "Titans",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Ugo Norby",
-      "team": "Kites",
+      "name": "Jayden Daniels",
+      "team": "Commanders",
       "position_archetype": "quarterback"
     },
     {
-      "name": "Ren Callow",
-      "team": "Cartographers",
+      "name": "Tyler Allgeier",
+      "team": "Cardinals",
       "position_archetype": "running_back"
     },
     {
-      "name": "Zane Hollinman",
-      "team": "Scouts",
+      "name": "Bijan Robinson",
+      "team": "Falcons",
       "position_archetype": "running_back"
     },
     {
-      "name": "Lyra Norford",
-      "team": "Northwinds",
+      "name": "James Cook III",
+      "team": "Bills",
       "position_archetype": "running_back"
     },
     {
-      "name": "Saoirse Orlfield",
-      "team": "Nighthawks",
+      "name": "Chuba Hubbard",
+      "team": "Panthers",
       "position_archetype": "running_back"
     },
     {
-      "name": "Corbin Ulmston",
-      "team": "Pioneers",
+      "name": "D'Andre Swift",
+      "team": "Bears",
       "position_archetype": "running_back"
     },
     {
-      "name": "Anson Garvale",
-      "team": "Beacons",
+      "name": "Chase Brown",
+      "team": "Bengals",
       "position_archetype": "running_back"
     },
     {
-      "name": "Cedric Rookcroft",
-      "team": "Jackrabbits",
+      "name": "Michael Burton",
+      "team": "Browns",
       "position_archetype": "running_back"
     },
     {
-      "name": "Elric Branline",
-      "team": "Magpies",
+      "name": "Javonte Williams",
+      "team": "Cowboys",
       "position_archetype": "running_back"
     },
     {
-      "name": "Stellan Ulmett",
-      "team": "Scorpions",
+      "name": "J.K. Dobbins",
+      "team": "Broncos",
       "position_archetype": "running_back"
     },
     {
-      "name": "Pascal Calmont",
-      "team": "Bowmen",
+      "name": "Jahmyr Gibbs",
+      "team": "Lions",
       "position_archetype": "running_back"
     },
     {
-      "name": "Bram Lomett",
-      "team": "Quicksilver",
+      "name": "Josh Jacobs",
+      "team": "Packers",
       "position_archetype": "running_back"
     },
     {
-      "name": "Emeric Woldecombe",
-      "team": "Surveyors",
+      "name": "Woody Marks",
+      "team": "Texans",
       "position_archetype": "running_back"
     },
     {
-      "name": "Ezra Corrton",
-      "team": "Windjammers",
+      "name": "Jonathan Taylor",
+      "team": "Colts",
       "position_archetype": "running_back"
     },
     {
-      "name": "Neve Tallow",
-      "team": "Woodsmen",
+      "name": "Bhayshul Tuten",
+      "team": "Jaguars",
       "position_archetype": "running_back"
     },
     {
-      "name": "Hadley Quenham",
-      "team": "Sphinxes",
+      "name": "Kenneth Walker III",
+      "team": "Chiefs",
       "position_archetype": "running_back"
     },
     {
-      "name": "Malcolm Woldewick",
-      "team": "Banshees",
+      "name": "Ashton Jeanty",
+      "team": "Raiders",
       "position_archetype": "running_back"
     },
     {
-      "name": "Idris Yarman",
-      "team": "Paladins",
+      "name": "Omarion Hampton",
+      "team": "Chargers",
       "position_archetype": "running_back"
     },
     {
-      "name": "Lark Grimline",
-      "team": "Corsairs",
+      "name": "Kyren Williams",
+      "team": "Rams",
       "position_archetype": "running_back"
     },
     {
-      "name": "Ambrose Mabman",
-      "team": "Crossbows",
+      "name": "Ollie Gordon II",
+      "team": "Dolphins",
       "position_archetype": "running_back"
     },
     {
-      "name": "Jarrah Talgate",
-      "team": "Minotaurs",
+      "name": "Aaron Jones Sr.",
+      "team": "Vikings",
       "position_archetype": "running_back"
     },
     {
-      "name": "Reid Pellworth",
-      "team": "Egrets",
+      "name": "Rhamondre Stevenson",
+      "team": "Patriots",
       "position_archetype": "running_back"
     },
     {
-      "name": "Thea Rosner",
-      "team": "Outriders",
+      "name": "Kendre Miller",
+      "team": "Saints",
       "position_archetype": "running_back"
     },
     {
-      "name": "Jasper Quening",
-      "team": "Crows",
+      "name": "Cam Skattebo",
+      "team": "Giants",
       "position_archetype": "running_back"
     },
     {
-      "name": "Ikaika Roswin",
-      "team": "Asteroids",
+      "name": "Braelon Allen",
+      "team": "Jets",
       "position_archetype": "running_back"
     },
     {
-      "name": "Ulric Stanston",
-      "team": "Vultures",
+      "name": "Dameon Pierce",
+      "team": "Eagles",
       "position_archetype": "running_back"
     },
     {
-      "name": "Juno Falner",
-      "team": "Warblers",
+      "name": "Jaylen Warren",
+      "team": "Steelers",
       "position_archetype": "running_back"
     },
     {
-      "name": "Soren Morham",
-      "team": "Salamanders",
+      "name": "Emanuel Wilson",
+      "team": "Seahawks",
       "position_archetype": "running_back"
     },
     {
-      "name": "Cassius Rookby",
-      "team": "Kingfishers",
+      "name": "Kenny Gainwell",
+      "team": "Buccaneers",
       "position_archetype": "running_back"
     },
     {
-      "name": "Maren Dunton",
-      "team": "Coyotes",
+      "name": "Tony Pollard",
+      "team": "Titans",
       "position_archetype": "running_back"
     },
     {
-      "name": "Emeric Eskton",
-      "team": "Kites",
+      "name": "Rachaad White",
+      "team": "Commanders",
       "position_archetype": "running_back"
     },
     {
-      "name": "Cedric Morwin",
-      "team": "Cartographers",
+      "name": "Michael Wilson",
+      "team": "Cardinals",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Merritt Selgate",
-      "team": "Scouts",
+      "name": "Drake London",
+      "team": "Falcons",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Idris Stanwin",
-      "team": "Foxhounds",
+      "name": "Zay Flowers",
+      "team": "Ravens",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Nolan Ashett",
-      "team": "Northwinds",
+      "name": "Khalil Shakir",
+      "team": "Bills",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Adaeze Veying",
-      "team": "Nighthawks",
+      "name": "Tetairoa McMillan",
+      "team": "Panthers",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Asher Garmere",
-      "team": "Pioneers",
+      "name": "Rome Odunze",
+      "team": "Bears",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Ulric Rosow",
-      "team": "Jackrabbits",
+      "name": "Jerry Jeudy",
+      "team": "Browns",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Malcolm Fendale",
-      "team": "Scorpions",
+      "name": "Courtland Sutton",
+      "team": "Broncos",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Greer Prymont",
-      "team": "Bowmen",
+      "name": "Amon-Ra St. Brown",
+      "team": "Lions",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Adaeze Aberster",
-      "team": "Quicksilver",
+      "name": "J. Michael Sturdivant",
+      "team": "Packers",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Thea Aberdale",
-      "team": "Surveyors",
+      "name": "Nico Collins",
+      "team": "Texans",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Cormac Lomwin",
-      "team": "Windjammers",
+      "name": "Josh Downs",
+      "team": "Colts",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Reid Radholt",
-      "team": "Woodsmen",
+      "name": "Parker Washington",
+      "team": "Jaguars",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Beckett Larham",
-      "team": "Sphinxes",
+      "name": "Xavier Worthy",
+      "team": "Chiefs",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Quentin Drawick",
-      "team": "Banshees",
+      "name": "Tre Tucker",
+      "team": "Raiders",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Kasimir Iveshurst",
-      "team": "Paladins",
+      "name": "Quentin Johnston",
+      "team": "Chargers",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Paloma Dalley",
-      "team": "Corsairs",
+      "name": "Konata Mumpfield",
+      "team": "Rams",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Kaia Wicksby",
-      "team": "Crossbows",
+      "name": "Malik Washington",
+      "team": "Dolphins",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Juno Orlton",
-      "team": "Outriders",
+      "name": "Chris Olave",
+      "team": "Saints",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Ivo Brackstead",
-      "team": "Crows",
+      "name": "Malik Nabers",
+      "team": "Giants",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Nico Freyhurst",
-      "team": "Asteroids",
+      "name": "Garrett Wilson",
+      "team": "Jets",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Freya Radcroft",
-      "team": "Vultures",
+      "name": "Makai Lemon",
+      "team": "Eagles",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Tavish Nevbrook",
-      "team": "Warblers",
+      "name": "DK Metcalf",
+      "team": "Steelers",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Torin Treridge",
-      "team": "Salamanders",
+      "name": "Jaxon Smith-Njigba",
+      "team": "Seahawks",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Jessa Orlvale",
-      "team": "Kingfishers",
+      "name": "Chris Godwin Jr.",
+      "team": "Buccaneers",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Bram Branline",
-      "team": "Coyotes",
+      "name": "Carnell Tate",
+      "team": "Titans",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Brielle Corrham",
-      "team": "Kites",
+      "name": "Stefon Diggs",
+      "team": "Commanders",
       "position_archetype": "wide_receiver"
     },
     {
-      "name": "Elric Dalcombe",
-      "team": "Cartographers",
+      "name": "Trey McBride",
+      "team": "Cardinals",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Landry Jasgate",
-      "team": "Scouts",
+      "name": "Kyle Pitts Sr.",
+      "team": "Falcons",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Esme Dunsby",
-      "team": "Foxhounds",
+      "name": "Mark Andrews",
+      "team": "Ravens",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Chidi Ingleham",
-      "team": "Northwinds",
+      "name": "Dalton Kincaid",
+      "team": "Bills",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Nash Talbrook",
-      "team": "Nighthawks",
+      "name": "Tommy Tremble",
+      "team": "Panthers",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Tomas Norholt",
-      "team": "Pioneers",
+      "name": "Colston Loveland",
+      "team": "Bears",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Cerys Sableham",
-      "team": "Beacons",
+      "name": "Mike Gesicki",
+      "team": "Bengals",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Jun Belson",
-      "team": "Jackrabbits",
+      "name": "Harold Fannin Jr.",
+      "team": "Browns",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Imara Marard",
-      "team": "Magpies",
+      "name": "Jake Ferguson",
+      "team": "Cowboys",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Ren Marner",
-      "team": "Scorpions",
+      "name": "Evan Engram",
+      "team": "Broncos",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Marisol Quillden",
-      "team": "Bowmen",
+      "name": "Sam LaPorta",
+      "team": "Lions",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Yuki Roscombe",
-      "team": "Quicksilver",
+      "name": "Tucker Kraft",
+      "team": "Packers",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Asher Yarster",
-      "team": "Surveyors",
+      "name": "Foster Moreau",
+      "team": "Texans",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Elric Morwick",
-      "team": "Windjammers",
+      "name": "Will Mallory",
+      "team": "Colts",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Tobiah Calstead",
-      "team": "Woodsmen",
+      "name": "Brenton Strange",
+      "team": "Jaguars",
       "position_archetype": "tight_end"
     },
     {
-      "name": "Remy Veydale",
-      "team": "Sphinxes",
+      "name": "Noah Gray",
+      "team": "Chiefs",
       "position_archetype": "tight_end"
     }
   ],
