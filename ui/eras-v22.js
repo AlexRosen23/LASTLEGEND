@@ -2,18 +2,18 @@
 (function(){
 'use strict';
 const eras=[
- ['xiomara-garmere','Glenmont Snowhawks','1994-95',32],
- ['xiomara-garmere','Greenhaven Canyoneers','2005-06',32],
- ['ren-inglevale','Brooklake Gryphons','2016-17',35],
- ['ren-inglevale','Elmmarsh Palominos','2021-22',7],
- ['ren-inglevale','Fernmouth Lumberjacks','2023-24',35],
- ['stellan-galegate','Clayhaven Athletic','2007-08',7],
- ['stellan-galegate','Redlake Harriers','2018-19',7],
- ['sawyer-corrfield','Dunmere Redwoods','1992-93',99],
- ['dario-brackster','Cedarland Wranglers','2002-03',23],
- ['ardell-uxson','Redmere Asteroids','2023',8],
- ['teodor-dracombe','Sunwood Nightjars','1996',3],
- ['evander-jasworth','Redford Sphinxes','2019',15]
+ ['shaquille-o-neal','Orlando Magic','1994-95',32],
+ ['shaquille-o-neal','Miami Heat','2005-06',32],
+ ['kevin-durant','Golden State Warriors','2016-17',35],
+ ['kevin-durant','Brooklyn Nets','2021-22',7],
+ ['kevin-durant','Phoenix Suns','2023-24',35],
+ ['cristiano-ronaldo','Manchester United','2007-08',7],
+ ['cristiano-ronaldo','Juventus','2018-19',7],
+ ['wayne-gretzky','Los Angeles Kings','1992-93',99],
+ ['michael-jordan','Washington Wizards','2002-03',23],
+ ['aaron-rodgers','New York Jets','2023',8],
+ ['alex-rodriguez','Seattle Mariners','1996',3],
+ ['patrick-mahomes','Kansas City Chiefs','2019',15]
 ];
 function install(){
  if(typeof opts==='undefined'||!opts.profiles||!opts.perks)return 0;let count=0;

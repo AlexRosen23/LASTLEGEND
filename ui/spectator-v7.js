@@ -264,24 +264,24 @@ function cancelExit(){
 /* Career editions are independent selectable fighters, with cloned EXISTING gameplay perk
    definitions. They do not overwrite the parent, manufacture ratings or alter outcomes. */
 var llEditionDefinitions=[
- {parent:'cassius-veyner',id:'cassius-veyner-heat-2013',team:'Greenhaven Canyoneers',era:'Greenhaven Canyoneers 2012-13',short:'Canyoneers',number:6,primary:'#98002e',secondary:'#f9a01b',url:''},
- {parent:'cassius-veyner',id:'cassius-veyner-lakers-2020',team:'Dunmere Emberhawks',era:'Emberhawks 2019-20',short:'Emberhawks',number:23,primary:'#552583',secondary:'#fdb927',url:''},
- {parent:'cassius-veyner',id:'cassius-veyner-sixers-2026',team:'Belholm Rangefinders',era:'Rangefinders 2026-27',short:'Rangefinders',number:23,primary:'#006bb6',secondary:'#ed174c',url:''},
- {parent:'kieran-lommont',id:'kieran-lommont-argentina-2022',team:'Argentina national team',era:'Argentina 2022',short:'Argentina',number:10,primary:'#75b7e9',secondary:'#ffffff',url:''},
- {parent:'kieran-lommont',id:'kieran-lommont-psg-2022',team:'Marshbridge City FC',era:'Marshbridge City FC 2022-23',short:'MCF',number:30,primary:'#004170',secondary:'#da291c',url:''},
- {parent:'kieran-lommont',id:'kieran-lommont-miami-2024',team:'Westpoint Town',era:'Westpoint Town 2024',short:'Westpoint Town',number:10,primary:'#f7b5cd',secondary:'#1c2023',url:''},
- {parent:'jensen-corrstead',id:'jensen-corrstead-buccaneers-2020',team:'Willowgate Kingfishers',era:'Kingfishers 2020',short:'Kingfishers',number:12,primary:'#d50a0a',secondary:'#f3f3f3',helmet:'#4a4c53',url:''}
+ {parent:'lebron-james',id:'lebron-james-heat-2013',team:'Miami Heat',era:'Miami Heat 2012-13',short:'Heat',number:6,primary:'#98002e',secondary:'#f9a01b',url:'https://www.nba.com/news/lebron-james-free-agency-sixers-2026'},
+ {parent:'lebron-james',id:'lebron-james-lakers-2020',team:'Los Angeles Lakers',era:'Lakers 2019-20',short:'Lakers',number:23,primary:'#552583',secondary:'#fdb927',url:'https://www.nba.com/news/lebron-james-free-agency-sixers-2026'},
+ {parent:'lebron-james',id:'lebron-james-sixers-2026',team:'Philadelphia 76ers',era:'76ers 2026-27',short:'76ers',number:23,primary:'#006bb6',secondary:'#ed174c',url:'https://www.nba.com/sixers/76ers-players/lebron-james'},
+ {parent:'lionel-messi',id:'lionel-messi-argentina-2022',team:'Argentina national team',era:'Argentina 2022',short:'Argentina',number:10,primary:'#75b7e9',secondary:'#ffffff',url:'https://www.fifa.com/en/articles/lionel-messi-argentina-world-cup-2022'},
+ {parent:'lionel-messi',id:'lionel-messi-psg-2022',team:'Paris Saint-Germain',era:'Paris Saint-Germain 2022-23',short:'PSG',number:30,primary:'#004170',secondary:'#da291c',url:'https://en.psg.fr/teams/first-team/content/number-30-for-leo-messi'},
+ {parent:'lionel-messi',id:'lionel-messi-miami-2024',team:'Inter Miami CF',era:'Inter Miami 2024',short:'Inter Miami',number:10,primary:'#f7b5cd',secondary:'#1c2023',url:'https://www.intermiamicf.com/news/inter-miami-cf-announces-squad-numbers-for-2024-season'},
+ {parent:'tom-brady',id:'tom-brady-buccaneers-2020',team:'Tampa Bay Buccaneers',era:'Buccaneers 2020',short:'Buccaneers',number:12,primary:'#d50a0a',secondary:'#f3f3f3',helmet:'#4a4c53',url:'https://www.buccaneers.com/team/players-roster/tom-brady/'}
 ];
 var llTeamAliases=[
- ['Belholm Rangefinders','Belholm Rangefinders'],['Rangefinders','Belholm Rangefinders'],['Rangefinders','Belholm Rangefinders'],
- ['Zephyrs','Ironmarsh Zephyrs'],['Ironmarsh','Ironmarsh Zephyrs'],['Greenhaven Canyoneers','Greenhaven Canyoneers'],['Canyoneers','Greenhaven Canyoneers'],['Emberhawks','Dunmere Emberhawks'],['Plainsmen','Elmstead Plainsmen'],
- ['Pinecliff Wanderers','FC Pinecliff Wanderers'],['Marshbridge City FC','Marshbridge City FC'],['MCF','Marshbridge City FC'],['Westpoint Town','Westpoint Town'],['Argentina','Argentina national team'],
- ['Egrets','Lakestead Egrets'],['Kingfishers','Willowgate Kingfishers'],
- ['Gryphons','Brooklake Gryphons'],['Glaciers','Marshfield Glaciers'],['Huntsmen','Redmere Huntsmen'],['Boatmen','Frostmouth Boatmen'],
- ['Smokejumpers','Frostmouth Smokejumpers'],['Frostmouth University','Frostmouth Smokejumpers'],['Sentinels','Redmere Sentinels'],['Steamers','Elmstead Steamers'],
- ['Sphinxes','Redford Sphinxes'],['Cartographers','Graniteview Cartographers'],['Pioneers','Elmstead Pioneers'],
- ['Windjammers','Graniteby Windjammers'],['Quicksilver','Lakevale Quicksilver'],['Scorpions','Saltwood Scorpions'],
- ['Salamanders','Sunwood Salamanders'],['Vultures','Belholm Vultures'],['Magpies','Stormhaven Magpies']
+ ['Philadelphia 76ers','Philadelphia 76ers'],['76ers','Philadelphia 76ers'],['Sixers','Philadelphia 76ers'],
+ ['Cavaliers','Cleveland Cavaliers'],['Cleveland','Cleveland Cavaliers'],['Miami Heat','Miami Heat'],['Heat','Miami Heat'],['Lakers','Los Angeles Lakers'],['Bulls','Chicago Bulls'],
+ ['Barcelona','FC Barcelona'],['Paris Saint-Germain','Paris Saint-Germain'],['PSG','Paris Saint-Germain'],['Inter Miami','Inter Miami CF'],['Argentina','Argentina national team'],
+ ['Patriots','New England Patriots'],['Buccaneers','Tampa Bay Buccaneers'],
+ ['Warriors','Golden State Warriors'],['Celtics','Boston Celtics'],['Knicks','New York Knicks'],['Pacers','Indiana Pacers'],
+ ['Hoosiers','Indiana Hoosiers'],['Indiana University','Indiana Hoosiers'],['Yankees','New York Yankees'],['Cubs','Chicago Cubs'],
+ ['Chiefs','Kansas City Chiefs'],['Cardinals','Arizona Cardinals'],['Bears','Chicago Bears'],
+ ['Colts','Indianapolis Colts'],['Packers','Green Bay Packers'],['Broncos','Denver Broncos'],
+ ['Seahawks','Seattle Seahawks'],['Eagles','Philadelphia Eagles'],['Cowboys','Dallas Cowboys']
 ];
 function llTeamFor(a){
  if(a.team)return String(a.team);
@@ -299,7 +299,7 @@ function llTeamFor(a){
 function installCareerEditions(){
  if(!opts.athletes||!opts.profiles||!opts.perks||!Array.isArray(opts.perks.signatures))return false;
  if(opts.athletes.some(function(a){return llEditionDefinitions.some(function(e){return e.id===a.id;});}))return true;
- var originalTeams={'cassius-veyner':'Ironmarsh Zephyrs','kieran-lommont':'FC Pinecliff Wanderers','jensen-corrstead':'Lakestead Egrets'};
+ var originalTeams={'lebron-james':'Cleveland Cavaliers','lionel-messi':'FC Barcelona','tom-brady':'New England Patriots'};
  Object.keys(originalTeams).forEach(function(id){
   var base=opts.profiles.get(id);if(!base)return;
   base.team=originalTeams[id];
