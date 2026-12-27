@@ -43,7 +43,7 @@ def fixture():
                         "teamId": team_id, "team": name, "abbr": abbr,
                         "position": position, "status": "active",
                         "jersey": str((p % 99) + 1), "heightInches": 75, "weightLbs": 225, "season": "2026",
-                        "url": f")}/player/{player_id}",
+                        "url": f"https://example.invalid/{code.lower()}/player/{player_id}",
                     }],
                 })
         data["leagues"][code] = {

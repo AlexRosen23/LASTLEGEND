@@ -104,7 +104,7 @@ class SimulationContract(unittest.TestCase):
         import re
         from xml.etree import ElementTree
         preview=(ROOT/'preview'/'index.html').read_text()
-        game=json.loads(re.search(r'<script id="replay-data" type="application/json">(.*?)</script>',preview,re.S).group(1))
+        game=json.loads(re.search(r'<script>\nconst G=(\{.*?\});let cursor=0',preview,re.S).group(1))
         self.assertIn('jarrah-thornline',game['profiles'])
         self.assertIn('tomas-jorford',game['profiles'])
         self.assertEqual(game['profiles']['jarrah-thornline']['number'],'0')

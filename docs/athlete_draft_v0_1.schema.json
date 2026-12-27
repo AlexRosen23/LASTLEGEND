@@ -1,6 +1,6 @@
 {
-  "$schema": "",
-  "$id": "",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/last-legend/athlete.schema.json",
   "title": "Last Legend Athlete Draft",
   "type": "object",
   "required": [
