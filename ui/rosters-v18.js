@@ -2,7 +2,7 @@
 (function(){
 'use strict';
 const $=id=>document.getElementById(id);
-const sports={NBA:'Basketball',NFL:'American Football',NHL:'Ice Hockey',MLB:'Baseball'};
+const sports={HBL:'Basketball',GFL:'American Football',FHL:'Ice Hockey',DBL:'Baseball'};
 const seen=new Set();
 function escape(x){return String(x==null?'':x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function valid(x){return x&&sports[x.league]&&typeof x.name==='string'&&x.name.length>=2&&x.name.length<=90&&typeof x.team==='string'&&x.team.length>=2&&x.team.length<=95&&/^\d{4}-\d\d-\d\d$/.test(String(x.snapshot_date||''))&&/^https:\/\/[a-z0-9.-]+\//i.test(String(x.source_url||''))&&typeof x.source_status==='string'&&['attributed','licensed'].includes(x.source_status);}
@@ -32,7 +32,7 @@ function importRows(rows){
 function init(){
  const shell=document.querySelector('#site-legends .site-page-head');if(!shell||$('v18-roster-import'))return;
  const box=document.createElement('div');box.id='v18-roster-import';box.className='ll-future-panel';
- box.innerHTML='<h3>BIG FOUR ROSTER IMPORT · V18</h3><p>Import an attributed JSON roster snapshot. New entries use <strong>clearly provisional, sport-based game ratings</strong> until independently authored. Current ESPN-reported league rosters are loaded separately; this importer is for additional attributed entries.</p><label class="ll-upload">CHOOSE ROSTER JSON <input type="file" id="v18-file" accept=".json,application/json"></label><small id="v18-status" role="status">Each entry needs league (NBA, NFL, NHL, MLB), name, team, snapshot_date, source_url and source_status.</small>';
+ box.innerHTML='<h3>BIG FOUR ROSTER IMPORT · V18</h3><p>Import an attributed JSON roster snapshot. New entries use <strong>clearly provisional, sport-based game ratings</strong> until independently authored. The fictional league rosters are loaded separately; this importer is for additional attributed entries.</p><label class="ll-upload">CHOOSE ROSTER JSON <input type="file" id="v18-file" accept=".json,application/json"></label><small id="v18-status" role="status">Each entry needs league (HBL, GFL, FHL, DBL), name, team, snapshot_date, source_url and source_status.</small>';
  shell.insertAdjacentElement('afterend',box);
  $('v18-file').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{
   if(f.size>1500000)throw Error('JSON exceeds 1.5 MB limit.');

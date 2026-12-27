@@ -30,9 +30,9 @@ def main():
                 assert page.locator("#ll-match-history").count()==1
                 # Dynamic two-stage filter: only show teams within selected sport.
                 page.select_option("#sport-filter","Basketball")
-                page.locator("#ll-team-filter option").filter(has_text="Philadelphia 76ers").wait_for(state="attached")
-                page.select_option("#ll-team-filter","Philadelphia 76ers")
-                assert page.locator('[data-athlete="lebron-james-sixers-2026"]').count()==1
+                page.locator("#ll-team-filter option").filter(has_text="Belholm Rangefinders").wait_for(state="attached")
+                page.select_option("#ll-team-filter","Belholm Rangefinders")
+                assert page.locator('[data-athlete="cassius-veyner-sixers-2026"]').count()==1
                 page.select_option("#ll-team-filter","")
                 page.select_option("#sport-filter","")
                 assert page.locator("#ll-team-filter").is_disabled()
@@ -44,16 +44,16 @@ def main():
                 assert page.evaluate("opts.selected.length")==0
                 assert page.locator("#start").is_disabled()
                 page.select_option("#match-size","13")
-                page.locator("#search").fill("LeBron James")
-                page.locator('[data-athlete="lebron-james-sixers-2026"] [data-profile-open]').click()
+                page.locator("#search").fill("Cassius Veyner")
+                page.locator('[data-athlete="cassius-veyner-sixers-2026"] [data-profile-open]').click()
                 assert page.locator("#site-profile-dialog").evaluate("(e)=>e.open")
                 assert page.locator("#site-profile-body .v11-stat-group .v11-stat").count()==20
                 page.locator("#site-profile-close").click()
-                page.locator('[data-athlete="lebron-james-sixers-2026"] [data-draft-add]').click()
-                assert page.evaluate("opts.selected.length===1 && opts.selected[0]==='lebron-james-sixers-2026'")
+                page.locator('[data-athlete="cassius-veyner-sixers-2026"] [data-draft-add]').click()
+                assert page.evaluate("opts.selected.length===1 && opts.selected[0]==='cassius-veyner-sixers-2026'")
                 page.locator("#search").fill("")
                 page.locator("#demo").click()
-                assert page.evaluate("opts.selected.length===13 && opts.selected[0]==='lebron-james-sixers-2026' && new Set(opts.selected).size===13")
+                assert page.evaluate("opts.selected.length===13 && opts.selected[0]==='cassius-veyner-sixers-2026' && new Set(opts.selected).size===13")
                 assert page.locator("#demo").is_disabled()
                 page.locator("#start").click()
                 page.locator("#battle-view:not(.hidden)").wait_for(timeout=60000)

@@ -4,7 +4,7 @@
   "original_athletes": 700,
   "added": 503,
   "collections": {
-    "BEARS_TOP_100": 100,
+    "PIONEERS_TOP_100": 100,
     "IU_2025_CHAMPIONS": 57,
     "FRIENDS_REQUESTS": 94,
     "COLLEGE_MASCOTS": 100,
@@ -15,82 +15,82 @@
     "NHL_MASCOTS": 36
   },
   "source_links": {
-    "bears": "https://www.chicagobears.com/photos/100-best-chicago-bears-of-the-last-century-100th-birthday",
-    "iu": "https://collegefootballplayoff.com/sports/2026/1/27/NCG-recap",
-    "college": "https://www.profootballnetwork.com/cfb/complete-list-of-college-football-mascots/",
-    "nfl": "https://en.wikipedia.org/wiki/List_of_NFL_mascots",
-    "nba": "https://en.wikipedia.org/wiki/List_of_NBA_mascots",
-    "mlb": "https://en.wikipedia.org/wiki/List_of_Major_League_Baseball_mascots",
-    "nhl": "https://en.wikipedia.org/wiki/List_of_NHL_mascots",
+    "bears": "",
+    "iu": "",
+    "college": "",
+    "gfl": "",
+    "hbl": "",
+    "dbl": "",
+    "fhl": "",
     "user": "User-requested fantasy entries; identity and IP checks are pending"
   },
   "review_needed": [
     {
-      "name": "Alberto Mendoza",
+      "name": "Eamon Rookley",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     },
     {
-      "name": "Lee Beebe Jr.",
+      "name": "Una Aberwin",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     },
     {
-      "name": "Davion Chandler",
+      "name": "Landry Lindline",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     },
     {
-      "name": "LeBron Bond",
+      "name": "Ugo Garholt",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     },
     {
-      "name": "Stephen Daley",
+      "name": "Roarke Rosdale",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     },
     {
-      "name": "Kellan Wyatt",
+      "name": "Marisol Kirkwood",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     },
     {
-      "name": "Andrew Depaepe",
+      "name": "Vesper Wickson",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     },
     {
-      "name": "Tobi Osunsanmi",
+      "name": "Emeka Dunley",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     },
     {
-      "name": "Carson Walton",
+      "name": "Jonah Ulmwin",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     },
     {
-      "name": "Rudy Gillespie",
+      "name": "Jonah Uxwick",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     },
     {
-      "name": "Amari Skolnik",
+      "name": "Linus Inglegate",
       "reason": "Unverified identity or spelling; user-supplied label retained; not identified as a specific real person."
     }
   ],
   "no_official_mascot_programs": {
-    "NFL": [
-      "Green Bay Packers",
-      "Los Angeles Chargers",
-      "New York Giants",
-      "New York Jets"
+    "GFL": [
+      "Lakevale Quicksilver",
+      "Dunmere Paladins",
+      "Redmere Crows",
+      "Redmere Asteroids"
     ],
-    "NBA": [
-      "Brooklyn Nets",
-      "Golden State Warriors",
-      "Los Angeles Lakers",
-      "New York Knicks"
+    "HBL": [
+      "Elmmarsh Palominos",
+      "Brooklake Gryphons",
+      "Dunmere Emberhawks",
+      "Redmere Huntsmen"
     ],
-    "MLB": [
-      "Los Angeles Angels",
-      "Los Angeles Dodgers",
-      "New York Yankees"
+    "DBL": [
+      "Dunmere Shrikes",
+      "Dunmere Pathfinders",
+      "Redmere Sentinels"
     ],
-    "NHL": [
-      "New York Rangers"
+    "FHL": [
+      "Redmere Harpooners"
     ]
   },
-  "selection_policy": "All 100 Bears in one collection; existing players never duplicated. College 100 unique schools. Historical teams and variants share identity via tags. Ratings fictional and standardized."
+  "selection_policy": "All 100 Pioneers in one collection; existing players never duplicated. College 100 unique schools. Historical teams and variants share identity via tags. Ratings fictional and standardized."
 }

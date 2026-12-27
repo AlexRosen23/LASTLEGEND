@@ -12,7 +12,7 @@
     "completed": 300,
     "failed": 0,
     "elapsed_seconds": 8.69,
-    "cohorts": "Alternating original 12 vs requested Haliburton/Judge lineup",
+    "cohorts": "Alternating original 12 vs requested Thornline/Jorford lineup",
     "max_ticks_for_smoke": 110,
     "arena_mode_cells": [
       {
@@ -27,13 +27,13 @@
         "hazard_events": 3674,
         "fight_events": 697,
         "winner_counts": {
-          "muhammad-ali": 10,
-          "mike-tyson": 5,
-          "lebron-james": 4,
-          "usain-bolt": 2,
-          "michael-jordan": 2,
-          "tom-brady": 1,
-          "kobe-bryant": 1
+          "sloane-caling": 10,
+          "tobiah-thorning": 5,
+          "cassius-veyner": 4,
+          "avalon-quenmere": 2,
+          "dario-brackster": 2,
+          "jensen-corrstead": 1,
+          "odessa-sablemore": 1
         }
       },
       {
@@ -48,17 +48,17 @@
         "hazard_events": 3596,
         "fight_events": 693,
         "winner_counts": {
-          "muhammad-ali": 8,
-          "mike-tyson": 6,
-          "usain-bolt": 2,
-          "lebron-james": 2,
-          "michael-phelps": 1,
-          "michael-jordan": 1,
-          "lionel-messi": 1,
-          "simone-biles": 1,
-          "kobe-bryant": 1,
-          "tom-brady": 1,
-          "aaron-judge": 1
+          "sloane-caling": 8,
+          "tobiah-thorning": 6,
+          "avalon-quenmere": 2,
+          "cassius-veyner": 2,
+          "elric-ingleden": 1,
+          "dario-brackster": 1,
+          "kieran-lommont": 1,
+          "bayo-hollinline": 1,
+          "odessa-sablemore": 1,
+          "jensen-corrstead": 1,
+          "tomas-jorford": 1
         }
       },
       {
@@ -73,14 +73,14 @@
         "hazard_events": 3397,
         "fight_events": 735,
         "winner_counts": {
-          "mike-tyson": 10,
-          "muhammad-ali": 5,
-          "kobe-bryant": 3,
-          "lionel-messi": 2,
-          "lebron-james": 2,
-          "usain-bolt": 1,
-          "tyrese-haliburton": 1,
-          "serena-williams": 1
+          "tobiah-thorning": 10,
+          "sloane-caling": 5,
+          "odessa-sablemore": 3,
+          "kieran-lommont": 2,
+          "cassius-veyner": 2,
+          "avalon-quenmere": 1,
+          "jarrah-thornline": 1,
+          "calla-inglemore": 1
         }
       },
       {
@@ -95,13 +95,13 @@
         "hazard_events": 3511,
         "fight_events": 765,
         "winner_counts": {
-          "muhammad-ali": 7,
-          "mike-tyson": 7,
-          "simone-biles": 3,
-          "usain-bolt": 2,
-          "serena-williams": 2,
-          "michael-jordan": 2,
-          "lebron-james": 2
+          "sloane-caling": 7,
+          "tobiah-thorning": 7,
+          "bayo-hollinline": 3,
+          "avalon-quenmere": 2,
+          "calla-inglemore": 2,
+          "dario-brackster": 2,
+          "cassius-veyner": 2
         }
       },
       {
@@ -116,13 +116,13 @@
         "hazard_events": 3605,
         "fight_events": 695,
         "winner_counts": {
-          "mike-tyson": 8,
-          "muhammad-ali": 6,
-          "serena-williams": 4,
-          "michael-phelps": 3,
-          "tyrese-haliburton": 2,
-          "michael-jordan": 1,
-          "kobe-bryant": 1
+          "tobiah-thorning": 8,
+          "sloane-caling": 6,
+          "calla-inglemore": 4,
+          "elric-ingleden": 3,
+          "jarrah-thornline": 2,
+          "dario-brackster": 1,
+          "odessa-sablemore": 1
         }
       },
       {
@@ -137,17 +137,17 @@
         "hazard_events": 3738,
         "fight_events": 655,
         "winner_counts": {
-          "mike-tyson": 5,
-          "serena-williams": 5,
-          "muhammad-ali": 4,
-          "lebron-james": 3,
-          "kobe-bryant": 2,
-          "lionel-messi": 1,
-          "usain-bolt": 1,
-          "michael-jordan": 1,
-          "michael-phelps": 1,
-          "aaron-judge": 1,
-          "simone-biles": 1
+          "tobiah-thorning": 5,
+          "calla-inglemore": 5,
+          "sloane-caling": 4,
+          "cassius-veyner": 3,
+          "odessa-sablemore": 2,
+          "kieran-lommont": 1,
+          "avalon-quenmere": 1,
+          "dario-brackster": 1,
+          "elric-ingleden": 1,
+          "tomas-jorford": 1,
+          "bayo-hollinline": 1
         }
       },
       {
@@ -162,14 +162,14 @@
         "hazard_events": 3730,
         "fight_events": 658,
         "winner_counts": {
-          "mike-tyson": 7,
-          "muhammad-ali": 7,
-          "kobe-bryant": 3,
-          "usain-bolt": 3,
-          "serena-williams": 2,
-          "tom-brady": 1,
-          "simone-biles": 1,
-          "lebron-james": 1
+          "tobiah-thorning": 7,
+          "sloane-caling": 7,
+          "odessa-sablemore": 3,
+          "avalon-quenmere": 3,
+          "calla-inglemore": 2,
+          "jensen-corrstead": 1,
+          "bayo-hollinline": 1,
+          "cassius-veyner": 1
         }
       },
       {
@@ -184,16 +184,16 @@
         "hazard_events": 3774,
         "fight_events": 618,
         "winner_counts": {
-          "muhammad-ali": 6,
-          "mike-tyson": 4,
-          "kobe-bryant": 3,
-          "usain-bolt": 2,
-          "simone-biles": 2,
-          "lionel-messi": 2,
-          "lebron-james": 2,
-          "serena-williams": 2,
-          "tyrese-haliburton": 1,
-          "michael-jordan": 1
+          "sloane-caling": 6,
+          "tobiah-thorning": 4,
+          "odessa-sablemore": 3,
+          "avalon-quenmere": 2,
+          "bayo-hollinline": 2,
+          "kieran-lommont": 2,
+          "cassius-veyner": 2,
+          "calla-inglemore": 2,
+          "jarrah-thornline": 1,
+          "dario-brackster": 1
         }
       },
       {
@@ -208,13 +208,13 @@
         "hazard_events": 3815,
         "fight_events": 641,
         "winner_counts": {
-          "muhammad-ali": 11,
-          "mike-tyson": 7,
-          "lebron-james": 2,
-          "serena-williams": 2,
-          "michael-jordan": 1,
-          "usain-bolt": 1,
-          "michael-phelps": 1
+          "sloane-caling": 11,
+          "tobiah-thorning": 7,
+          "cassius-veyner": 2,
+          "calla-inglemore": 2,
+          "dario-brackster": 1,
+          "avalon-quenmere": 1,
+          "elric-ingleden": 1
         }
       },
       {
@@ -229,18 +229,18 @@
         "hazard_events": 3912,
         "fight_events": 590,
         "winner_counts": {
-          "mike-tyson": 8,
-          "lebron-james": 3,
-          "muhammad-ali": 3,
-          "michael-phelps": 2,
-          "usain-bolt": 2,
-          "tyreek-hill": 1,
-          "serena-williams": 1,
-          "tyrese-haliburton": 1,
-          "lionel-messi": 1,
-          "michael-jordan": 1,
-          "kobe-bryant": 1,
-          "tom-brady": 1
+          "tobiah-thorning": 8,
+          "cassius-veyner": 3,
+          "sloane-caling": 3,
+          "elric-ingleden": 2,
+          "avalon-quenmere": 2,
+          "merritt-branmont": 1,
+          "calla-inglemore": 1,
+          "jarrah-thornline": 1,
+          "kieran-lommont": 1,
+          "dario-brackster": 1,
+          "odessa-sablemore": 1,
+          "jensen-corrstead": 1
         }
       },
       {
@@ -255,16 +255,16 @@
         "hazard_events": 3673,
         "fight_events": 757,
         "winner_counts": {
-          "mike-tyson": 7,
-          "michael-jordan": 5,
-          "simone-biles": 3,
-          "muhammad-ali": 3,
-          "serena-williams": 2,
-          "lebron-james": 1,
-          "michael-phelps": 1,
-          "tyrese-haliburton": 1,
-          "kobe-bryant": 1,
-          "usain-bolt": 1
+          "tobiah-thorning": 7,
+          "dario-brackster": 5,
+          "bayo-hollinline": 3,
+          "sloane-caling": 3,
+          "calla-inglemore": 2,
+          "cassius-veyner": 1,
+          "elric-ingleden": 1,
+          "jarrah-thornline": 1,
+          "odessa-sablemore": 1,
+          "avalon-quenmere": 1
         }
       },
       {
@@ -279,16 +279,16 @@
         "hazard_events": 3848,
         "fight_events": 629,
         "winner_counts": {
-          "mike-tyson": 6,
-          "muhammad-ali": 4,
-          "lebron-james": 4,
-          "tom-brady": 3,
-          "aaron-judge": 3,
-          "michael-jordan": 1,
-          "lionel-messi": 1,
-          "tyreek-hill": 1,
-          "serena-williams": 1,
-          "usain-bolt": 1
+          "tobiah-thorning": 6,
+          "sloane-caling": 4,
+          "cassius-veyner": 4,
+          "jensen-corrstead": 3,
+          "tomas-jorford": 3,
+          "dario-brackster": 1,
+          "kieran-lommont": 1,
+          "merritt-branmont": 1,
+          "calla-inglemore": 1,
+          "avalon-quenmere": 1
         }
       }
     ],

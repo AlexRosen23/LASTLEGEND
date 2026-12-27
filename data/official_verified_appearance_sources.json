@@ -1,20 +1,20 @@
 {
-  "tyrese-haliburton": {
+  "jarrah-thornline": {
     "number": "0",
-    "edition": "Indiana Pacers 2024-25",
+    "edition": "Frostmouth Boatmen 2024-25",
     "sport": "Basketball",
     "sources": [
-      "https://www.nba.com/player/1630169/tyrese-haliburton",
-      "https://www.nba.com/pacers/roster"
+      "",
+      ""
     ]
   },
-  "aaron-judge": {
+  "tomas-jorford": {
     "number": "99",
-    "edition": "New York Yankees 2022",
+    "edition": "Redmere Sentinels 2022",
     "sport": "Baseball",
     "sources": [
-      "https://www.mlb.com/player/aaron-judge-592450",
-      "https://www.usabaseball.com/player/aaron-judge"
+      "",
+      ""
     ]
   }
 }

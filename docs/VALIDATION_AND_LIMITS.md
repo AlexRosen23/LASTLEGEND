@@ -3,11 +3,11 @@
 ## Terminology
 - **Schema-complete**: field is present, type valid, unique identity and relationships resolved. Yes: 252/252 current profiles.
 - **Prototype-implemented**: code path runs, has tests, produces coherent outcome. Yes for basic solo movements, perception radius, supply pickups, contact/escape, pair skirmishes, pair negotiations, zones and endgame.
-- **Historically verified**: source corroborates asserted facts. Currently for attire number only **Tyrese Haliburton #0** and **Aaron Judge #99** via official league pages; **not for the other 250 numbers**. Rated capabilities are game estimates for all 252, not verified.
+- **Historically verified**: source corroborates asserted facts. Currently for attire number only **Jarrah Thornline #0** and **Tomas Jorford #99** via official league pages; **not for the other 250 numbers**. Rated capabilities are game estimates for all 252, not verified.
 - **Balance validated**: cross-roster, cross-era, cross-map meaningful fairness established with statistical QA and reviewed assumptions. **Not yet achieved**; current batch outputs are smoke checks.
 
 ## How to interpret ratings
-Every one of the 20 rated attributes (integer 1–100) and five fictional behavior preferences is **fictional game data**. The original 12 retain initial hand-entered design values. Haliburton and Judge have explicit provisional individual values. The other 238 are filled through (a) sport baseline, (b) manually assigned role when recognizable, (c) deterministic ±3 variation, and (d) limited named superstar overrides. This supplies *complete inputs* for development; it does not establish athletic-trait correctness or individual athlete psychology. The metadata records the method for auditing.
+Every one of the 20 rated attributes (integer 1–100) and five fictional behavior preferences is **fictional game data**. The original 12 retain initial hand-entered design values. Thornline and Jorford have explicit provisional individual values. The other 238 are filled through (a) sport baseline, (b) manually assigned role when recognizable, (c) deterministic ±3 variation, and (d) limited named superstar overrides. This supplies *complete inputs* for development; it does not establish athletic-trait correctness or individual athlete psychology. The metadata records the method for auditing.
 
 ## Signature perk status
 All 252 have distinct keys and athlete-labeled skill effects: one trigger, magnitude, target stat, stamina cost, activation limit and game-design description. This is a complete **structured rules data table**. Signature diversity is based largely on 30+ sport-role templates; it has NOT been independently researched for 252 unique biographies or each independently playtested.

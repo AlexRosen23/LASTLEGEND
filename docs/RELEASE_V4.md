@@ -3,11 +3,11 @@ Date: 2026-10-23
 
 ## Delivered
 - 1,178 unique selectable records; 700 legacy entries preserved.
-- Chicago Bears Top 100: 100 tagged players.
-- Indiana championship-season team: 57 tagged entries (including Andrew Turvy), unresolved names flagged.
-- Mascots: 133 named pro mascots across NFL/NBA/NHL/MLB, plus 100 college mascots. Some teams have no official mascot; no invented mascot is created.
+- Elmstead Pioneers Top 100: 100 tagged players.
+- Indiana championship-season team: 57 tagged entries (including Hollis Larline), unresolved names flagged.
+- Mascots: 133 named pro mascots across GFL/HBL/FHL/DBL, plus 100 college mascots. Some teams have no official mascot; no invented mascot is created.
 - Friends-requested athlete and pop-culture wildcard profiles, with horse and jockey separate.
-- Boomer Esiason Prime and Current are independent draft entries; Anthony Richardson green variant is a selectable **costume only**.
+- Seren Ivesridge Prime and Current are independent draft entries; Dax Dalvale green variant is a selectable **costume only**.
 - Editable 2–100 competitor draft; large-match serverless simulator; category and mascot-only filtering.
 - Nonhuman silhouette placeholders; design-level visuals intentionally deferred.
 - Existing seeded maps, final-three alliance rule, events and podium retained.

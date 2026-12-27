@@ -4,7 +4,7 @@
 
 ## Delivered
 
-1. Preserved 500 profiles; added 100 roster-sourced NFL players and 100 NBA players (700 total). Provenance: `data/current_roster_provenance.json`.
+1. Preserved 500 profiles; added 100 roster-sourced GFL players and 100 HBL players (700 total). Provenance: `data/current_roster_provenance.json`.
 2. Disallowed new alliances/negotiation below four survivors. Clear remaining alliances when the active field becomes three. Only scripted event outcomes affect the story.
 3. Procedural seeded terrain: 48 terrain features, 3 paths and 10 caches generated anew from seed and arena archetype. Environmental cover and escape corridors enter encounter scoring. New map every battle is enabled by default, with manual seed option.
 4. Expanded champion screen with victorious raised-arm sport-uniform figure, podium, halo and animated confetti. Every champion uses their actual roster profile and final stats.
@@ -22,4 +22,4 @@
 
 ## Caveats
 
-The new NBA roster subset is selected from the NBA's official international opening-night list. NFL athletes are selected from October 23 depth charts (some entries may be on injury/reserve lists). Those lists do not verify individual jersey numbers or trait ratings; uniforms intentionally omit unverified numbers. This is fictional entertainment only.
+The new HBL roster subset is selected from the HBL's official international opening-night list. GFL athletes are selected from October 23 depth charts (some entries may be on injury/reserve lists). Those lists do not verify individual jersey numbers or trait ratings; uniforms intentionally omit unverified numbers. This is fictional entertainment only.

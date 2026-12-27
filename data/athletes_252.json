@@ -4,12 +4,12 @@
   "verification_notice": "All ratings are UNVALIDATED gameplay estimates, not factual athlete measurements. Exactly two appearance numbers are source-verified. Other kit numbers are hidden pending review.",
   "athletes": [
     {
-      "id": "michael-jordan",
-      "display_name": "Michael Jordan",
+      "id": "dario-brackster",
+      "display_name": "Dario Brackster",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Bulls 1995-96",
+        "edition_label": "Plainsmen 1995-96",
         "outfit_type": "basketball_jersey",
         "candidate_number": "23",
         "display_number": null,
@@ -63,12 +63,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "lebron-james",
-      "display_name": "LeBron James",
+      "id": "cassius-veyner",
+      "display_name": "Cassius Veyner",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Cavaliers 2015-16",
+        "edition_label": "Zephyrs 2015-16",
         "outfit_type": "basketball_jersey",
         "candidate_number": "23",
         "display_number": null,
@@ -122,12 +122,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kobe-bryant",
-      "display_name": "Kobe Bryant",
+      "id": "odessa-sablemore",
+      "display_name": "Odessa Sablemore",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Lakers 2007-08",
+        "edition_label": "Emberhawks 2007-08",
         "outfit_type": "basketball_jersey",
         "candidate_number": "24",
         "display_number": null,
@@ -181,12 +181,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "shaquille-o-neal",
-      "display_name": "Shaquille O'Neal",
+      "id": "xiomara-garmere",
+      "display_name": "Xiomara Garmere",
       "sport": "Basketball",
       "sport_role": "center",
       "appearance": {
-        "edition_label": "Lakers 1999-00",
+        "edition_label": "Emberhawks 1999-00",
         "outfit_type": "basketball_jersey",
         "candidate_number": "34",
         "display_number": null,
@@ -240,12 +240,12 @@
       "description": "Fantasy simulation profile: center archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "stephen-curry",
-      "display_name": "Stephen Curry",
+      "id": "santi-kelstead",
+      "display_name": "Santi Kelstead",
       "sport": "Basketball",
       "sport_role": "point_guard",
       "appearance": {
-        "edition_label": "Warriors 2015-16",
+        "edition_label": "Gryphons 2015-16",
         "outfit_type": "basketball_jersey",
         "candidate_number": "30",
         "display_number": null,
@@ -299,12 +299,12 @@
       "description": "Fantasy simulation profile: point guard archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "magic-johnson",
-      "display_name": "Magic Johnson",
+      "id": "auden-yaring",
+      "display_name": "Auden Yaring",
       "sport": "Basketball",
       "sport_role": "point_guard",
       "appearance": {
-        "edition_label": "Lakers 1986-87",
+        "edition_label": "Emberhawks 1986-87",
         "outfit_type": "basketball_jersey",
         "candidate_number": "32",
         "display_number": null,
@@ -358,12 +358,12 @@
       "description": "Fantasy simulation profile: point guard archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "larry-bird",
-      "display_name": "Larry Bird",
+      "id": "orrin-wesford",
+      "display_name": "Orrin Wesford",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Celtics 1985-86",
+        "edition_label": "Glaciers 1985-86",
         "outfit_type": "basketball_jersey",
         "candidate_number": "33",
         "display_number": null,
@@ -417,12 +417,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kareem-abdul-jabbar",
-      "display_name": "Kareem Abdul-Jabbar",
+      "id": "hollis-wickcombe",
+      "display_name": "Hollis Wickcombe",
       "sport": "Basketball",
       "sport_role": "center",
       "appearance": {
-        "edition_label": "Lakers 1979-80",
+        "edition_label": "Emberhawks 1979-80",
         "outfit_type": "basketball_jersey",
         "candidate_number": "33",
         "display_number": null,
@@ -476,12 +476,12 @@
       "description": "Fantasy simulation profile: center archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "wilt-chamberlain",
-      "display_name": "Wilt Chamberlain",
+      "id": "esme-veyner",
+      "display_name": "Esme Veyner",
       "sport": "Basketball",
       "sport_role": "center",
       "appearance": {
-        "edition_label": "76ers 1966-67",
+        "edition_label": "Rangefinders 1966-67",
         "outfit_type": "basketball_jersey",
         "candidate_number": "13",
         "display_number": null,
@@ -535,12 +535,12 @@
       "description": "Fantasy simulation profile: center archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "bill-russell",
-      "display_name": "Bill Russell",
+      "id": "evander-garstead",
+      "display_name": "Evander Garstead",
       "sport": "Basketball",
       "sport_role": "center",
       "appearance": {
-        "edition_label": "Celtics 1961-62",
+        "edition_label": "Glaciers 1961-62",
         "outfit_type": "basketball_jersey",
         "candidate_number": "6",
         "display_number": null,
@@ -594,12 +594,12 @@
       "description": "Fantasy simulation profile: center archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "tim-duncan",
-      "display_name": "Tim Duncan",
+      "id": "orrin-thornard",
+      "display_name": "Orrin Thornard",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Spurs 2002-03",
+        "edition_label": "Sawtooths 2002-03",
         "outfit_type": "basketball_jersey",
         "candidate_number": "21",
         "display_number": null,
@@ -653,12 +653,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kevin-durant",
-      "display_name": "Kevin Durant",
+      "id": "ren-inglevale",
+      "display_name": "Ren Inglevale",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Thunder 2013-14",
+        "edition_label": "Summit 2013-14",
         "outfit_type": "basketball_jersey",
         "candidate_number": "35",
         "display_number": null,
@@ -712,12 +712,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "hakeem-olajuwon",
-      "display_name": "Hakeem Olajuwon",
+      "id": "paloma-selman",
+      "display_name": "Paloma Selman",
       "sport": "Basketball",
       "sport_role": "center",
       "appearance": {
-        "edition_label": "Rockets 1993-94",
+        "edition_label": "Inferno 1993-94",
         "outfit_type": "basketball_jersey",
         "candidate_number": "34",
         "display_number": null,
@@ -771,12 +771,12 @@
       "description": "Fantasy simulation profile: center archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "giannis-antetokounmpo",
-      "display_name": "Giannis Antetokounmpo",
+      "id": "tomas-aberton",
+      "display_name": "Tomas Aberton",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Bucks 2019-20",
+        "edition_label": "Eclipse 2019-20",
         "outfit_type": "basketball_jersey",
         "candidate_number": "34",
         "display_number": null,
@@ -830,12 +830,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "nikola-joki",
-      "display_name": "Nikola Jokić",
+      "id": "lark-wesden-nikola-joki",
+      "display_name": "Lark Wesden",
       "sport": "Basketball",
       "sport_role": "center",
       "appearance": {
-        "edition_label": "Nuggets 2022-23",
+        "edition_label": "Watchmen 2022-23",
         "outfit_type": "basketball_jersey",
         "candidate_number": "15",
         "display_number": null,
@@ -889,12 +889,12 @@
       "description": "Fantasy simulation profile: center archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "dwyane-wade",
-      "display_name": "Dwyane Wade",
+      "id": "marek-branthorpe",
+      "display_name": "Marek Branthorpe",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Heat 2008-09",
+        "edition_label": "Canyoneers 2008-09",
         "outfit_type": "basketball_jersey",
         "candidate_number": "3",
         "display_number": null,
@@ -948,12 +948,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "dirk-nowitzki",
-      "display_name": "Dirk Nowitzki",
+      "id": "cassius-galeston",
+      "display_name": "Cassius Galeston",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Mavericks 2010-11",
+        "edition_label": "Leopards 2010-11",
         "outfit_type": "basketball_jersey",
         "candidate_number": "41",
         "display_number": null,
@@ -1007,12 +1007,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "allen-iverson",
-      "display_name": "Allen Iverson",
+      "id": "lorcan-kirkston",
+      "display_name": "Lorcan Kirkston",
       "sport": "Basketball",
       "sport_role": "point_guard",
       "appearance": {
-        "edition_label": "76ers 2000-01",
+        "edition_label": "Rangefinders 2000-01",
         "outfit_type": "basketball_jersey",
         "candidate_number": "3",
         "display_number": null,
@@ -1066,12 +1066,12 @@
       "description": "Fantasy simulation profile: point guard archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "charles-barkley",
-      "display_name": "Charles Barkley",
+      "id": "adaeze-garlow",
+      "display_name": "Adaeze Garlow",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Suns 1992-93",
+        "edition_label": "Lumberjacks 1992-93",
         "outfit_type": "basketball_jersey",
         "candidate_number": "34",
         "display_number": null,
@@ -1125,12 +1125,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kevin-garnett",
-      "display_name": "Kevin Garnett",
+      "id": "dax-jorett",
+      "display_name": "Dax Jorett",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Celtics 2007-08",
+        "edition_label": "Glaciers 2007-08",
         "outfit_type": "basketball_jersey",
         "candidate_number": "5",
         "display_number": null,
@@ -1184,12 +1184,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "david-robinson",
-      "display_name": "David Robinson",
+      "id": "osric-fenett",
+      "display_name": "Osric Fenett",
       "sport": "Basketball",
       "sport_role": "center",
       "appearance": {
-        "edition_label": "Spurs 1994-95",
+        "edition_label": "Sawtooths 1994-95",
         "outfit_type": "basketball_jersey",
         "candidate_number": "50",
         "display_number": null,
@@ -1243,12 +1243,12 @@
       "description": "Fantasy simulation profile: center archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "oscar-robertson",
-      "display_name": "Oscar Robertson",
+      "id": "selah-larfield",
+      "display_name": "Selah Larfield",
       "sport": "Basketball",
       "sport_role": "point_guard",
       "appearance": {
-        "edition_label": "Royals 1963-64",
+        "edition_label": "Tarpons 1963-64",
         "outfit_type": "basketball_jersey",
         "candidate_number": "14",
         "display_number": null,
@@ -1302,12 +1302,12 @@
       "description": "Fantasy simulation profile: point guard archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jerry-west",
-      "display_name": "Jerry West",
+      "id": "niall-jasvale",
+      "display_name": "Niall Jasvale",
       "sport": "Basketball",
       "sport_role": "point_guard",
       "appearance": {
-        "edition_label": "Lakers 1969-70",
+        "edition_label": "Emberhawks 1969-70",
         "outfit_type": "basketball_jersey",
         "candidate_number": "44",
         "display_number": null,
@@ -1361,12 +1361,12 @@
       "description": "Fantasy simulation profile: point guard archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "julius-erving",
-      "display_name": "Julius Erving",
+      "id": "lennox-jorthorpe",
+      "display_name": "Lennox Jorthorpe",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "76ers 1980-81",
+        "edition_label": "Rangefinders 1980-81",
         "outfit_type": "basketball_jersey",
         "candidate_number": "6",
         "display_number": null,
@@ -1420,12 +1420,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kawhi-leonard",
-      "display_name": "Kawhi Leonard",
+      "id": "yannick-corrmere",
+      "display_name": "Yannick Corrmere",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Raptors 2018-19",
+        "edition_label": "Talons 2018-19",
         "outfit_type": "basketball_jersey",
         "candidate_number": "2",
         "display_number": null,
@@ -1479,12 +1479,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "james-harden",
-      "display_name": "James Harden",
+      "id": "paulo-ulmley",
+      "display_name": "Paulo Ulmley",
       "sport": "Basketball",
       "sport_role": "point_guard",
       "appearance": {
-        "edition_label": "Rockets 2017-18",
+        "edition_label": "Inferno 2017-18",
         "outfit_type": "basketball_jersey",
         "candidate_number": "13",
         "display_number": null,
@@ -1538,12 +1538,12 @@
       "description": "Fantasy simulation profile: point guard archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "russell-westbrook",
-      "display_name": "Russell Westbrook",
+      "id": "oakley-norham",
+      "display_name": "Oakley Norham",
       "sport": "Basketball",
       "sport_role": "point_guard",
       "appearance": {
-        "edition_label": "Thunder 2016-17",
+        "edition_label": "Summit 2016-17",
         "outfit_type": "basketball_jersey",
         "candidate_number": "0",
         "display_number": null,
@@ -1597,12 +1597,12 @@
       "description": "Fantasy simulation profile: point guard archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "luka-don-i",
-      "display_name": "Luka Dončić",
+      "id": "dorian-kelwin-luka-don-i",
+      "display_name": "Dorian Kelwin",
       "sport": "Basketball",
       "sport_role": "point_guard",
       "appearance": {
-        "edition_label": "Mavericks 2023-24",
+        "edition_label": "Leopards 2023-24",
         "outfit_type": "basketball_jersey",
         "candidate_number": "77",
         "display_number": null,
@@ -1656,12 +1656,12 @@
       "description": "Fantasy simulation profile: point guard archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "chris-paul",
-      "display_name": "Chris Paul",
+      "id": "isolde-uxmore",
+      "display_name": "Isolde Uxmore",
       "sport": "Basketball",
       "sport_role": "point_guard",
       "appearance": {
-        "edition_label": "Hornets 2007-08",
+        "edition_label": "Swifts 2007-08",
         "outfit_type": "basketball_jersey",
         "candidate_number": "3",
         "display_number": null,
@@ -1715,12 +1715,12 @@
       "description": "Fantasy simulation profile: point guard archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "anthony-davis",
-      "display_name": "Anthony Davis",
+      "id": "elodie-aberwick",
+      "display_name": "Elodie Aberwick",
       "sport": "Basketball",
       "sport_role": "center",
       "appearance": {
-        "edition_label": "Pelicans 2017-18",
+        "edition_label": "Drifters 2017-18",
         "outfit_type": "basketball_jersey",
         "candidate_number": "23",
         "display_number": null,
@@ -1774,12 +1774,12 @@
       "description": "Fantasy simulation profile: center archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "lisa-leslie",
-      "display_name": "Lisa Leslie",
+      "id": "zeke-larster",
+      "display_name": "Zeke Larster",
       "sport": "Basketball",
       "sport_role": "center",
       "appearance": {
-        "edition_label": "Sparks 2001",
+        "edition_label": "Voltage 2001",
         "outfit_type": "basketball_jersey",
         "candidate_number": "9",
         "display_number": null,
@@ -1833,12 +1833,12 @@
       "description": "Fantasy simulation profile: center archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "diana-taurasi",
-      "display_name": "Diana Taurasi",
+      "id": "finnian-pellster",
+      "display_name": "Finnian Pellster",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Mercury 2009",
+        "edition_label": "Grenadiers 2009",
         "outfit_type": "basketball_jersey",
         "candidate_number": "3",
         "display_number": null,
@@ -1892,12 +1892,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "maya-moore",
-      "display_name": "Maya Moore",
+      "id": "nash-belton",
+      "display_name": "Nash Belton",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Lynx 2014",
+        "edition_label": "Moose 2014",
         "outfit_type": "basketball_jersey",
         "candidate_number": "23",
         "display_number": null,
@@ -1951,12 +1951,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "candace-parker",
-      "display_name": "Candace Parker",
+      "id": "petra-lindby",
+      "display_name": "Petra Lindby",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Sparks 2013",
+        "edition_label": "Voltage 2013",
         "outfit_type": "basketball_jersey",
         "candidate_number": "3",
         "display_number": null,
@@ -2010,12 +2010,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "a-ja-wilson",
-      "display_name": "A'ja Wilson",
+      "id": "bastian-hollinmore",
+      "display_name": "Bastian Hollinmore",
       "sport": "Basketball",
       "sport_role": "wing",
       "appearance": {
-        "edition_label": "Aces 2023",
+        "edition_label": "Junebugs 2023",
         "outfit_type": "basketball_jersey",
         "candidate_number": "22",
         "display_number": null,
@@ -2069,12 +2069,12 @@
       "description": "Fantasy simulation profile: wing archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "tom-brady",
-      "display_name": "Tom Brady",
+      "id": "jensen-corrstead",
+      "display_name": "Jensen Corrstead",
       "sport": "American Football",
       "sport_role": "quarterback",
       "appearance": {
-        "edition_label": "Patriots 2007",
+        "edition_label": "Egrets 2007",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "12",
         "display_number": null,
@@ -2128,12 +2128,12 @@
       "description": "Fantasy simulation profile: quarterback archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "patrick-mahomes",
-      "display_name": "Patrick Mahomes",
+      "id": "evander-jasworth",
+      "display_name": "Evander Jasworth",
       "sport": "American Football",
       "sport_role": "quarterback",
       "appearance": {
-        "edition_label": "Chiefs 2022",
+        "edition_label": "Sphinxes 2022",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "15",
         "display_number": null,
@@ -2187,12 +2187,12 @@
       "description": "Fantasy simulation profile: quarterback archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jerry-rice",
-      "display_name": "Jerry Rice",
+      "id": "amara-garholt",
+      "display_name": "Amara Garholt",
       "sport": "American Football",
       "sport_role": "receiver",
       "appearance": {
-        "edition_label": "49ers 1995",
+        "edition_label": "Excavators 1995",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "80",
         "display_number": null,
@@ -2246,12 +2246,12 @@
       "description": "Fantasy simulation profile: receiver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jim-brown",
-      "display_name": "Jim Brown",
+      "id": "jory-quilllow",
+      "display_name": "Jory Quilllow",
       "sport": "American Football",
       "sport_role": "running_back",
       "appearance": {
-        "edition_label": "Browns 1963",
+        "edition_label": "Jackrabbits 1963",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "32",
         "display_number": null,
@@ -2305,12 +2305,12 @@
       "description": "Fantasy simulation profile: running back archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "walter-payton",
-      "display_name": "Walter Payton",
+      "id": "sloane-veyhurst",
+      "display_name": "Sloane Veyhurst",
       "sport": "American Football",
       "sport_role": "running_back",
       "appearance": {
-        "edition_label": "Bears 1977",
+        "edition_label": "Pioneers 1977",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "34",
         "display_number": null,
@@ -2364,12 +2364,12 @@
       "description": "Fantasy simulation profile: running back archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "barry-sanders",
-      "display_name": "Barry Sanders",
+      "id": "avalon-ellingworth",
+      "display_name": "Avalon Ellingworth",
       "sport": "American Football",
       "sport_role": "running_back",
       "appearance": {
-        "edition_label": "Lions 1997",
+        "edition_label": "Bowmen 1997",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "20",
         "display_number": null,
@@ -2423,12 +2423,12 @@
       "description": "Fantasy simulation profile: running back archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "peyton-manning",
-      "display_name": "Peyton Manning",
+      "id": "dario-hartmere",
+      "display_name": "Dario Hartmere",
       "sport": "American Football",
       "sport_role": "quarterback",
       "appearance": {
-        "edition_label": "Colts 2004",
+        "edition_label": "Windjammers 2004",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "18",
         "display_number": null,
@@ -2482,12 +2482,12 @@
       "description": "Fantasy simulation profile: quarterback archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "joe-montana",
-      "display_name": "Joe Montana",
+      "id": "jonah-pellwood",
+      "display_name": "Jonah Pellwood",
       "sport": "American Football",
       "sport_role": "quarterback",
       "appearance": {
-        "edition_label": "49ers 1989",
+        "edition_label": "Excavators 1989",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "16",
         "display_number": null,
@@ -2541,12 +2541,12 @@
       "description": "Fantasy simulation profile: quarterback archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "aaron-rodgers",
-      "display_name": "Aaron Rodgers",
+      "id": "ardell-uxson",
+      "display_name": "Ardell Uxson",
       "sport": "American Football",
       "sport_role": "quarterback",
       "appearance": {
-        "edition_label": "Packers 2011",
+        "edition_label": "Quicksilver 2011",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "12",
         "display_number": null,
@@ -2600,12 +2600,12 @@
       "description": "Fantasy simulation profile: quarterback archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "dan-marino",
-      "display_name": "Dan Marino",
+      "id": "asher-draman",
+      "display_name": "Asher Draman",
       "sport": "American Football",
       "sport_role": "quarterback",
       "appearance": {
-        "edition_label": "Dolphins 1984",
+        "edition_label": "Crossbows 1984",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "13",
         "display_number": null,
@@ -2659,12 +2659,12 @@
       "description": "Fantasy simulation profile: quarterback archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "brett-favre",
-      "display_name": "Brett Favre",
+      "id": "ezra-aberer",
+      "display_name": "Ezra Aberer",
       "sport": "American Football",
       "sport_role": "quarterback",
       "appearance": {
-        "edition_label": "Packers 1996",
+        "edition_label": "Quicksilver 1996",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "4",
         "display_number": null,
@@ -2718,12 +2718,12 @@
       "description": "Fantasy simulation profile: quarterback archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "randy-moss",
-      "display_name": "Randy Moss",
+      "id": "taro-treden",
+      "display_name": "Taro Treden",
       "sport": "American Football",
       "sport_role": "receiver",
       "appearance": {
-        "edition_label": "Vikings 2003",
+        "edition_label": "Minotaurs 2003",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "84",
         "display_number": null,
@@ -2777,12 +2777,12 @@
       "description": "Fantasy simulation profile: receiver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "calvin-johnson",
-      "display_name": "Calvin Johnson",
+      "id": "isolde-woldelow",
+      "display_name": "Isolde Woldelow",
       "sport": "American Football",
       "sport_role": "receiver",
       "appearance": {
-        "edition_label": "Lions 2012",
+        "edition_label": "Bowmen 2012",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "81",
         "display_number": null,
@@ -2836,12 +2836,12 @@
       "description": "Fantasy simulation profile: receiver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "terrell-owens",
-      "display_name": "Terrell Owens",
+      "id": "amara-lomson",
+      "display_name": "Amara Lomson",
       "sport": "American Football",
       "sport_role": "receiver",
       "appearance": {
-        "edition_label": "Eagles 2004",
+        "edition_label": "Vultures 2004",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "81",
         "display_number": null,
@@ -2895,12 +2895,12 @@
       "description": "Fantasy simulation profile: receiver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "rob-gronkowski",
-      "display_name": "Rob Gronkowski",
+      "id": "asher-ellingmore",
+      "display_name": "Asher Ellingmore",
       "sport": "American Football",
       "sport_role": "receiver",
       "appearance": {
-        "edition_label": "Patriots 2011",
+        "edition_label": "Egrets 2011",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "87",
         "display_number": null,
@@ -2954,12 +2954,12 @@
       "description": "Fantasy simulation profile: receiver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "travis-kelce",
-      "display_name": "Travis Kelce",
+      "id": "bayo-quilllow",
+      "display_name": "Bayo Quilllow",
       "sport": "American Football",
       "sport_role": "receiver",
       "appearance": {
-        "edition_label": "Chiefs 2022",
+        "edition_label": "Sphinxes 2022",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "87",
         "display_number": null,
@@ -3013,12 +3013,12 @@
       "description": "Fantasy simulation profile: receiver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "tyreek-hill",
-      "display_name": "Tyreek Hill",
+      "id": "merritt-branmont",
+      "display_name": "Merritt Branmont",
       "sport": "American Football",
       "sport_role": "receiver",
       "appearance": {
-        "edition_label": "Dolphins 2023",
+        "edition_label": "Crossbows 2023",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "10",
         "display_number": null,
@@ -3072,12 +3072,12 @@
       "description": "Fantasy simulation profile: receiver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "deion-sanders",
-      "display_name": "Deion Sanders",
+      "id": "ilan-taler",
+      "display_name": "Ilan Taler",
       "sport": "American Football",
       "sport_role": "defender",
       "appearance": {
-        "edition_label": "Falcons 1992",
+        "edition_label": "Scouts 1992",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "21",
         "display_number": null,
@@ -3131,12 +3131,12 @@
       "description": "Fantasy simulation profile: defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "lawrence-taylor",
-      "display_name": "Lawrence Taylor",
+      "id": "paloma-kirkwell",
+      "display_name": "Paloma Kirkwell",
       "sport": "American Football",
       "sport_role": "defender",
       "appearance": {
-        "edition_label": "Giants 1986",
+        "edition_label": "Crows 1986",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "56",
         "display_number": null,
@@ -3190,12 +3190,12 @@
       "description": "Fantasy simulation profile: defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "reggie-white",
-      "display_name": "Reggie White",
+      "id": "liora-pryham",
+      "display_name": "Liora Pryham",
       "sport": "American Football",
       "sport_role": "lineman",
       "appearance": {
-        "edition_label": "Packers 1998",
+        "edition_label": "Quicksilver 1998",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "92",
         "display_number": null,
@@ -3249,12 +3249,12 @@
       "description": "Fantasy simulation profile: lineman archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ray-lewis",
-      "display_name": "Ray Lewis",
+      "id": "cormac-zellworth",
+      "display_name": "Cormac Zellworth",
       "sport": "American Football",
       "sport_role": "defender",
       "appearance": {
-        "edition_label": "Ravens 2000",
+        "edition_label": "Foxhounds 2000",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "52",
         "display_number": null,
@@ -3308,12 +3308,12 @@
       "description": "Fantasy simulation profile: defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ed-reed",
-      "display_name": "Ed Reed",
+      "id": "jessa-thornett",
+      "display_name": "Jessa Thornett",
       "sport": "American Football",
       "sport_role": "defender",
       "appearance": {
-        "edition_label": "Ravens 2004",
+        "edition_label": "Foxhounds 2004",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "20",
         "display_number": null,
@@ -3367,12 +3367,12 @@
       "description": "Fantasy simulation profile: defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "troy-polamalu",
-      "display_name": "Troy Polamalu",
+      "id": "nico-radby",
+      "display_name": "Nico Radby",
       "sport": "American Football",
       "sport_role": "defender",
       "appearance": {
-        "edition_label": "Steelers 2010",
+        "edition_label": "Warblers 2010",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "43",
         "display_number": null,
@@ -3426,12 +3426,12 @@
       "description": "Fantasy simulation profile: defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "j-j-watt",
-      "display_name": "J.J. Watt",
+      "id": "cillian-fenster",
+      "display_name": "Cillian Fenster",
       "sport": "American Football",
       "sport_role": "lineman",
       "appearance": {
-        "edition_label": "Texans 2014",
+        "edition_label": "Surveyors 2014",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "99",
         "display_number": null,
@@ -3485,12 +3485,12 @@
       "description": "Fantasy simulation profile: lineman archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "aaron-donald",
-      "display_name": "Aaron Donald",
+      "id": "jensen-rookson",
+      "display_name": "Jensen Rookson",
       "sport": "American Football",
       "sport_role": "lineman",
       "appearance": {
-        "edition_label": "Rams 2018",
+        "edition_label": "Corsairs 2018",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "99",
         "display_number": null,
@@ -3544,12 +3544,12 @@
       "description": "Fantasy simulation profile: lineman archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "derrick-henry",
-      "display_name": "Derrick Henry",
+      "id": "florian-dalow",
+      "display_name": "Florian Dalow",
       "sport": "American Football",
       "sport_role": "running_back",
       "appearance": {
-        "edition_label": "Titans 2020",
+        "edition_label": "Coyotes 2020",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "22",
         "display_number": null,
@@ -3603,12 +3603,12 @@
       "description": "Fantasy simulation profile: running back archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "adrian-peterson",
-      "display_name": "Adrian Peterson",
+      "id": "obi-penmont",
+      "display_name": "Obi Penmont",
       "sport": "American Football",
       "sport_role": "running_back",
       "appearance": {
-        "edition_label": "Vikings 2012",
+        "edition_label": "Minotaurs 2012",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "28",
         "display_number": null,
@@ -3662,12 +3662,12 @@
       "description": "Fantasy simulation profile: running back archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "lamar-jackson",
-      "display_name": "Lamar Jackson",
+      "id": "thaddeus-zellby",
+      "display_name": "Thaddeus Zellby",
       "sport": "American Football",
       "sport_role": "quarterback",
       "appearance": {
-        "edition_label": "Ravens 2019",
+        "edition_label": "Foxhounds 2019",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "8",
         "display_number": null,
@@ -3721,12 +3721,12 @@
       "description": "Fantasy simulation profile: quarterback archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "michael-vick",
-      "display_name": "Michael Vick",
+      "id": "farah-quenden",
+      "display_name": "Farah Quenden",
       "sport": "American Football",
       "sport_role": "quarterback",
       "appearance": {
-        "edition_label": "Falcons 2004",
+        "edition_label": "Scouts 2004",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "7",
         "display_number": null,
@@ -3780,12 +3780,12 @@
       "description": "Fantasy simulation profile: quarterback archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "bo-jackson",
-      "display_name": "Bo Jackson",
+      "id": "hadley-stanner",
+      "display_name": "Hadley Stanner",
       "sport": "American Football",
       "sport_role": "running_back",
       "appearance": {
-        "edition_label": "Raiders 1990",
+        "edition_label": "Banshees 1990",
         "outfit_type": "football_pads_jersey",
         "candidate_number": "34",
         "display_number": null,
@@ -3839,12 +3839,12 @@
       "description": "Fantasy simulation profile: running back archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "lionel-messi",
-      "display_name": "Lionel Messi",
+      "id": "kieran-lommont",
+      "display_name": "Kieran Lommont",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
-        "edition_label": "Barcelona 2011-12",
+        "edition_label": "Pinecliff Wanderers 2011-12",
         "outfit_type": "soccer_kit",
         "candidate_number": "10",
         "display_number": null,
@@ -3898,12 +3898,12 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "cristiano-ronaldo",
-      "display_name": "Cristiano Ronaldo",
+      "id": "stellan-galegate",
+      "display_name": "Stellan Galegate",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
-        "edition_label": "Real Madrid 2013-14",
+        "edition_label": "Redby Wanderers 2013-14",
         "outfit_type": "soccer_kit",
         "candidate_number": "7",
         "display_number": null,
@@ -3957,8 +3957,8 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "pel",
-      "display_name": "Pelé",
+      "id": "linus-kelstead-pel",
+      "display_name": "Linus Kelstead",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
@@ -4016,8 +4016,8 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "diego-maradona",
-      "display_name": "Diego Maradona",
+      "id": "silas-quenline",
+      "display_name": "Silas Quenline",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
@@ -4075,8 +4075,8 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "zinedine-zidane",
-      "display_name": "Zinedine Zidane",
+      "id": "imara-jorham",
+      "display_name": "Imara Jorham",
       "sport": "Association Football",
       "sport_role": "soccer_midfielder",
       "appearance": {
@@ -4134,8 +4134,8 @@
       "description": "Fantasy simulation profile: soccer midfielder archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ronaldo-naz-rio",
-      "display_name": "Ronaldo Nazário",
+      "id": "hagen-jorby-ronaldo-naz-",
+      "display_name": "Hagen Jorby",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
@@ -4193,12 +4193,12 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ronaldinho",
-      "display_name": "Ronaldinho",
+      "id": "emeric-nevfield",
+      "display_name": "Emeric Nevfield",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
-        "edition_label": "Barcelona 2005-06",
+        "edition_label": "Pinecliff Wanderers 2005-06",
         "outfit_type": "soccer_kit",
         "candidate_number": "10",
         "display_number": null,
@@ -4252,8 +4252,8 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kylian-mbapp",
-      "display_name": "Kylian Mbappé",
+      "id": "rhett-fengate-kylian-mbapp",
+      "display_name": "Rhett Fengate",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
@@ -4311,8 +4311,8 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "neymar",
-      "display_name": "Neymar",
+      "id": "greer-ivesing",
+      "display_name": "Greer Ivesing",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
@@ -4370,12 +4370,12 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "thierry-henry",
-      "display_name": "Thierry Henry",
+      "id": "emeka-jasford",
+      "display_name": "Emeka Jasford",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
-        "edition_label": "Arsenal 2003-04",
+        "edition_label": "Embervale Harriers 2003-04",
         "outfit_type": "soccer_kit",
         "candidate_number": "14",
         "display_number": null,
@@ -4429,12 +4429,12 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "andr-s-iniesta",
-      "display_name": "Andrés Iniesta",
+      "id": "dalia-duncroft-andr-s-inies",
+      "display_name": "Dalia Duncroft",
       "sport": "Association Football",
       "sport_role": "soccer_midfielder",
       "appearance": {
-        "edition_label": "Barcelona 2010-11",
+        "edition_label": "Pinecliff Wanderers 2010-11",
         "outfit_type": "soccer_kit",
         "candidate_number": "8",
         "display_number": null,
@@ -4488,12 +4488,12 @@
       "description": "Fantasy simulation profile: soccer midfielder archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "xavi-hern-ndez",
-      "display_name": "Xavi Hernández",
+      "id": "osric-eskgate-xavi-hern-nd",
+      "display_name": "Osric Eskgate",
       "sport": "Association Football",
       "sport_role": "soccer_midfielder",
       "appearance": {
-        "edition_label": "Barcelona 2010-11",
+        "edition_label": "Pinecliff Wanderers 2010-11",
         "outfit_type": "soccer_kit",
         "candidate_number": "6",
         "display_number": null,
@@ -4547,8 +4547,8 @@
       "description": "Fantasy simulation profile: soccer midfielder archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "luka-modri",
-      "display_name": "Luka Modrić",
+      "id": "ambrose-wickett-luka-modri",
+      "display_name": "Ambrose Wickett",
       "sport": "Association Football",
       "sport_role": "soccer_midfielder",
       "appearance": {
@@ -4606,12 +4606,12 @@
       "description": "Fantasy simulation profile: soccer midfielder archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kevin-de-bruyne",
-      "display_name": "Kevin De Bruyne",
+      "id": "kaia-hartsby",
+      "display_name": "Kaia Hartsby",
       "sport": "Association Football",
       "sport_role": "soccer_midfielder",
       "appearance": {
-        "edition_label": "Manchester City 2022-23",
+        "edition_label": "Calbridge Wanderers 2022-23",
         "outfit_type": "soccer_kit",
         "candidate_number": "17",
         "display_number": null,
@@ -4665,12 +4665,12 @@
       "description": "Fantasy simulation profile: soccer midfielder archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "erling-haaland",
-      "display_name": "Erling Haaland",
+      "id": "chidi-branworth",
+      "display_name": "Chidi Branworth",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
-        "edition_label": "Manchester City 2022-23",
+        "edition_label": "Calbridge Wanderers 2022-23",
         "outfit_type": "soccer_kit",
         "candidate_number": "9",
         "display_number": null,
@@ -4724,12 +4724,12 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mohamed-salah",
-      "display_name": "Mohamed Salah",
+      "id": "ilan-eskley",
+      "display_name": "Ilan Eskley",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
-        "edition_label": "Liverpool 2017-18",
+        "edition_label": "Clayhurst Athletic 2017-18",
         "outfit_type": "soccer_kit",
         "candidate_number": "11",
         "display_number": null,
@@ -4783,12 +4783,12 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "robert-lewandowski",
-      "display_name": "Robert Lewandowski",
+      "id": "nolan-dunstead",
+      "display_name": "Nolan Dunstead",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
-        "edition_label": "Bayern Munich 2019-20",
+        "edition_label": "Fallhurst Athletic 2019-20",
         "outfit_type": "soccer_kit",
         "candidate_number": "9",
         "display_number": null,
@@ -4842,12 +4842,12 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "george-best",
-      "display_name": "George Best",
+      "id": "selah-jormont",
+      "display_name": "Selah Jormont",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
-        "edition_label": "Manchester United 1967-68",
+        "edition_label": "Clayhaven Athletic 1967-68",
         "outfit_type": "soccer_kit",
         "candidate_number": "7",
         "display_number": null,
@@ -4901,8 +4901,8 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "johan-cruyff",
-      "display_name": "Johan Cruyff",
+      "id": "chidi-branwood",
+      "display_name": "Chidi Branwood",
       "sport": "Association Football",
       "sport_role": "soccer_midfielder",
       "appearance": {
@@ -4960,8 +4960,8 @@
       "description": "Fantasy simulation profile: soccer midfielder archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "franz-beckenbauer",
-      "display_name": "Franz Beckenbauer",
+      "id": "emeric-cressmore",
+      "display_name": "Emeric Cressmore",
       "sport": "Association Football",
       "sport_role": "soccer_defender",
       "appearance": {
@@ -5019,12 +5019,12 @@
       "description": "Fantasy simulation profile: soccer defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "paolo-maldini",
-      "display_name": "Paolo Maldini",
+      "id": "seren-fenwell",
+      "display_name": "Seren Fenwell",
       "sport": "Association Football",
       "sport_role": "soccer_defender",
       "appearance": {
-        "edition_label": "AC Milan 2002-03",
+        "edition_label": "Westlake Rovers 2002-03",
         "outfit_type": "soccer_kit",
         "candidate_number": "3",
         "display_number": null,
@@ -5078,12 +5078,12 @@
       "description": "Fantasy simulation profile: soccer defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "sergio-ramos",
-      "display_name": "Sergio Ramos",
+      "id": "chidi-dunline",
+      "display_name": "Chidi Dunline",
       "sport": "Association Football",
       "sport_role": "soccer_defender",
       "appearance": {
-        "edition_label": "Real Madrid 2013-14",
+        "edition_label": "Redby Wanderers 2013-14",
         "outfit_type": "soccer_kit",
         "candidate_number": "4",
         "display_number": null,
@@ -5137,12 +5137,12 @@
       "description": "Fantasy simulation profile: soccer defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "virgil-van-dijk",
-      "display_name": "Virgil van Dijk",
+      "id": "jun-penson",
+      "display_name": "Jun Penson",
       "sport": "Association Football",
       "sport_role": "soccer_defender",
       "appearance": {
-        "edition_label": "Liverpool 2018-19",
+        "edition_label": "Clayhurst Athletic 2018-19",
         "outfit_type": "soccer_kit",
         "candidate_number": "4",
         "display_number": null,
@@ -5196,8 +5196,8 @@
       "description": "Fantasy simulation profile: soccer defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "manuel-neuer",
-      "display_name": "Manuel Neuer",
+      "id": "fenwick-sableston",
+      "display_name": "Fenwick Sableston",
       "sport": "Association Football",
       "sport_role": "soccer_keeper",
       "appearance": {
@@ -5255,8 +5255,8 @@
       "description": "Fantasy simulation profile: soccer keeper archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "gianluigi-buffon",
-      "display_name": "Gianluigi Buffon",
+      "id": "merritt-garvale",
+      "display_name": "Merritt Garvale",
       "sport": "Association Football",
       "sport_role": "soccer_keeper",
       "appearance": {
@@ -5314,8 +5314,8 @@
       "description": "Fantasy simulation profile: soccer keeper archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "marta",
-      "display_name": "Marta",
+      "id": "bayo-stansby",
+      "display_name": "Bayo Stansby",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
@@ -5373,8 +5373,8 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "alex-morgan",
-      "display_name": "Alex Morgan",
+      "id": "avalon-oaking",
+      "display_name": "Avalon Oaking",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
@@ -5432,8 +5432,8 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mia-hamm",
-      "display_name": "Mia Hamm",
+      "id": "maren-hartsby",
+      "display_name": "Maren Hartsby",
       "sport": "Association Football",
       "sport_role": "soccer_attacker",
       "appearance": {
@@ -5491,12 +5491,12 @@
       "description": "Fantasy simulation profile: soccer attacker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "alexia-putellas",
-      "display_name": "Alexia Putellas",
+      "id": "isolde-quillley",
+      "display_name": "Isolde Quillley",
       "sport": "Association Football",
       "sport_role": "soccer_midfielder",
       "appearance": {
-        "edition_label": "Barcelona 2021-22",
+        "edition_label": "Pinecliff Wanderers 2021-22",
         "outfit_type": "soccer_kit",
         "candidate_number": "11",
         "display_number": null,
@@ -5550,8 +5550,8 @@
       "description": "Fantasy simulation profile: soccer midfielder archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "aitana-bonmat",
-      "display_name": "Aitana Bonmatí",
+      "id": "joaquin-dalgate-aitana-bonma",
+      "display_name": "Joaquin Dalgate",
       "sport": "Association Football",
       "sport_role": "soccer_midfielder",
       "appearance": {
@@ -5609,12 +5609,12 @@
       "description": "Fantasy simulation profile: soccer midfielder archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "babe-ruth",
-      "display_name": "Babe Ruth",
+      "id": "cillian-aberfield",
+      "display_name": "Cillian Aberfield",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Yankees 1927",
+        "edition_label": "Sentinels 1927",
         "outfit_type": "baseball_jersey",
         "candidate_number": "3",
         "display_number": null,
@@ -5668,12 +5668,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "willie-mays",
-      "display_name": "Willie Mays",
+      "id": "thaddeus-vancevale",
+      "display_name": "Thaddeus Vancevale",
       "sport": "Baseball",
       "sport_role": "baseball_speed",
       "appearance": {
-        "edition_label": "Giants 1954",
+        "edition_label": "Crows 1954",
         "outfit_type": "baseball_jersey",
         "candidate_number": "24",
         "display_number": null,
@@ -5727,12 +5727,12 @@
       "description": "Fantasy simulation profile: baseball speed archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "hank-aaron",
-      "display_name": "Hank Aaron",
+      "id": "anders-jorard",
+      "display_name": "Anders Jorard",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Braves 1957",
+        "edition_label": "Gales 1957",
         "outfit_type": "baseball_jersey",
         "candidate_number": "44",
         "display_number": null,
@@ -5786,12 +5786,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "barry-bonds",
-      "display_name": "Barry Bonds",
+      "id": "yara-rookholt",
+      "display_name": "Yara Rookholt",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Giants 2001",
+        "edition_label": "Crows 2001",
         "outfit_type": "baseball_jersey",
         "candidate_number": "25",
         "display_number": null,
@@ -5845,12 +5845,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ted-williams",
-      "display_name": "Ted Williams",
+      "id": "cormac-sablevale",
+      "display_name": "Cormac Sablevale",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Red Sox 1941",
+        "edition_label": "Undertow 1941",
         "outfit_type": "baseball_jersey",
         "candidate_number": "9",
         "display_number": null,
@@ -5904,12 +5904,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jackie-robinson",
-      "display_name": "Jackie Robinson",
+      "id": "marisol-lindbrook",
+      "display_name": "Marisol Lindbrook",
       "sport": "Baseball",
       "sport_role": "baseball_speed",
       "appearance": {
-        "edition_label": "Dodgers 1949",
+        "edition_label": "Pathfinders 1949",
         "outfit_type": "baseball_jersey",
         "candidate_number": "42",
         "display_number": null,
@@ -5963,12 +5963,12 @@
       "description": "Fantasy simulation profile: baseball speed archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mickey-mantle",
-      "display_name": "Mickey Mantle",
+      "id": "idris-thorncroft",
+      "display_name": "Idris Thorncroft",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Yankees 1956",
+        "edition_label": "Sentinels 1956",
         "outfit_type": "baseball_jersey",
         "candidate_number": "7",
         "display_number": null,
@@ -6022,12 +6022,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ken-griffey-jr",
-      "display_name": "Ken Griffey Jr.",
+      "id": "cedric-marley",
+      "display_name": "Cedric Marley",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Mariners 1997",
+        "edition_label": "Nightjars 1997",
         "outfit_type": "baseball_jersey",
         "candidate_number": "24",
         "display_number": null,
@@ -6081,12 +6081,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "derek-jeter",
-      "display_name": "Derek Jeter",
+      "id": "yannick-morman",
+      "display_name": "Yannick Morman",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Yankees 1999",
+        "edition_label": "Sentinels 1999",
         "outfit_type": "baseball_jersey",
         "candidate_number": "2",
         "display_number": null,
@@ -6140,12 +6140,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "alex-rodriguez",
-      "display_name": "Alex Rodriguez",
+      "id": "teodor-dracombe",
+      "display_name": "Teodor Dracombe",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Yankees 2007",
+        "edition_label": "Sentinels 2007",
         "outfit_type": "baseball_jersey",
         "candidate_number": "13",
         "display_number": null,
@@ -6199,12 +6199,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "shohei-ohtani",
-      "display_name": "Shohei Ohtani",
+      "id": "alani-larworth",
+      "display_name": "Alani Larworth",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Dodgers 2024",
+        "edition_label": "Pathfinders 2024",
         "outfit_type": "baseball_jersey",
         "candidate_number": "17",
         "display_number": null,
@@ -6258,12 +6258,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mike-trout",
-      "display_name": "Mike Trout",
+      "id": "calla-fenvale",
+      "display_name": "Calla Fenvale",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Angels 2012",
+        "edition_label": "Shrikes 2012",
         "outfit_type": "baseball_jersey",
         "candidate_number": "27",
         "display_number": null,
@@ -6317,12 +6317,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "albert-pujols",
-      "display_name": "Albert Pujols",
+      "id": "lyra-pellsby",
+      "display_name": "Lyra Pellsby",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "Cardinals 2009",
+        "edition_label": "Cartographers 2009",
         "outfit_type": "baseball_jersey",
         "candidate_number": "5",
         "display_number": null,
@@ -6376,12 +6376,12 @@
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ichiro-suzuki",
-      "display_name": "Ichiro Suzuki",
+      "id": "leander-sablewood",
+      "display_name": "Leander Sablewood",
       "sport": "Baseball",
       "sport_role": "baseball_speed",
       "appearance": {
-        "edition_label": "Mariners 2004",
+        "edition_label": "Nightjars 2004",
         "outfit_type": "baseball_jersey",
         "candidate_number": "51",
         "display_number": null,
@@ -6435,12 +6435,12 @@
       "description": "Fantasy simulation profile: baseball speed archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "rickey-henderson",
-      "display_name": "Rickey Henderson",
+      "id": "florian-freymere",
+      "display_name": "Florian Freymere",
       "sport": "Baseball",
       "sport_role": "baseball_speed",
       "appearance": {
-        "edition_label": "Athletics 1982",
+        "edition_label": "Foundry 1982",
         "outfit_type": "baseball_jersey",
         "candidate_number": "24",
         "display_number": null,
@@ -6494,12 +6494,12 @@
       "description": "Fantasy simulation profile: baseball speed archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "pedro-mart-nez",
-      "display_name": "Pedro Martínez",
+      "id": "noa-sablener-pedro-mart-n",
+      "display_name": "Noa Sablener",
       "sport": "Baseball",
       "sport_role": "baseball_pitcher",
       "appearance": {
-        "edition_label": "Red Sox 1999",
+        "edition_label": "Undertow 1999",
         "outfit_type": "baseball_jersey",
         "candidate_number": "45",
         "display_number": null,
@@ -6553,12 +6553,12 @@
       "description": "Fantasy simulation profile: baseball pitcher archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "randy-johnson",
-      "display_name": "Randy Johnson",
+      "id": "davin-belwin",
+      "display_name": "Davin Belwin",
       "sport": "Baseball",
       "sport_role": "baseball_pitcher",
       "appearance": {
-        "edition_label": "Diamondbacks 2001",
+        "edition_label": "Zebras 2001",
         "outfit_type": "baseball_jersey",
         "candidate_number": "51",
         "display_number": null,
@@ -6612,12 +6612,12 @@
       "description": "Fantasy simulation profile: baseball pitcher archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "nolan-ryan",
-      "display_name": "Nolan Ryan",
+      "id": "haru-thornson",
+      "display_name": "Haru Thornson",
       "sport": "Baseball",
       "sport_role": "baseball_pitcher",
       "appearance": {
-        "edition_label": "Rangers 1991",
+        "edition_label": "Harpooners 1991",
         "outfit_type": "baseball_jersey",
         "candidate_number": "34",
         "display_number": null,
@@ -6671,12 +6671,12 @@
       "description": "Fantasy simulation profile: baseball pitcher archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "sandy-koufax",
-      "display_name": "Sandy Koufax",
+      "id": "saoirse-galelow",
+      "display_name": "Saoirse Galelow",
       "sport": "Baseball",
       "sport_role": "baseball_pitcher",
       "appearance": {
-        "edition_label": "Dodgers 1965",
+        "edition_label": "Pathfinders 1965",
         "outfit_type": "baseball_jersey",
         "candidate_number": "32",
         "display_number": null,
@@ -6730,12 +6730,12 @@
       "description": "Fantasy simulation profile: baseball pitcher archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mariano-rivera",
-      "display_name": "Mariano Rivera",
+      "id": "ines-veywood",
+      "display_name": "Ines Veywood",
       "sport": "Baseball",
       "sport_role": "baseball_pitcher",
       "appearance": {
-        "edition_label": "Yankees 2004",
+        "edition_label": "Sentinels 2004",
         "outfit_type": "baseball_jersey",
         "candidate_number": "42",
         "display_number": null,
@@ -6789,12 +6789,12 @@
       "description": "Fantasy simulation profile: baseball pitcher archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "wayne-gretzky",
-      "display_name": "Wayne Gretzky",
+      "id": "sawyer-corrfield",
+      "display_name": "Sawyer Corrfield",
       "sport": "Ice Hockey",
       "sport_role": "hockey_forward",
       "appearance": {
-        "edition_label": "Oilers 1983-84",
+        "edition_label": "Rapids 1983-84",
         "outfit_type": "hockey_jersey",
         "candidate_number": "99",
         "display_number": null,
@@ -6848,12 +6848,12 @@
       "description": "Fantasy simulation profile: hockey forward archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mario-lemieux",
-      "display_name": "Mario Lemieux",
+      "id": "holt-drawick",
+      "display_name": "Holt Drawick",
       "sport": "Ice Hockey",
       "sport_role": "hockey_forward",
       "appearance": {
-        "edition_label": "Penguins 1988-89",
+        "edition_label": "Ibexes 1988-89",
         "outfit_type": "hockey_jersey",
         "candidate_number": "66",
         "display_number": null,
@@ -6907,12 +6907,12 @@
       "description": "Fantasy simulation profile: hockey forward archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "sidney-crosby",
-      "display_name": "Sidney Crosby",
+      "id": "keaton-harting",
+      "display_name": "Keaton Harting",
       "sport": "Ice Hockey",
       "sport_role": "hockey_forward",
       "appearance": {
-        "edition_label": "Penguins 2016-17",
+        "edition_label": "Ibexes 2016-17",
         "outfit_type": "hockey_jersey",
         "candidate_number": "87",
         "display_number": null,
@@ -6966,12 +6966,12 @@
       "description": "Fantasy simulation profile: hockey forward archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "alex-ovechkin",
-      "display_name": "Alex Ovechkin",
+      "id": "paloma-marmore",
+      "display_name": "Paloma Marmore",
       "sport": "Ice Hockey",
       "sport_role": "hockey_forward",
       "appearance": {
-        "edition_label": "Capitals 2007-08",
+        "edition_label": "Skyhawks 2007-08",
         "outfit_type": "hockey_jersey",
         "candidate_number": "8",
         "display_number": null,
@@ -7025,12 +7025,12 @@
       "description": "Fantasy simulation profile: hockey forward archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "connor-mcdavid",
-      "display_name": "Connor McDavid",
+      "id": "thaddeus-stangate",
+      "display_name": "Thaddeus Stangate",
       "sport": "Ice Hockey",
       "sport_role": "hockey_forward",
       "appearance": {
-        "edition_label": "Oilers 2022-23",
+        "edition_label": "Rapids 2022-23",
         "outfit_type": "hockey_jersey",
         "candidate_number": "97",
         "display_number": null,
@@ -7084,12 +7084,12 @@
       "description": "Fantasy simulation profile: hockey forward archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "gordie-howe",
-      "display_name": "Gordie Howe",
+      "id": "kaia-freyner",
+      "display_name": "Kaia Freyner",
       "sport": "Ice Hockey",
       "sport_role": "hockey_forward",
       "appearance": {
-        "edition_label": "Red Wings 1952-53",
+        "edition_label": "Voyagers 1952-53",
         "outfit_type": "hockey_jersey",
         "candidate_number": "9",
         "display_number": null,
@@ -7143,12 +7143,12 @@
       "description": "Fantasy simulation profile: hockey forward archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "bobby-orr",
-      "display_name": "Bobby Orr",
+      "id": "rhett-brackett",
+      "display_name": "Rhett Brackett",
       "sport": "Ice Hockey",
       "sport_role": "hockey_defender",
       "appearance": {
-        "edition_label": "Bruins 1969-70",
+        "edition_label": "Cliffhangers 1969-70",
         "outfit_type": "hockey_jersey",
         "candidate_number": "4",
         "display_number": null,
@@ -7202,12 +7202,12 @@
       "description": "Fantasy simulation profile: hockey defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jarom-r-j-gr",
-      "display_name": "Jaromír Jágr",
+      "id": "dashiell-kessmere-jarom-r-j-gr",
+      "display_name": "Dashiell Kessmere",
       "sport": "Ice Hockey",
       "sport_role": "hockey_forward",
       "appearance": {
-        "edition_label": "Penguins 1998-99",
+        "edition_label": "Ibexes 1998-99",
         "outfit_type": "hockey_jersey",
         "candidate_number": "68",
         "display_number": null,
@@ -7261,12 +7261,12 @@
       "description": "Fantasy simulation profile: hockey forward archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "patrick-kane",
-      "display_name": "Patrick Kane",
+      "id": "mateo-wickett",
+      "display_name": "Mateo Wickett",
       "sport": "Ice Hockey",
       "sport_role": "hockey_forward",
       "appearance": {
-        "edition_label": "Blackhawks 2015-16",
+        "edition_label": "Vanguard 2015-16",
         "outfit_type": "hockey_jersey",
         "candidate_number": "88",
         "display_number": null,
@@ -7320,12 +7320,12 @@
       "description": "Fantasy simulation profile: hockey forward archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jonathan-toews",
-      "display_name": "Jonathan Toews",
+      "id": "selah-thornstead",
+      "display_name": "Selah Thornstead",
       "sport": "Ice Hockey",
       "sport_role": "hockey_forward",
       "appearance": {
-        "edition_label": "Blackhawks 2012-13",
+        "edition_label": "Vanguard 2012-13",
         "outfit_type": "hockey_jersey",
         "candidate_number": "19",
         "display_number": null,
@@ -7379,12 +7379,12 @@
       "description": "Fantasy simulation profile: hockey forward archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "dominik-ha-ek",
-      "display_name": "Dominik Hašek",
+      "id": "yara-jaswick-dominik-ha-e",
+      "display_name": "Yara Jaswick",
       "sport": "Ice Hockey",
       "sport_role": "hockey_goalie",
       "appearance": {
-        "edition_label": "Sabres 1997-98",
+        "edition_label": "Copperheads 1997-98",
         "outfit_type": "hockey_jersey",
         "candidate_number": "39",
         "display_number": null,
@@ -7438,12 +7438,12 @@
       "description": "Fantasy simulation profile: hockey goalie archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "martin-brodeur",
-      "display_name": "Martin Brodeur",
+      "id": "beckett-veyfield",
+      "display_name": "Beckett Veyfield",
       "sport": "Ice Hockey",
       "sport_role": "hockey_goalie",
       "appearance": {
-        "edition_label": "Devils 2002-03",
+        "edition_label": "Lionfish 2002-03",
         "outfit_type": "hockey_jersey",
         "candidate_number": "30",
         "display_number": null,
@@ -7497,12 +7497,12 @@
       "description": "Fantasy simulation profile: hockey goalie archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "nicklas-lidstr-m",
-      "display_name": "Nicklas Lidström",
+      "id": "cerys-jasbrook-nicklas-lids",
+      "display_name": "Cerys Jasbrook",
       "sport": "Ice Hockey",
       "sport_role": "hockey_defender",
       "appearance": {
-        "edition_label": "Red Wings 2007-08",
+        "edition_label": "Voyagers 2007-08",
         "outfit_type": "hockey_jersey",
         "candidate_number": "5",
         "display_number": null,
@@ -7556,12 +7556,12 @@
       "description": "Fantasy simulation profile: hockey defender archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "carey-price",
-      "display_name": "Carey Price",
+      "id": "jory-quillman",
+      "display_name": "Jory Quillman",
       "sport": "Ice Hockey",
       "sport_role": "hockey_goalie",
       "appearance": {
-        "edition_label": "Canadiens 2014-15",
+        "edition_label": "Riveters 2014-15",
         "outfit_type": "hockey_jersey",
         "candidate_number": "31",
         "display_number": null,
@@ -7615,8 +7615,8 @@
       "description": "Fantasy simulation profile: hockey goalie archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "hilary-knight",
-      "display_name": "Hilary Knight",
+      "id": "emeka-faler",
+      "display_name": "Emeka Faler",
       "sport": "Ice Hockey",
       "sport_role": "hockey_forward",
       "appearance": {
@@ -7674,8 +7674,8 @@
       "description": "Fantasy simulation profile: hockey forward archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "muhammad-ali",
-      "display_name": "Muhammad Ali",
+      "id": "sloane-caling",
+      "display_name": "Sloane Caling",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -7733,8 +7733,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mike-tyson",
-      "display_name": "Mike Tyson",
+      "id": "tobiah-thorning",
+      "display_name": "Tobiah Thorning",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -7792,8 +7792,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "floyd-mayweather-jr",
-      "display_name": "Floyd Mayweather Jr.",
+      "id": "cormac-uxster",
+      "display_name": "Cormac Uxster",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -7851,8 +7851,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "manny-pacquiao",
-      "display_name": "Manny Pacquiao",
+      "id": "emeka-selmore",
+      "display_name": "Emeka Selmore",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -7910,8 +7910,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "sugar-ray-robinson",
-      "display_name": "Sugar Ray Robinson",
+      "id": "sawyer-treby",
+      "display_name": "Sawyer Treby",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -7969,8 +7969,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "sugar-ray-leonard",
-      "display_name": "Sugar Ray Leonard",
+      "id": "reid-halline",
+      "display_name": "Reid Halline",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -8028,8 +8028,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "joe-frazier",
-      "display_name": "Joe Frazier",
+      "id": "kasimir-jasfield",
+      "display_name": "Kasimir Jasfield",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -8087,8 +8087,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "george-foreman",
-      "display_name": "George Foreman",
+      "id": "declan-aberow",
+      "display_name": "Declan Aberow",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -8146,8 +8146,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "joe-louis",
-      "display_name": "Joe Louis",
+      "id": "quillon-mabard",
+      "display_name": "Quillon Mabard",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -8205,8 +8205,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "rocky-marciano",
-      "display_name": "Rocky Marciano",
+      "id": "dario-calston",
+      "display_name": "Dario Calston",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -8264,8 +8264,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "roberto-dur-n",
-      "display_name": "Roberto Durán",
+      "id": "rafferty-ulmfield-roberto-dur-",
+      "display_name": "Rafferty Ulmfield",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -8323,8 +8323,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "canelo-lvarez",
-      "display_name": "Canelo Álvarez",
+      "id": "thaddeus-ingleer-canelo-lvare",
+      "display_name": "Thaddeus Ingleer",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -8382,8 +8382,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "claressa-shields",
-      "display_name": "Claressa Shields",
+      "id": "maren-tremore",
+      "display_name": "Maren Tremore",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -8441,8 +8441,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "katie-taylor",
-      "display_name": "Katie Taylor",
+      "id": "stellan-pellhurst",
+      "display_name": "Stellan Pellhurst",
       "sport": "Boxing & MMA",
       "sport_role": "boxer",
       "appearance": {
@@ -8500,8 +8500,8 @@
       "description": "Fantasy simulation profile: boxer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "conor-mcgregor",
-      "display_name": "Conor McGregor",
+      "id": "jonah-seldale",
+      "display_name": "Jonah Seldale",
       "sport": "Boxing & MMA",
       "sport_role": "mma_striker",
       "appearance": {
@@ -8559,8 +8559,8 @@
       "description": "Fantasy simulation profile: mma striker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "khabib-nurmagomedov",
-      "display_name": "Khabib Nurmagomedov",
+      "id": "ezra-morner",
+      "display_name": "Ezra Morner",
       "sport": "Boxing & MMA",
       "sport_role": "mma_grappler",
       "appearance": {
@@ -8618,8 +8618,8 @@
       "description": "Fantasy simulation profile: mma grappler archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jon-jones",
-      "display_name": "Jon Jones",
+      "id": "jory-hartcroft",
+      "display_name": "Jory Hartcroft",
       "sport": "Boxing & MMA",
       "sport_role": "mma_grappler",
       "appearance": {
@@ -8677,8 +8677,8 @@
       "description": "Fantasy simulation profile: mma grappler archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "georges-st-pierre",
-      "display_name": "Georges St-Pierre",
+      "id": "keira-radmore",
+      "display_name": "Keira Radmore",
       "sport": "Boxing & MMA",
       "sport_role": "mma_grappler",
       "appearance": {
@@ -8736,8 +8736,8 @@
       "description": "Fantasy simulation profile: mma grappler archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "anderson-silva",
-      "display_name": "Anderson Silva",
+      "id": "jessa-eskdale",
+      "display_name": "Jessa Eskdale",
       "sport": "Boxing & MMA",
       "sport_role": "mma_striker",
       "appearance": {
@@ -8795,8 +8795,8 @@
       "description": "Fantasy simulation profile: mma striker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "amanda-nunes",
-      "display_name": "Amanda Nunes",
+      "id": "tomas-sablewood",
+      "display_name": "Tomas Sablewood",
       "sport": "Boxing & MMA",
       "sport_role": "mma_striker",
       "appearance": {
@@ -8854,8 +8854,8 @@
       "description": "Fantasy simulation profile: mma striker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ronda-rousey",
-      "display_name": "Ronda Rousey",
+      "id": "esme-larthorpe",
+      "display_name": "Esme Larthorpe",
       "sport": "Boxing & MMA",
       "sport_role": "mma_grappler",
       "appearance": {
@@ -8913,8 +8913,8 @@
       "description": "Fantasy simulation profile: mma grappler archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "valentina-shevchenko",
-      "display_name": "Valentina Shevchenko",
+      "id": "haru-norvale",
+      "display_name": "Haru Norvale",
       "sport": "Boxing & MMA",
       "sport_role": "mma_striker",
       "appearance": {
@@ -8972,8 +8972,8 @@
       "description": "Fantasy simulation profile: mma striker archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "usain-bolt",
-      "display_name": "Usain Bolt",
+      "id": "avalon-quenmere",
+      "display_name": "Avalon Quenmere",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9031,8 +9031,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "carl-lewis",
-      "display_name": "Carl Lewis",
+      "id": "arlo-branbrook",
+      "display_name": "Arlo Branbrook",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9090,8 +9090,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "florence-griffith-joyner",
-      "display_name": "Florence Griffith Joyner",
+      "id": "una-dalford",
+      "display_name": "Una Dalford",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9149,8 +9149,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "allyson-felix",
-      "display_name": "Allyson Felix",
+      "id": "seren-fenridge",
+      "display_name": "Seren Fenridge",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9208,8 +9208,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "shelly-ann-fraser-pryce",
-      "display_name": "Shelly-Ann Fraser-Pryce",
+      "id": "talia-grimwell",
+      "display_name": "Talia Grimwell",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9267,8 +9267,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "elaine-thompson-herah",
-      "display_name": "Elaine Thompson-Herah",
+      "id": "cormac-galeridge",
+      "display_name": "Cormac Galeridge",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9326,8 +9326,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "noah-lyles",
-      "display_name": "Noah Lyles",
+      "id": "orrin-belwell",
+      "display_name": "Orrin Belwell",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9385,8 +9385,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "michael-johnson",
-      "display_name": "Michael Johnson",
+      "id": "jasper-corrcombe",
+      "display_name": "Jasper Corrcombe",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9444,8 +9444,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "wayde-van-niekerk",
-      "display_name": "Wayde van Niekerk",
+      "id": "fenwick-vancemont",
+      "display_name": "Fenwick Vancemont",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9503,8 +9503,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jesse-owens",
-      "display_name": "Jesse Owens",
+      "id": "keaton-fenett",
+      "display_name": "Keaton Fenett",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9562,8 +9562,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "eliud-kipchoge",
-      "display_name": "Eliud Kipchoge",
+      "id": "evander-radline",
+      "display_name": "Evander Radline",
       "sport": "Track & Field",
       "sport_role": "distance_runner",
       "appearance": {
@@ -9621,8 +9621,8 @@
       "description": "Fantasy simulation profile: distance runner archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "haile-gebrselassie",
-      "display_name": "Haile Gebrselassie",
+      "id": "stellan-lindridge",
+      "display_name": "Stellan Lindridge",
       "sport": "Track & Field",
       "sport_role": "distance_runner",
       "appearance": {
@@ -9680,8 +9680,8 @@
       "description": "Fantasy simulation profile: distance runner archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kenenisa-bekele",
-      "display_name": "Kenenisa Bekele",
+      "id": "dax-garbrook",
+      "display_name": "Dax Garbrook",
       "sport": "Track & Field",
       "sport_role": "distance_runner",
       "appearance": {
@@ -9739,8 +9739,8 @@
       "description": "Fantasy simulation profile: distance runner archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mo-farah",
-      "display_name": "Mo Farah",
+      "id": "lennox-oakstead",
+      "display_name": "Lennox Oakstead",
       "sport": "Track & Field",
       "sport_role": "distance_runner",
       "appearance": {
@@ -9798,8 +9798,8 @@
       "description": "Fantasy simulation profile: distance runner archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "sydney-mclaughlin-levrone",
-      "display_name": "Sydney McLaughlin-Levrone",
+      "id": "ezra-kelwell",
+      "display_name": "Ezra Kelwell",
       "sport": "Track & Field",
       "sport_role": "sprinter",
       "appearance": {
@@ -9857,8 +9857,8 @@
       "description": "Fantasy simulation profile: sprinter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "armand-duplantis",
-      "display_name": "Armand Duplantis",
+      "id": "yara-dalby",
+      "display_name": "Yara Dalby",
       "sport": "Track & Field",
       "sport_role": "field_athlete",
       "appearance": {
@@ -9916,8 +9916,8 @@
       "description": "Fantasy simulation profile: field athlete archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "yulimar-rojas",
-      "display_name": "Yulimar Rojas",
+      "id": "landry-lindby",
+      "display_name": "Landry Lindby",
       "sport": "Track & Field",
       "sport_role": "field_athlete",
       "appearance": {
@@ -9975,8 +9975,8 @@
       "description": "Fantasy simulation profile: field athlete archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jackie-joyner-kersee",
-      "display_name": "Jackie Joyner-Kersee",
+      "id": "selah-kirkton",
+      "display_name": "Selah Kirkton",
       "sport": "Track & Field",
       "sport_role": "field_athlete",
       "appearance": {
@@ -10034,8 +10034,8 @@
       "description": "Fantasy simulation profile: field athlete archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "michael-phelps",
-      "display_name": "Michael Phelps",
+      "id": "elric-ingleden",
+      "display_name": "Elric Ingleden",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10093,8 +10093,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "katie-ledecky",
-      "display_name": "Katie Ledecky",
+      "id": "imara-kelcroft",
+      "display_name": "Imara Kelcroft",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10152,8 +10152,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "caeleb-dressel",
-      "display_name": "Caeleb Dressel",
+      "id": "lachlan-pellthorpe",
+      "display_name": "Lachlan Pellthorpe",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10211,8 +10211,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mark-spitz",
-      "display_name": "Mark Spitz",
+      "id": "willa-morcroft",
+      "display_name": "Willa Morcroft",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10270,8 +10270,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ian-thorpe",
-      "display_name": "Ian Thorpe",
+      "id": "noa-fenton",
+      "display_name": "Noa Fenton",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10329,8 +10329,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ryan-lochte",
-      "display_name": "Ryan Lochte",
+      "id": "jasper-prysby",
+      "display_name": "Jasper Prysby",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10388,8 +10388,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "adam-peaty",
-      "display_name": "Adam Peaty",
+      "id": "brooks-freyden",
+      "display_name": "Brooks Freyden",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10447,8 +10447,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "sarah-sj-str-m",
-      "display_name": "Sarah Sjöström",
+      "id": "quentin-kessholt-sarah-sj-str",
+      "display_name": "Quentin Kessholt",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10506,8 +10506,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "simone-manuel",
-      "display_name": "Simone Manuel",
+      "id": "linus-veycroft",
+      "display_name": "Linus Veycroft",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10565,8 +10565,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "missy-franklin",
-      "display_name": "Missy Franklin",
+      "id": "ulric-ulmthorpe",
+      "display_name": "Ulric Ulmthorpe",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10624,8 +10624,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kristin-otto",
-      "display_name": "Kristin Otto",
+      "id": "brennan-kirkvale",
+      "display_name": "Brennan Kirkvale",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10683,8 +10683,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "alexander-popov",
-      "display_name": "Alexander Popov",
+      "id": "leander-uxworth",
+      "display_name": "Leander Uxworth",
       "sport": "Swimming",
       "sport_role": "swimmer",
       "appearance": {
@@ -10742,8 +10742,8 @@
       "description": "Fantasy simulation profile: swimmer archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "serena-williams",
-      "display_name": "Serena Williams",
+      "id": "calla-inglemore",
+      "display_name": "Calla Inglemore",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -10801,8 +10801,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "venus-williams",
-      "display_name": "Venus Williams",
+      "id": "thaddeus-quillwin",
+      "display_name": "Thaddeus Quillwin",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -10860,8 +10860,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "roger-federer",
-      "display_name": "Roger Federer",
+      "id": "kofi-lomwood",
+      "display_name": "Kofi Lomwood",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -10919,8 +10919,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "rafael-nadal",
-      "display_name": "Rafael Nadal",
+      "id": "rafferty-rosbrook",
+      "display_name": "Rafferty Rosbrook",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -10978,8 +10978,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "novak-djokovic",
-      "display_name": "Novak Djokovic",
+      "id": "xiomara-prycroft",
+      "display_name": "Xiomara Prycroft",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11037,8 +11037,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "carlos-alcaraz",
-      "display_name": "Carlos Alcaraz",
+      "id": "fenwick-woldemere",
+      "display_name": "Fenwick Woldemere",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11096,8 +11096,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jannik-sinner",
-      "display_name": "Jannik Sinner",
+      "id": "lorcan-rosworth",
+      "display_name": "Lorcan Rosworth",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11155,8 +11155,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "steffi-graf",
-      "display_name": "Steffi Graf",
+      "id": "farah-aberner",
+      "display_name": "Farah Aberner",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11214,8 +11214,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "martina-navratilova",
-      "display_name": "Martina Navratilova",
+      "id": "ivo-halwood",
+      "display_name": "Ivo Halwood",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11273,8 +11273,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "chris-evert",
-      "display_name": "Chris Evert",
+      "id": "osric-draow",
+      "display_name": "Osric Draow",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11332,8 +11332,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "billie-jean-king",
-      "display_name": "Billie Jean King",
+      "id": "rafferty-norton",
+      "display_name": "Rafferty Norton",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11391,8 +11391,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "pete-sampras",
-      "display_name": "Pete Sampras",
+      "id": "finnian-nevford",
+      "display_name": "Finnian Nevford",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11450,8 +11450,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "andre-agassi",
-      "display_name": "Andre Agassi",
+      "id": "kai-radton",
+      "display_name": "Kai Radton",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11509,8 +11509,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "bj-rn-borg",
-      "display_name": "Björn Borg",
+      "id": "vesper-lomcombe-bj-rn-borg",
+      "display_name": "Vesper Lomcombe",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11568,8 +11568,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "naomi-osaka",
-      "display_name": "Naomi Osaka",
+      "id": "bram-vancecombe",
+      "display_name": "Bram Vancecombe",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11627,8 +11627,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "iga-wi-tek",
-      "display_name": "Iga Świątek",
+      "id": "declan-talline-iga-wi-tek",
+      "display_name": "Declan Talline",
       "sport": "Tennis",
       "sport_role": "other",
       "appearance": {
@@ -11686,8 +11686,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "simone-biles",
-      "display_name": "Simone Biles",
+      "id": "bayo-hollinline",
+      "display_name": "Bayo Hollinline",
       "sport": "Gymnastics",
       "sport_role": "gymnast",
       "appearance": {
@@ -11745,8 +11745,8 @@
       "description": "Fantasy simulation profile: gymnast archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "nadia-com-neci",
-      "display_name": "Nadia Comăneci",
+      "id": "remy-ellingvale-nadia-com-ne",
+      "display_name": "Remy Ellingvale",
       "sport": "Gymnastics",
       "sport_role": "gymnast",
       "appearance": {
@@ -11804,8 +11804,8 @@
       "description": "Fantasy simulation profile: gymnast archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "suni-lee",
-      "display_name": "Suni Lee",
+      "id": "declan-ivesow",
+      "display_name": "Declan Ivesow",
       "sport": "Gymnastics",
       "sport_role": "gymnast",
       "appearance": {
@@ -11863,8 +11863,8 @@
       "description": "Fantasy simulation profile: gymnast archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "gabby-douglas",
-      "display_name": "Gabby Douglas",
+      "id": "lachlan-vancecombe",
+      "display_name": "Lachlan Vancecombe",
       "sport": "Gymnastics",
       "sport_role": "gymnast",
       "appearance": {
@@ -11922,8 +11922,8 @@
       "description": "Fantasy simulation profile: gymnast archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "aly-raisman",
-      "display_name": "Aly Raisman",
+      "id": "quillon-kirkcombe",
+      "display_name": "Quillon Kirkcombe",
       "sport": "Gymnastics",
       "sport_role": "gymnast",
       "appearance": {
@@ -11981,8 +11981,8 @@
       "description": "Fantasy simulation profile: gymnast archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kohei-uchimura",
-      "display_name": "Kohei Uchimura",
+      "id": "kieran-pellard",
+      "display_name": "Kieran Pellard",
       "sport": "Gymnastics",
       "sport_role": "gymnast",
       "appearance": {
@@ -12040,8 +12040,8 @@
       "description": "Fantasy simulation profile: gymnast archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "daiki-hashimoto",
-      "display_name": "Daiki Hashimoto",
+      "id": "juno-stanstead",
+      "display_name": "Juno Stanstead",
       "sport": "Gymnastics",
       "sport_role": "gymnast",
       "appearance": {
@@ -12099,8 +12099,8 @@
       "description": "Fantasy simulation profile: gymnast archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "rebeca-andrade",
-      "display_name": "Rebeca Andrade",
+      "id": "bastian-laring",
+      "display_name": "Bastian Laring",
       "sport": "Gymnastics",
       "sport_role": "gymnast",
       "appearance": {
@@ -12158,8 +12158,8 @@
       "description": "Fantasy simulation profile: gymnast archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "olga-korbut",
-      "display_name": "Olga Korbut",
+      "id": "corbin-halson",
+      "display_name": "Corbin Halson",
       "sport": "Gymnastics",
       "sport_role": "gymnast",
       "appearance": {
@@ -12217,8 +12217,8 @@
       "description": "Fantasy simulation profile: gymnast archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "larisa-latynina",
-      "display_name": "Larisa Latynina",
+      "id": "wren-uxgate",
+      "display_name": "Wren Uxgate",
       "sport": "Gymnastics",
       "sport_role": "gymnast",
       "appearance": {
@@ -12276,8 +12276,8 @@
       "description": "Fantasy simulation profile: gymnast archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "tiger-woods",
-      "display_name": "Tiger Woods",
+      "id": "marisol-veyham",
+      "display_name": "Marisol Veyham",
       "sport": "Golf",
       "sport_role": "golf_precision",
       "appearance": {
@@ -12335,8 +12335,8 @@
       "description": "Fantasy simulation profile: golf precision archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jack-nicklaus",
-      "display_name": "Jack Nicklaus",
+      "id": "paloma-sablener",
+      "display_name": "Paloma Sablener",
       "sport": "Golf",
       "sport_role": "golf_precision",
       "appearance": {
@@ -12394,8 +12394,8 @@
       "description": "Fantasy simulation profile: golf precision archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "arnold-palmer",
-      "display_name": "Arnold Palmer",
+      "id": "eira-jasner",
+      "display_name": "Eira Jasner",
       "sport": "Golf",
       "sport_role": "golf_precision",
       "appearance": {
@@ -12453,8 +12453,8 @@
       "description": "Fantasy simulation profile: golf precision archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "rory-mcilroy",
-      "display_name": "Rory McIlroy",
+      "id": "ardell-grimworth",
+      "display_name": "Ardell Grimworth",
       "sport": "Golf",
       "sport_role": "golf_precision",
       "appearance": {
@@ -12512,8 +12512,8 @@
       "description": "Fantasy simulation profile: golf precision archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "scottie-scheffler",
-      "display_name": "Scottie Scheffler",
+      "id": "femi-cresshurst",
+      "display_name": "Femi Cresshurst",
       "sport": "Golf",
       "sport_role": "golf_precision",
       "appearance": {
@@ -12571,8 +12571,8 @@
       "description": "Fantasy simulation profile: golf precision archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "phil-mickelson",
-      "display_name": "Phil Mickelson",
+      "id": "beckett-dalgate",
+      "display_name": "Beckett Dalgate",
       "sport": "Golf",
       "sport_role": "golf_precision",
       "appearance": {
@@ -12630,8 +12630,8 @@
       "description": "Fantasy simulation profile: golf precision archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "brooks-koepka",
-      "display_name": "Brooks Koepka",
+      "id": "orrin-ivesston",
+      "display_name": "Orrin Ivesston",
       "sport": "Golf",
       "sport_role": "golf_precision",
       "appearance": {
@@ -12689,8 +12689,8 @@
       "description": "Fantasy simulation profile: golf precision archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "nelly-korda",
-      "display_name": "Nelly Korda",
+      "id": "anders-falard",
+      "display_name": "Anders Falard",
       "sport": "Golf",
       "sport_role": "golf_precision",
       "appearance": {
@@ -12748,8 +12748,8 @@
       "description": "Fantasy simulation profile: golf precision archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "annika-s-renstam",
-      "display_name": "Annika Sörenstam",
+      "id": "tamsin-hollinbrook-annika-s-ren",
+      "display_name": "Tamsin Hollinbrook",
       "sport": "Golf",
       "sport_role": "golf_precision",
       "appearance": {
@@ -12807,8 +12807,8 @@
       "description": "Fantasy simulation profile: golf precision archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "lydia-ko",
-      "display_name": "Lydia Ko",
+      "id": "anouk-sablemere",
+      "display_name": "Anouk Sablemere",
       "sport": "Golf",
       "sport_role": "golf_precision",
       "appearance": {
@@ -12866,8 +12866,8 @@
       "description": "Fantasy simulation profile: golf precision archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "eddy-merckx",
-      "display_name": "Eddy Merckx",
+      "id": "corbin-cressow",
+      "display_name": "Corbin Cressow",
       "sport": "Cycling",
       "sport_role": "cycling_endurance",
       "appearance": {
@@ -12925,8 +12925,8 @@
       "description": "Fantasy simulation profile: cycling endurance archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "lance-armstrong",
-      "display_name": "Lance Armstrong",
+      "id": "ines-oakwell",
+      "display_name": "Ines Oakwell",
       "sport": "Cycling",
       "sport_role": "cycling_endurance",
       "appearance": {
@@ -12984,8 +12984,8 @@
       "description": "Fantasy simulation profile: cycling endurance archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "tadej-poga-ar",
-      "display_name": "Tadej Pogačar",
+      "id": "magnus-cressow-tadej-poga-a",
+      "display_name": "Magnus Cressow",
       "sport": "Cycling",
       "sport_role": "cycling_endurance",
       "appearance": {
@@ -13043,8 +13043,8 @@
       "description": "Fantasy simulation profile: cycling endurance archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jonas-vingegaard",
-      "display_name": "Jonas Vingegaard",
+      "id": "santi-veyster",
+      "display_name": "Santi Veyster",
       "sport": "Cycling",
       "sport_role": "cycling_endurance",
       "appearance": {
@@ -13102,8 +13102,8 @@
       "description": "Fantasy simulation profile: cycling endurance archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "marianne-vos",
-      "display_name": "Marianne Vos",
+      "id": "tamsin-thorncombe",
+      "display_name": "Tamsin Thorncombe",
       "sport": "Cycling",
       "sport_role": "cycling_endurance",
       "appearance": {
@@ -13161,8 +13161,8 @@
       "description": "Fantasy simulation profile: cycling endurance archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "chris-froome",
-      "display_name": "Chris Froome",
+      "id": "teodor-radford",
+      "display_name": "Teodor Radford",
       "sport": "Cycling",
       "sport_role": "cycling_endurance",
       "appearance": {
@@ -13220,12 +13220,12 @@
       "description": "Fantasy simulation profile: cycling endurance archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "lewis-hamilton",
-      "display_name": "Lewis Hamilton",
+      "id": "talia-kirkvale",
+      "display_name": "Talia Kirkvale",
       "sport": "Motorsport",
       "sport_role": "motorsport_driver",
       "appearance": {
-        "edition_label": "Formula One racing suit",
+        "edition_label": "Open-wheel racing suit",
         "outfit_type": "racing_suit",
         "candidate_number": "44",
         "display_number": null,
@@ -13279,12 +13279,12 @@
       "description": "Fantasy simulation profile: motorsport driver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "michael-schumacher",
-      "display_name": "Michael Schumacher",
+      "id": "teodor-dravale",
+      "display_name": "Teodor Dravale",
       "sport": "Motorsport",
       "sport_role": "motorsport_driver",
       "appearance": {
-        "edition_label": "Formula One racing suit",
+        "edition_label": "Open-wheel racing suit",
         "outfit_type": "racing_suit",
         "candidate_number": "1",
         "display_number": null,
@@ -13338,12 +13338,12 @@
       "description": "Fantasy simulation profile: motorsport driver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ayrton-senna",
-      "display_name": "Ayrton Senna",
+      "id": "paulo-calmere",
+      "display_name": "Paulo Calmere",
       "sport": "Motorsport",
       "sport_role": "motorsport_driver",
       "appearance": {
-        "edition_label": "Formula One racing suit",
+        "edition_label": "Open-wheel racing suit",
         "outfit_type": "racing_suit",
         "candidate_number": "12",
         "display_number": null,
@@ -13397,12 +13397,12 @@
       "description": "Fantasy simulation profile: motorsport driver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "max-verstappen",
-      "display_name": "Max Verstappen",
+      "id": "ivo-orldale",
+      "display_name": "Ivo Orldale",
       "sport": "Motorsport",
       "sport_role": "motorsport_driver",
       "appearance": {
-        "edition_label": "Formula One racing suit",
+        "edition_label": "Open-wheel racing suit",
         "outfit_type": "racing_suit",
         "candidate_number": "1",
         "display_number": null,
@@ -13456,12 +13456,12 @@
       "description": "Fantasy simulation profile: motorsport driver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "fernando-alonso",
-      "display_name": "Fernando Alonso",
+      "id": "neve-oakholt",
+      "display_name": "Neve Oakholt",
       "sport": "Motorsport",
       "sport_role": "motorsport_driver",
       "appearance": {
-        "edition_label": "Formula One racing suit",
+        "edition_label": "Open-wheel racing suit",
         "outfit_type": "racing_suit",
         "candidate_number": "14",
         "display_number": null,
@@ -13515,12 +13515,12 @@
       "description": "Fantasy simulation profile: motorsport driver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "dale-earnhardt",
-      "display_name": "Dale Earnhardt",
+      "id": "thaddeus-ingleford",
+      "display_name": "Thaddeus Ingleford",
       "sport": "Motorsport",
       "sport_role": "motorsport_driver",
       "appearance": {
-        "edition_label": "NASCAR racing suit",
+        "edition_label": "Stock-car racing suit",
         "outfit_type": "racing_suit",
         "candidate_number": "3",
         "display_number": null,
@@ -13574,12 +13574,12 @@
       "description": "Fantasy simulation profile: motorsport driver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "richard-petty",
-      "display_name": "Richard Petty",
+      "id": "declan-kessard",
+      "display_name": "Declan Kessard",
       "sport": "Motorsport",
       "sport_role": "motorsport_driver",
       "appearance": {
-        "edition_label": "NASCAR racing suit",
+        "edition_label": "Stock-car racing suit",
         "outfit_type": "racing_suit",
         "candidate_number": "43",
         "display_number": null,
@@ -13633,8 +13633,8 @@
       "description": "Fantasy simulation profile: motorsport driver archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "lindsey-vonn",
-      "display_name": "Lindsey Vonn",
+      "id": "ambrose-radline",
+      "display_name": "Ambrose Radline",
       "sport": "Snow Sports",
       "sport_role": "snow_athlete",
       "appearance": {
@@ -13692,8 +13692,8 @@
       "description": "Fantasy simulation profile: snow athlete archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mikaela-shiffrin",
-      "display_name": "Mikaela Shiffrin",
+      "id": "quinn-oakby",
+      "display_name": "Quinn Oakby",
       "sport": "Snow Sports",
       "sport_role": "snow_athlete",
       "appearance": {
@@ -13751,8 +13751,8 @@
       "description": "Fantasy simulation profile: snow athlete archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "bode-miller",
-      "display_name": "Bode Miller",
+      "id": "ren-galeton",
+      "display_name": "Ren Galeton",
       "sport": "Snow Sports",
       "sport_role": "snow_athlete",
       "appearance": {
@@ -13810,8 +13810,8 @@
       "description": "Fantasy simulation profile: snow athlete archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ingemar-stenmark",
-      "display_name": "Ingemar Stenmark",
+      "id": "linus-grimard",
+      "display_name": "Linus Grimard",
       "sport": "Snow Sports",
       "sport_role": "snow_athlete",
       "appearance": {
@@ -13869,8 +13869,8 @@
       "description": "Fantasy simulation profile: snow athlete archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "shaun-white",
-      "display_name": "Shaun White",
+      "id": "hollis-norstead",
+      "display_name": "Hollis Norstead",
       "sport": "Snow Sports",
       "sport_role": "snow_athlete",
       "appearance": {
@@ -13928,8 +13928,8 @@
       "description": "Fantasy simulation profile: snow athlete archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "chloe-kim",
-      "display_name": "Chloe Kim",
+      "id": "liora-treridge",
+      "display_name": "Liora Treridge",
       "sport": "Snow Sports",
       "sport_role": "snow_athlete",
       "appearance": {
@@ -13987,8 +13987,8 @@
       "description": "Fantasy simulation profile: snow athlete archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "sachin-tendulkar",
-      "display_name": "Sachin Tendulkar",
+      "id": "willa-oakworth",
+      "display_name": "Willa Oakworth",
       "sport": "Cricket",
       "sport_role": "cricket_batter",
       "appearance": {
@@ -14046,8 +14046,8 @@
       "description": "Fantasy simulation profile: cricket batter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "virat-kohli",
-      "display_name": "Virat Kohli",
+      "id": "ilan-quillworth",
+      "display_name": "Ilan Quillworth",
       "sport": "Cricket",
       "sport_role": "cricket_batter",
       "appearance": {
@@ -14105,8 +14105,8 @@
       "description": "Fantasy simulation profile: cricket batter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ms-dhoni",
-      "display_name": "MS Dhoni",
+      "id": "sloane-vancesby",
+      "display_name": "Sloane Vancesby",
       "sport": "Cricket",
       "sport_role": "cricket_batter",
       "appearance": {
@@ -14164,8 +14164,8 @@
       "description": "Fantasy simulation profile: cricket batter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "don-bradman",
-      "display_name": "Don Bradman",
+      "id": "vaughn-lindmont",
+      "display_name": "Vaughn Lindmont",
       "sport": "Cricket",
       "sport_role": "cricket_batter",
       "appearance": {
@@ -14223,8 +14223,8 @@
       "description": "Fantasy simulation profile: cricket batter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "brian-lara",
-      "display_name": "Brian Lara",
+      "id": "anouk-treman",
+      "display_name": "Anouk Treman",
       "sport": "Cricket",
       "sport_role": "cricket_batter",
       "appearance": {
@@ -14282,8 +14282,8 @@
       "description": "Fantasy simulation profile: cricket batter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "shane-warne",
-      "display_name": "Shane Warne",
+      "id": "ardell-larer",
+      "display_name": "Ardell Larer",
       "sport": "Cricket",
       "sport_role": "cricket_batter",
       "appearance": {
@@ -14341,8 +14341,8 @@
       "description": "Fantasy simulation profile: cricket batter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "ellyse-perry",
-      "display_name": "Ellyse Perry",
+      "id": "landry-cressline",
+      "display_name": "Landry Cressline",
       "sport": "Cricket",
       "sport_role": "cricket_batter",
       "appearance": {
@@ -14400,8 +14400,8 @@
       "description": "Fantasy simulation profile: cricket batter archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "aleksandr-karelin",
-      "display_name": "Aleksandr Karelin",
+      "id": "hollis-jorridge",
+      "display_name": "Hollis Jorridge",
       "sport": "Other Sports",
       "sport_role": "combat_grappler",
       "appearance": {
@@ -14459,8 +14459,8 @@
       "description": "Fantasy simulation profile: combat grappler archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "jim-thorpe",
-      "display_name": "Jim Thorpe",
+      "id": "paloma-taldale",
+      "display_name": "Paloma Taldale",
       "sport": "Other Sports",
       "sport_role": "other",
       "appearance": {
@@ -14518,8 +14518,8 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "hakuho-sho",
-      "display_name": "Hakuho Sho",
+      "id": "wade-fenwood",
+      "display_name": "Wade Fenwood",
       "sport": "Other Sports",
       "sport_role": "combat_grappler",
       "appearance": {
@@ -14577,8 +14577,8 @@
       "description": "Fantasy simulation profile: combat grappler archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "teddy-riner",
-      "display_name": "Teddy Riner",
+      "id": "jonah-mabwood",
+      "display_name": "Jonah Mabwood",
       "sport": "Other Sports",
       "sport_role": "combat_grappler",
       "appearance": {
@@ -14636,8 +14636,8 @@
       "description": "Fantasy simulation profile: combat grappler archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "mija-n-l-pez",
-      "display_name": "Mijaín López",
+      "id": "zadie-woldestead-mija-n-l-pez",
+      "display_name": "Zadie Woldestead",
       "sport": "Other Sports",
       "sport_role": "combat_grappler",
       "appearance": {
@@ -14695,8 +14695,8 @@
       "description": "Fantasy simulation profile: combat grappler archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "kelly-slater",
-      "display_name": "Kelly Slater",
+      "id": "jonah-rookson",
+      "display_name": "Jonah Rookson",
       "sport": "Other Sports",
       "sport_role": "other",
       "appearance": {
@@ -14754,20 +14754,20 @@
       "description": "Fantasy simulation profile: other archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "tyrese-haliburton",
-      "display_name": "Tyrese Haliburton",
+      "id": "jarrah-thornline",
+      "display_name": "Jarrah Thornline",
       "sport": "Basketball",
       "sport_role": "point_guard",
       "appearance": {
-        "edition_label": "Indiana Pacers 2024-25",
+        "edition_label": "Frostmouth Boatmen 2024-25",
         "outfit_type": "basketball_jersey",
         "candidate_number": "0",
         "display_number": "0",
         "number_kind": "jersey_or_race",
         "verification_status": "VERIFIED",
         "verification_sources": [
-          "https://www.nba.com/player/1630169/tyrese-haliburton",
-          "https://www.nba.com/pacers/roster"
+          "",
+          ""
         ]
       },
       "ratings": {
@@ -14812,27 +14812,27 @@
         "appearance_number_verified": true,
         "licensing_reviewed": false,
         "source_links": [
-          "https://www.nba.com/player/1630169/tyrese-haliburton",
-          "https://www.nba.com/pacers/roster"
+          "",
+          ""
         ]
       },
       "description": "Fantasy simulation profile: point guard archetype; attributes are provisional game design values, not measurements or allegations."
     },
     {
-      "id": "aaron-judge",
-      "display_name": "Aaron Judge",
+      "id": "tomas-jorford",
+      "display_name": "Tomas Jorford",
       "sport": "Baseball",
       "sport_role": "baseball_power",
       "appearance": {
-        "edition_label": "New York Yankees 2022",
+        "edition_label": "Redmere Sentinels 2022",
         "outfit_type": "baseball_uniform",
         "candidate_number": "99",
         "display_number": "99",
         "number_kind": "jersey_or_race",
         "verification_status": "VERIFIED",
         "verification_sources": [
-          "https://www.mlb.com/player/aaron-judge-592450",
-          "https://www.usabaseball.com/player/aaron-judge"
+          "",
+          ""
         ]
       },
       "ratings": {
@@ -14877,8 +14877,8 @@
         "appearance_number_verified": true,
         "licensing_reviewed": false,
         "source_links": [
-          "https://www.mlb.com/player/aaron-judge-592450",
-          "https://www.usabaseball.com/player/aaron-judge"
+          "",
+          ""
         ]
       },
       "description": "Fantasy simulation profile: baseball power archetype; attributes are provisional game design values, not measurements or allegations."

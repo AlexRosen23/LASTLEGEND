@@ -1,1204 +1,1204 @@
 id,name,category,role,team,collections,identity_review
-michael-jordan,Michael Jordan,athlete,wing,,,original
-lebron-james,LeBron James,athlete,wing,,,original
-kobe-bryant,Kobe Bryant,athlete,wing,,,original
-shaquille-o-neal,Shaquille O'Neal,athlete,center,,,original
-stephen-curry,Stephen Curry,athlete,point_guard,,,original
-magic-johnson,Magic Johnson,athlete,point_guard,,,original
-larry-bird,Larry Bird,athlete,wing,,,original
-kareem-abdul-jabbar,Kareem Abdul-Jabbar,athlete,center,,,original
-wilt-chamberlain,Wilt Chamberlain,athlete,center,,,original
-bill-russell,Bill Russell,athlete,center,,,original
-tim-duncan,Tim Duncan,athlete,wing,,,original
-kevin-durant,Kevin Durant,athlete,wing,,,original
-hakeem-olajuwon,Hakeem Olajuwon,athlete,center,,,original
-giannis-antetokounmpo,Giannis Antetokounmpo,athlete,wing,,,original
-nikola-joki,Nikola Jokić,athlete,center,,,original
-dwyane-wade,Dwyane Wade,athlete,wing,,,original
-dirk-nowitzki,Dirk Nowitzki,athlete,wing,,,original
-allen-iverson,Allen Iverson,athlete,point_guard,,,original
-charles-barkley,Charles Barkley,athlete,wing,,,original
-kevin-garnett,Kevin Garnett,athlete,wing,,,original
-david-robinson,David Robinson,athlete,center,,,original
-oscar-robertson,Oscar Robertson,athlete,point_guard,,,original
-jerry-west,Jerry West,athlete,point_guard,,,original
-julius-erving,Julius Erving,athlete,wing,,,original
-kawhi-leonard,Kawhi Leonard,athlete,wing,,,original
-james-harden,James Harden,athlete,point_guard,,,original
-russell-westbrook,Russell Westbrook,athlete,point_guard,,,original
-luka-don-i,Luka Dončić,athlete,point_guard,,,original
-chris-paul,Chris Paul,athlete,point_guard,,,original
-anthony-davis,Anthony Davis,athlete,center,,,original
-lisa-leslie,Lisa Leslie,athlete,center,,,original
-diana-taurasi,Diana Taurasi,athlete,wing,,,original
-maya-moore,Maya Moore,athlete,wing,,,original
-candace-parker,Candace Parker,athlete,wing,,,original
-a-ja-wilson,A'ja Wilson,athlete,wing,,,original
-tom-brady,Tom Brady,athlete,quarterback,,,original
-patrick-mahomes,Patrick Mahomes,athlete,quarterback,,,original
-jerry-rice,Jerry Rice,athlete,receiver,,,original
-jim-brown,Jim Brown,athlete,running_back,,,original
-walter-payton,Walter Payton,athlete,running_back,,BEARS_TOP_100,original
-barry-sanders,Barry Sanders,athlete,running_back,,,original
-peyton-manning,Peyton Manning,athlete,quarterback,,,original
-joe-montana,Joe Montana,athlete,quarterback,,,original
-aaron-rodgers,Aaron Rodgers,athlete,quarterback,,,original
-dan-marino,Dan Marino,athlete,quarterback,,,original
-brett-favre,Brett Favre,athlete,quarterback,,,original
-randy-moss,Randy Moss,athlete,receiver,,,original
-calvin-johnson,Calvin Johnson,athlete,receiver,,,original
-terrell-owens,Terrell Owens,athlete,receiver,,,original
-rob-gronkowski,Rob Gronkowski,athlete,receiver,,,original
-travis-kelce,Travis Kelce,athlete,receiver,,,original
-tyreek-hill,Tyreek Hill,athlete,receiver,,,original
-deion-sanders,Deion Sanders,athlete,defender,,,original
-lawrence-taylor,Lawrence Taylor,athlete,defender,,,original
-reggie-white,Reggie White,athlete,lineman,,,original
-ray-lewis,Ray Lewis,athlete,defender,,,original
-ed-reed,Ed Reed,athlete,defender,,,original
-troy-polamalu,Troy Polamalu,athlete,defender,,,original
-j-j-watt,J.J. Watt,athlete,lineman,,,original
-aaron-donald,Aaron Donald,athlete,lineman,,,original
-derrick-henry,Derrick Henry,athlete,running_back,,,original
-adrian-peterson,Adrian Peterson,athlete,running_back,,,original
-lamar-jackson,Lamar Jackson,athlete,quarterback,,,original
-michael-vick,Michael Vick,athlete,quarterback,,FRIENDS_REQUESTS,original
-bo-jackson,Bo Jackson,athlete,running_back,,,original
-lionel-messi,Lionel Messi,athlete,soccer_attacker,,,original
-cristiano-ronaldo,Cristiano Ronaldo,athlete,soccer_attacker,,,original
-pel,Pelé,athlete,soccer_attacker,,,original
-diego-maradona,Diego Maradona,athlete,soccer_attacker,,,original
-zinedine-zidane,Zinedine Zidane,athlete,soccer_midfielder,,,original
-ronaldo-naz-rio,Ronaldo Nazário,athlete,soccer_attacker,,,original
-ronaldinho,Ronaldinho,athlete,soccer_attacker,,,original
-kylian-mbapp,Kylian Mbappé,athlete,soccer_attacker,,,original
-neymar,Neymar,athlete,soccer_attacker,,,original
-thierry-henry,Thierry Henry,athlete,soccer_attacker,,,original
-andr-s-iniesta,Andrés Iniesta,athlete,soccer_midfielder,,,original
-xavi-hern-ndez,Xavi Hernández,athlete,soccer_midfielder,,,original
-luka-modri,Luka Modrić,athlete,soccer_midfielder,,,original
-kevin-de-bruyne,Kevin De Bruyne,athlete,soccer_midfielder,,,original
-erling-haaland,Erling Haaland,athlete,soccer_attacker,,,original
-mohamed-salah,Mohamed Salah,athlete,soccer_attacker,,,original
-robert-lewandowski,Robert Lewandowski,athlete,soccer_attacker,,,original
-george-best,George Best,athlete,soccer_attacker,,,original
-johan-cruyff,Johan Cruyff,athlete,soccer_midfielder,,,original
-franz-beckenbauer,Franz Beckenbauer,athlete,soccer_defender,,,original
-paolo-maldini,Paolo Maldini,athlete,soccer_defender,,,original
-sergio-ramos,Sergio Ramos,athlete,soccer_defender,,,original
-virgil-van-dijk,Virgil van Dijk,athlete,soccer_defender,,,original
-manuel-neuer,Manuel Neuer,athlete,soccer_keeper,,,original
-gianluigi-buffon,Gianluigi Buffon,athlete,soccer_keeper,,,original
-marta,Marta,athlete,soccer_attacker,,,original
-alex-morgan,Alex Morgan,athlete,soccer_attacker,,,original
-mia-hamm,Mia Hamm,athlete,soccer_attacker,,,original
-alexia-putellas,Alexia Putellas,athlete,soccer_midfielder,,,original
-aitana-bonmat,Aitana Bonmatí,athlete,soccer_midfielder,,,original
-babe-ruth,Babe Ruth,athlete,baseball_power,,,original
-willie-mays,Willie Mays,athlete,baseball_speed,,,original
-hank-aaron,Hank Aaron,athlete,baseball_power,,,original
-barry-bonds,Barry Bonds,athlete,baseball_power,,,original
-ted-williams,Ted Williams,athlete,baseball_power,,,original
-jackie-robinson,Jackie Robinson,athlete,baseball_speed,,,original
-mickey-mantle,Mickey Mantle,athlete,baseball_power,,,original
-ken-griffey-jr,Ken Griffey Jr.,athlete,baseball_power,,,original
-derek-jeter,Derek Jeter,athlete,baseball_power,,,original
-alex-rodriguez,Alex Rodriguez,athlete,baseball_power,,,original
-shohei-ohtani,Shohei Ohtani,athlete,baseball_power,,,original
-mike-trout,Mike Trout,athlete,baseball_power,,,original
-albert-pujols,Albert Pujols,athlete,baseball_power,,,original
-ichiro-suzuki,Ichiro Suzuki,athlete,baseball_speed,,,original
-rickey-henderson,Rickey Henderson,athlete,baseball_speed,,,original
-pedro-mart-nez,Pedro Martínez,athlete,baseball_pitcher,,,original
-randy-johnson,Randy Johnson,athlete,baseball_pitcher,,,original
-nolan-ryan,Nolan Ryan,athlete,baseball_pitcher,,,original
-sandy-koufax,Sandy Koufax,athlete,baseball_pitcher,,,original
-mariano-rivera,Mariano Rivera,athlete,baseball_pitcher,,,original
-wayne-gretzky,Wayne Gretzky,athlete,hockey_forward,,,original
-mario-lemieux,Mario Lemieux,athlete,hockey_forward,,,original
-sidney-crosby,Sidney Crosby,athlete,hockey_forward,,,original
-alex-ovechkin,Alex Ovechkin,athlete,hockey_forward,,,original
-connor-mcdavid,Connor McDavid,athlete,hockey_forward,,,original
-gordie-howe,Gordie Howe,athlete,hockey_forward,,,original
-bobby-orr,Bobby Orr,athlete,hockey_defender,,,original
-jarom-r-j-gr,Jaromír Jágr,athlete,hockey_forward,,,original
-patrick-kane,Patrick Kane,athlete,hockey_forward,,,original
-jonathan-toews,Jonathan Toews,athlete,hockey_forward,,,original
-dominik-ha-ek,Dominik Hašek,athlete,hockey_goalie,,,original
-martin-brodeur,Martin Brodeur,athlete,hockey_goalie,,,original
-nicklas-lidstr-m,Nicklas Lidström,athlete,hockey_defender,,,original
-carey-price,Carey Price,athlete,hockey_goalie,,,original
-hilary-knight,Hilary Knight,athlete,hockey_forward,,,original
-muhammad-ali,Muhammad Ali,athlete,boxer,,,original
-mike-tyson,Mike Tyson,athlete,boxer,,,original
-floyd-mayweather-jr,Floyd Mayweather Jr.,athlete,boxer,,,original
-manny-pacquiao,Manny Pacquiao,athlete,boxer,,,original
-sugar-ray-robinson,Sugar Ray Robinson,athlete,boxer,,,original
-sugar-ray-leonard,Sugar Ray Leonard,athlete,boxer,,,original
-joe-frazier,Joe Frazier,athlete,boxer,,,original
-george-foreman,George Foreman,athlete,boxer,,,original
-joe-louis,Joe Louis,athlete,boxer,,,original
-rocky-marciano,Rocky Marciano,athlete,boxer,,,original
-roberto-dur-n,Roberto Durán,athlete,boxer,,,original
-canelo-lvarez,Canelo Álvarez,athlete,boxer,,,original
-claressa-shields,Claressa Shields,athlete,boxer,,,original
-katie-taylor,Katie Taylor,athlete,boxer,,,original
-conor-mcgregor,Conor McGregor,athlete,mma_striker,,,original
-khabib-nurmagomedov,Khabib Nurmagomedov,athlete,mma_grappler,,,original
-jon-jones,Jon Jones,athlete,mma_grappler,,,original
-georges-st-pierre,Georges St-Pierre,athlete,mma_grappler,,,original
-anderson-silva,Anderson Silva,athlete,mma_striker,,,original
-amanda-nunes,Amanda Nunes,athlete,mma_striker,,,original
-ronda-rousey,Ronda Rousey,athlete,mma_grappler,,,original
-valentina-shevchenko,Valentina Shevchenko,athlete,mma_striker,,,original
-usain-bolt,Usain Bolt,athlete,sprinter,,,original
-carl-lewis,Carl Lewis,athlete,sprinter,,,original
-florence-griffith-joyner,Florence Griffith Joyner,athlete,sprinter,,,original
-allyson-felix,Allyson Felix,athlete,sprinter,,,original
-shelly-ann-fraser-pryce,Shelly-Ann Fraser-Pryce,athlete,sprinter,,,original
-elaine-thompson-herah,Elaine Thompson-Herah,athlete,sprinter,,,original
-noah-lyles,Noah Lyles,athlete,sprinter,,,original
-michael-johnson,Michael Johnson,athlete,sprinter,,,original
-wayde-van-niekerk,Wayde van Niekerk,athlete,sprinter,,,original
-jesse-owens,Jesse Owens,athlete,sprinter,,,original
-eliud-kipchoge,Eliud Kipchoge,athlete,distance_runner,,,original
-haile-gebrselassie,Haile Gebrselassie,athlete,distance_runner,,,original
-kenenisa-bekele,Kenenisa Bekele,athlete,distance_runner,,,original
-mo-farah,Mo Farah,athlete,distance_runner,,,original
-sydney-mclaughlin-levrone,Sydney McLaughlin-Levrone,athlete,sprinter,,,original
-armand-duplantis,Armand Duplantis,athlete,field_athlete,,,original
-yulimar-rojas,Yulimar Rojas,athlete,field_athlete,,,original
-jackie-joyner-kersee,Jackie Joyner-Kersee,athlete,field_athlete,,,original
-michael-phelps,Michael Phelps,athlete,swimmer,,,original
-katie-ledecky,Katie Ledecky,athlete,swimmer,,,original
-caeleb-dressel,Caeleb Dressel,athlete,swimmer,,,original
-mark-spitz,Mark Spitz,athlete,swimmer,,,original
-ian-thorpe,Ian Thorpe,athlete,swimmer,,,original
-ryan-lochte,Ryan Lochte,athlete,swimmer,,,original
-adam-peaty,Adam Peaty,athlete,swimmer,,,original
-sarah-sj-str-m,Sarah Sjöström,athlete,swimmer,,,original
-simone-manuel,Simone Manuel,athlete,swimmer,,,original
-missy-franklin,Missy Franklin,athlete,swimmer,,,original
-kristin-otto,Kristin Otto,athlete,swimmer,,,original
-alexander-popov,Alexander Popov,athlete,swimmer,,,original
-serena-williams,Serena Williams,athlete,other,,,original
-venus-williams,Venus Williams,athlete,other,,,original
-roger-federer,Roger Federer,athlete,other,,,original
-rafael-nadal,Rafael Nadal,athlete,other,,,original
-novak-djokovic,Novak Djokovic,athlete,other,,,original
-carlos-alcaraz,Carlos Alcaraz,athlete,other,,,original
-jannik-sinner,Jannik Sinner,athlete,other,,,original
-steffi-graf,Steffi Graf,athlete,other,,,original
-martina-navratilova,Martina Navratilova,athlete,other,,,original
-chris-evert,Chris Evert,athlete,other,,,original
-billie-jean-king,Billie Jean King,athlete,other,,,original
-pete-sampras,Pete Sampras,athlete,other,,,original
-andre-agassi,Andre Agassi,athlete,other,,,original
-bj-rn-borg,Björn Borg,athlete,other,,,original
-naomi-osaka,Naomi Osaka,athlete,other,,,original
-iga-wi-tek,Iga Świątek,athlete,other,,,original
-simone-biles,Simone Biles,athlete,gymnast,,,original
-nadia-com-neci,Nadia Comăneci,athlete,gymnast,,,original
-suni-lee,Suni Lee,athlete,gymnast,,,original
-gabby-douglas,Gabby Douglas,athlete,gymnast,,,original
-aly-raisman,Aly Raisman,athlete,gymnast,,,original
-kohei-uchimura,Kohei Uchimura,athlete,gymnast,,,original
-daiki-hashimoto,Daiki Hashimoto,athlete,gymnast,,,original
-rebeca-andrade,Rebeca Andrade,athlete,gymnast,,,original
-olga-korbut,Olga Korbut,athlete,gymnast,,,original
-larisa-latynina,Larisa Latynina,athlete,gymnast,,,original
-tiger-woods,Tiger Woods,athlete,golf_precision,,,original
-jack-nicklaus,Jack Nicklaus,athlete,golf_precision,,,original
-arnold-palmer,Arnold Palmer,athlete,golf_precision,,,original
-rory-mcilroy,Rory McIlroy,athlete,golf_precision,,,original
-scottie-scheffler,Scottie Scheffler,athlete,golf_precision,,,original
-phil-mickelson,Phil Mickelson,athlete,golf_precision,,,original
-brooks-koepka,Brooks Koepka,athlete,golf_precision,,,original
-nelly-korda,Nelly Korda,athlete,golf_precision,,,original
-annika-s-renstam,Annika Sörenstam,athlete,golf_precision,,,original
-lydia-ko,Lydia Ko,athlete,golf_precision,,,original
-eddy-merckx,Eddy Merckx,athlete,cycling_endurance,,,original
-lance-armstrong,Lance Armstrong,athlete,cycling_endurance,,,original
-tadej-poga-ar,Tadej Pogačar,athlete,cycling_endurance,,,original
-jonas-vingegaard,Jonas Vingegaard,athlete,cycling_endurance,,,original
-marianne-vos,Marianne Vos,athlete,cycling_endurance,,,original
-chris-froome,Chris Froome,athlete,cycling_endurance,,,original
-lewis-hamilton,Lewis Hamilton,athlete,motorsport_driver,,,original
-michael-schumacher,Michael Schumacher,athlete,motorsport_driver,,,original
-ayrton-senna,Ayrton Senna,athlete,motorsport_driver,,,original
-max-verstappen,Max Verstappen,athlete,motorsport_driver,,,original
-fernando-alonso,Fernando Alonso,athlete,motorsport_driver,,,original
-dale-earnhardt,Dale Earnhardt,athlete,motorsport_driver,,,original
-richard-petty,Richard Petty,athlete,motorsport_driver,,,original
-lindsey-vonn,Lindsey Vonn,athlete,snow_athlete,,,original
-mikaela-shiffrin,Mikaela Shiffrin,athlete,snow_athlete,,,original
-bode-miller,Bode Miller,athlete,snow_athlete,,,original
-ingemar-stenmark,Ingemar Stenmark,athlete,snow_athlete,,,original
-shaun-white,Shaun White,athlete,snow_athlete,,,original
-chloe-kim,Chloe Kim,athlete,snow_athlete,,,original
-sachin-tendulkar,Sachin Tendulkar,athlete,cricket_batter,,,original
-virat-kohli,Virat Kohli,athlete,cricket_batter,,,original
-ms-dhoni,MS Dhoni,athlete,cricket_batter,,,original
-don-bradman,Don Bradman,athlete,cricket_batter,,,original
-brian-lara,Brian Lara,athlete,cricket_batter,,,original
-shane-warne,Shane Warne,athlete,cricket_batter,,,original
-ellyse-perry,Ellyse Perry,athlete,cricket_batter,,,original
-aleksandr-karelin,Aleksandr Karelin,athlete,combat_grappler,,,original
-jim-thorpe,Jim Thorpe,athlete,other,,,original
-hakuho-sho,Hakuho Sho,athlete,combat_grappler,,,original
-teddy-riner,Teddy Riner,athlete,combat_grappler,,,original
-mija-n-l-pez,Mijaín López,athlete,combat_grappler,,,original
-kelly-slater,Kelly Slater,athlete,other,,,original
-tyrese-haliburton,Tyrese Haliburton,athlete,point_guard,,,original
-aaron-judge,Aaron Judge,athlete,baseball_power,,,original
-kyrie-irving,Kyrie Irving,athlete,wing,,,original
-josh-allen,Josh Allen,athlete,defender,,,original
-david-beckham,David Beckham,athlete,soccer_attacker,,,original
-juan-soto,Juan Soto,athlete,baseball_power,,,original
-oleksandr-usyk,Oleksandr Usyk,athlete,boxer,,,original
-yohan-blake,Yohan Blake,athlete,sprinter,,,original
-andy-murray,Andy Murray,athlete,other,,,original
-nathan-mackinnon,Nathan MacKinnon,athlete,hockey_forward,,,original
-leon-marchand,Léon Marchand,athlete,swimmer,,,original
-shawn-johnson,Shawn Johnson,athlete,gymnast,,,original
-jon-rahm,Jon Rahm,athlete,golf_precision,,,original
-remco-evenepoel,Remco Evenepoel,athlete,cycling_endurance,,,original
-charles-leclerc,Charles Leclerc,athlete,motorsport_driver,,,original
-rohit-sharma,Rohit Sharma,athlete,cricket_batter,,,original
-eileen-gu,Eileen Gu,athlete,snow_athlete,,,original
-michael-van-gerwen,Michael van Gerwen,athlete,other,,,original
-jayson-tatum,Jayson Tatum,athlete,wing,,,original
-joe-burrow,Joe Burrow,athlete,defender,,,original
-wayne-rooney,Wayne Rooney,athlete,soccer_attacker,,,original
-mookie-betts,Mookie Betts,athlete,baseball_power,,,original
-tyson-fury,Tyson Fury,athlete,boxer,,,original
-asafa-powell,Asafa Powell,athlete,sprinter,,,original
-stan-wawrinka,Stan Wawrinka,athlete,other,,,original
-leon-draisaitl,Leon Draisaitl,athlete,hockey_forward,,,original
-summer-mcintosh,Summer McIntosh,athlete,swimmer,,,original
-mckayla-maroney,McKayla Maroney,athlete,gymnast,,,original
-collin-morikawa,Collin Morikawa,athlete,golf_precision,,,original
-wout-van-aert,Wout van Aert,athlete,cycling_endurance,,,original
-lando-norris,Lando Norris,athlete,motorsport_driver,,,original
-jasprit-bumrah,Jasprit Bumrah,athlete,cricket_batter,,,original
-ester-ledecka,Ester Ledecká,athlete,snow_athlete,,,original
-phil-taylor,Phil Taylor,athlete,other,,,original
-jaylen-brown,Jaylen Brown,athlete,wing,,,original
-jalen-hurts,Jalen Hurts,athlete,defender,,,original
-harry-kane,Harry Kane,athlete,soccer_attacker,,,original
-freddie-freeman,Freddie Freeman,athlete,baseball_power,,,original
-anthony-joshua,Anthony Joshua,athlete,boxer,,,original
-justin-gatlin,Justin Gatlin,athlete,sprinter,,,original
-daniil-medvedev,Daniil Medvedev,athlete,other,,FRIENDS_REQUESTS,original
-nikita-kucherov,Nikita Kucherov,athlete,hockey_forward,,,original
-ariarne-titmus,Ariarne Titmus,athlete,swimmer,,,original
-jordyn-wieber,Jordyn Wieber,athlete,gymnast,,,original
-xander-schauffele,Xander Schauffele,athlete,golf_precision,,,original
-mathieu-van-der-poel,Mathieu van der Poel,athlete,cycling_endurance,,,original
-oscar-piastri,Oscar Piastri,athlete,motorsport_driver,,,original
-hardik-pandya,Hardik Pandya,athlete,cricket_batter,,,original
-michela-moioli,Michela Moioli,athlete,snow_athlete,,,original
-luke-littler,Luke Littler,athlete,other,,,original
-jimmy-butler,Jimmy Butler,athlete,wing,,,original
-justin-jefferson,Justin Jefferson,athlete,defender,,,original
-jude-bellingham,Jude Bellingham,athlete,soccer_attacker,,,original
-bryce-harper,Bryce Harper,athlete,baseball_power,,,original
-deontay-wilder,Deontay Wilder,athlete,boxer,,,original
-fred-kerley,Fred Kerley,athlete,sprinter,,,original
-alexander-zverev,Alexander Zverev,athlete,other,,,original
-auston-matthews,Auston Matthews,athlete,hockey_forward,,,original
-kaylee-mckeown,Kaylee McKeown,athlete,swimmer,,,original
-nastia-liukin,Nastia Liukin,athlete,gymnast,,,original
-bryson-dechambeau,Bryson DeChambeau,athlete,golf_precision,,,original
-primoz-roglic,Primož Roglič,athlete,cycling_endurance,,,original
-george-russell,George Russell,athlete,motorsport_driver,,,original
-ravindra-jadeja,Ravindra Jadeja,athlete,cricket_batter,,,original
-anna-gasser,Anna Gasser,athlete,snow_athlete,,,original
-stephen-hendry,Stephen Hendry,athlete,other,,,original
-damian-lillard,Damian Lillard,athlete,wing,,,original
-ja-marr-chase,Ja'Marr Chase,athlete,defender,,,original
-vinicius-junior,Vinícius Júnior,athlete,soccer_attacker,,,original
-ronald-acuna-jr,Ronald Acuña Jr.,athlete,baseball_power,,,original
-lennox-lewis,Lennox Lewis,athlete,boxer,,,original
-christian-coleman,Christian Coleman,athlete,sprinter,,,original
-taylor-fritz,Taylor Fritz,athlete,other,,FRIENDS_REQUESTS,original
-david-pastrnak,David Pastrňák,athlete,hockey_forward,,,original
-regan-smith,Regan Smith,athlete,swimmer,,,original
-shannon-miller,Shannon Miller,athlete,gymnast,,,original
-jordan-spieth,Jordan Spieth,athlete,golf_precision,,,original
-mark-cavendish,Mark Cavendish,athlete,cycling_endurance,,,original
-carlos-sainz-jr,Carlos Sainz Jr.,athlete,motorsport_driver,,,original
-rishabh-pant,Rishabh Pant,athlete,cricket_batter,,,original
-mark-mcmorris,Mark McMorris,athlete,snow_athlete,,,original
-ronnie-o-sullivan,Ronnie O'Sullivan,athlete,other,,,original
-joel-embiid,Joel Embiid,athlete,wing,,,original
-ceedee-lamb,CeeDee Lamb,athlete,defender,,,original
-rodri,Rodri,athlete,soccer_attacker,,,original
-bobby-witt-jr,Bobby Witt Jr.,athlete,baseball_power,,,original
-evander-holyfield,Evander Holyfield,athlete,boxer,,,original
-letsile-tebogo,Letsile Tebogo,athlete,sprinter,,,original
-ben-shelton,Ben Shelton,athlete,other,,FRIENDS_REQUESTS,original
-jack-hughes,Jack Hughes,athlete,hockey_forward,,,original
-gretchen-walsh,Gretchen Walsh,athlete,swimmer,,,original
-dominique-dawes,Dominique Dawes,athlete,gymnast,,,original
-justin-thomas,Justin Thomas,athlete,golf_precision,,,original
-peter-sagan,Peter Sagan,athlete,cycling_endurance,,,original
-sergio-perez,Sergio Pérez,athlete,motorsport_driver,,,original
-shubman-gill,Shubman Gill,athlete,cricket_batter,,,original
-red-gerard,Red Gerard,athlete,snow_athlete,,,original
-judd-trump,Judd Trump,athlete,other,,,original
-shai-gilgeous-alexander,Shai Gilgeous-Alexander,athlete,wing,,,original
-a-j-brown,A.J. Brown,athlete,defender,,,original
-lamine-yamal,Lamine Yamal,athlete,soccer_attacker,,,original
-francisco-lindor,Francisco Lindor,athlete,baseball_power,,,original
-wladimir-klitschko,Wladimir Klitschko,athlete,boxer,,,original
-akani-simbine,Akani Simbine,athlete,sprinter,,,original
-frances-tiafoe,Frances Tiafoe,athlete,other,,,original
-quinn-hughes,Quinn Hughes,athlete,hockey_forward,,,original
-kate-douglass,Kate Douglass,athlete,swimmer,,,original
-dominique-moceanu,Dominique Moceanu,athlete,gymnast,,,original
-viktor-hovland,Viktor Hovland,athlete,golf_precision,,,original
-geraint-thomas,Geraint Thomas,athlete,cycling_endurance,,,original
-sebastian-vettel,Sebastian Vettel,athlete,motorsport_driver,,,original
-smriti-mandhana,Smriti Mandhana,athlete,cricket_batter,,,original
-ayumu-hirano,Ayumu Hirano,athlete,snow_athlete,,,original
-efren-reyes,Efren Reyes,athlete,other,,,original
-anthony-edwards,Anthony Edwards,athlete,wing,,,original
-cooper-kupp,Cooper Kupp,athlete,defender,,,original
-pedri,Pedri,athlete,soccer_attacker,,,original
-jose-ramirez,José Ramírez,athlete,baseball_power,,,original
-vitali-klitschko,Vitali Klitschko,athlete,boxer,,,original
-marcell-jacobs,Marcell Jacobs,athlete,sprinter,,,original
-casper-ruud,Casper Ruud,athlete,other,,,original
-cale-makar,Cale Makar,athlete,hockey_forward,,,original
-torri-huske,Torri Huske,athlete,swimmer,,,original
-kerri-strug,Kerri Strug,athlete,gymnast,,,original
-hideki-matsuyama,Hideki Matsuyama,athlete,golf_precision,,,original
-egan-bernal,Egan Bernal,athlete,cycling_endurance,,,original
-kimi-raikkonen,Kimi Räikkönen,athlete,motorsport_driver,,,original
-harmanpreet-kaur,Harmanpreet Kaur,athlete,cricket_batter,,,original
-yuto-totsuka,Yuto Totsuka,athlete,snow_athlete,,,original
-shane-van-boening,Shane Van Boening,athlete,other,,,original
-victor-wembanyama,Victor Wembanyama,athlete,wing,,,original
-davante-adams,Davante Adams,athlete,defender,,,original
-phil-foden,Phil Foden,athlete,soccer_attacker,,,original
-gunnar-henderson,Gunnar Henderson,athlete,baseball_power,,,original
-gennady-golovkin,Gennady Golovkin,athlete,boxer,,,original
-andre-de-grasse,Andre De Grasse,athlete,sprinter,,,original
-holger-rune,Holger Rune,athlete,other,,,original
-mikko-rantanen,Mikko Rantanen,athlete,hockey_forward,,,original
-emma-mckeon,Emma McKeon,athlete,swimmer,,,original
-carly-patterson,Carly Patterson,athlete,gymnast,,,original
-tommy-fleetwood,Tommy Fleetwood,athlete,golf_precision,,,original
-alberto-contador,Alberto Contador,athlete,cycling_endurance,,,original
-jenson-button,Jenson Button,athlete,motorsport_driver,,,original
-mithali-raj,Mithali Raj,athlete,cricket_batter,,,original
-scotty-james,Scotty James,athlete,snow_athlete,,,original
-karch-kiraly,Karch Kiraly,athlete,other,,,original
-donovan-mitchell,Donovan Mitchell,athlete,wing,,,original
-julio-jones,Julio Jones,athlete,defender,,,original
-bukayo-saka,Bukayo Saka,athlete,soccer_attacker,,,original
-corbin-carroll,Corbin Carroll,athlete,baseball_power,,,original
-terence-crawford,Terence Crawford,athlete,boxer,,,original
-kishane-thompson,Kishane Thompson,athlete,sprinter,,,original
-stefanos-tsitsipas,Stefanos Tsitsipas,athlete,other,,,original
-artemi-panarin,Artemi Panarin,athlete,hockey_forward,,,original
-mollie-o-callaghan,Mollie O'Callaghan,athlete,swimmer,,,original
-laurie-hernandez,Laurie Hernandez,athlete,gymnast,,,original
-patrick-cantlay,Patrick Cantlay,athlete,golf_precision,,,original
-vincenzo-nibali,Vincenzo Nibali,athlete,cycling_endurance,,,original
-nico-rosberg,Nico Rosberg,athlete,motorsport_driver,,,original
-jhulan-goswami,Jhulan Goswami,athlete,cricket_batter,,,original
-jamie-anderson,Jamie Anderson,athlete,snow_athlete,,,original
-kerri-walsh-jennings,Kerri Walsh Jennings,athlete,other,,,original
-jalen-brunson,Jalen Brunson,athlete,wing,,,original
-larry-fitzgerald,Larry Fitzgerald,athlete,defender,,,original
-son-heung-min,Son Heung-min,athlete,soccer_attacker,,,original
-fernando-tatis-jr,Fernando Tatis Jr.,athlete,baseball_power,,,original
-naoya-inoue,Naoya Inoue,athlete,boxer,,,original
-gabby-thomas,Gabby Thomas,athlete,sprinter,,,original
-grigor-dimitrov,Grigor Dimitrov,athlete,other,,,original
-kirill-kaprizov,Kirill Kaprizov,athlete,hockey_forward,,,original
-penny-oleksiak,Penny Oleksiak,athlete,swimmer,,,original
-jade-carey,Jade Carey,athlete,gymnast,,,original
-sergio-garcia,Sergio García,athlete,golf_precision,,,original
-fabian-cancellara,Fabian Cancellara,athlete,cycling_endurance,,,original
-daniel-ricciardo,Daniel Ricciardo,athlete,motorsport_driver,,,original
-meg-lanning,Meg Lanning,athlete,cricket_batter,,,original
-julia-marino,Julia Marino,athlete,snow_athlete,,,original
-misty-may-treanor,Misty May-Treanor,athlete,other,,,original
-karl-anthony-towns,Karl-Anthony Towns,athlete,wing,,,original
-steve-smith-sr,Steve Smith Sr.,athlete,defender,,,original
-karim-benzema,Karim Benzema,athlete,soccer_attacker,,,original
-vladimir-guerrero-jr,Vladimir Guerrero Jr.,athlete,baseball_power,,,original
-vasyl-lomachenko,Vasyl Lomachenko,athlete,boxer,,,original
-sha-carri-richardson,Sha'Carri Richardson,athlete,sprinter,,,original
-nick-kyrgios,Nick Kyrgios,athlete,other,,,original
-brady-tkachuk,Brady Tkachuk,athlete,hockey_forward,,,original
-federica-pellegrini,Federica Pellegrini,athlete,swimmer,,,original
-jordan-chiles,Jordan Chiles,athlete,gymnast,,,original
-adam-scott,Adam Scott,athlete,golf_precision,,,original
-tom-boonen,Tom Boonen,athlete,cycling_endurance,,,original
-valtteri-bottas,Valtteri Bottas,athlete,motorsport_driver,,,original
-alyssa-healy,Alyssa Healy,athlete,cricket_batter,,,original
-zoi-sadowski-synnott,Zoi Sadowski-Synnott,athlete,snow_athlete,,,original
-april-ross,April Ross,athlete,other,,,original
-paul-george,Paul George,athlete,wing,,,original
-marvin-harrison,Marvin Harrison,athlete,defender,,,original
-gareth-bale,Gareth Bale,athlete,soccer_attacker,,,original
-vladimir-guerrero-sr,Vladimir Guerrero Sr.,athlete,baseball_power,,,original
-oscar-de-la-hoya,Oscar De La Hoya,athlete,boxer,,,original
-melissa-jefferson-wooden,Melissa Jefferson-Wooden,athlete,sprinter,,,original
-john-mcenroe,John McEnroe,athlete,other,,FRIENDS_REQUESTS,original
-matthew-tkachuk,Matthew Tkachuk,athlete,hockey_forward,,,original
-katinka-hosszu,Katinka Hosszú,athlete,swimmer,,,original
-hezly-rivera,Hezly Rivera,athlete,gymnast,,,original
-dustin-johnson,Dustin Johnson,athlete,golf_precision,,,original
-chris-hoy,Chris Hoy,athlete,cycling_endurance,,,original
-alain-prost,Alain Prost,athlete,motorsport_driver,,,original
-beth-mooney,Beth Mooney,athlete,cricket_batter,,,original
-marco-odermatt,Marco Odermatt,athlete,snow_athlete,,,original
-anders-mol,Anders Mol,athlete,other,,,original
-carmelo-anthony,Carmelo Anthony,athlete,wing,,,original
-antonio-brown,Antonio Brown,athlete,defender,,,original
-eden-hazard,Eden Hazard,athlete,soccer_attacker,,,original
-jose-altuve,José Altuve,athlete,baseball_power,,,original
-julio-cesar-chavez,Julio César Chávez,athlete,boxer,,,original
-julien-alfred,Julien Alfred,athlete,sprinter,,,original
-jimmy-connors,Jimmy Connors,athlete,other,,,original
-aleksander-barkov,Aleksander Barkov,athlete,hockey_forward,,,original
-rebecca-adlington,Rebecca Adlington,athlete,swimmer,,,original
-mykayla-skinner,MyKayla Skinner,athlete,gymnast,,,original
-bubba-watson,Bubba Watson,athlete,golf_precision,,,original
-bradley-wiggins,Bradley Wiggins,athlete,cycling_endurance,,,original
-nigel-mansell,Nigel Mansell,athlete,motorsport_driver,,,original
-sophie-devine,Sophie Devine,athlete,cricket_batter,,,original
-aleksander-aamodt-kilde,Aleksander Aamodt Kilde,athlete,snow_athlete,,,original
-christian-srum,Christian Sørum,athlete,other,,,original
-tracy-mcgrady,Tracy McGrady,athlete,wing,,,original
-chris-johnson,Chris Johnson,athlete,defender,,,original
-sadio-mane,Sadio Mané,athlete,soccer_attacker,,,original
-yordan-alvarez,Yordan Alvarez,athlete,baseball_power,,,original
-marvin-hagler,Marvin Hagler,athlete,boxer,,,original
-shericka-jackson,Shericka Jackson,athlete,sprinter,,,original
-ivan-lendl,Ivan Lendl,athlete,other,,,original
-jack-eichel,Jack Eichel,athlete,hockey_forward,,,original
-dara-torres,Dara Torres,athlete,swimmer,,,original
-svetlana-khorkina,Svetlana Khorkina,athlete,gymnast,,,original
-jason-day,Jason Day,athlete,golf_precision,,,original
-miguel-indurain,Miguel Indurain,athlete,cycling_endurance,,,original
-niki-lauda,Niki Lauda,athlete,motorsport_driver,,,original
-suzie-bates,Suzie Bates,athlete,cricket_batter,,,original
-marcel-hirscher,Marcel Hirscher,athlete,snow_athlete,,,original
-giba,Giba,athlete,other,,,original
-vince-carter,Vince Carter,athlete,wing,,,original
-ladainian-tomlinson,LaDainian Tomlinson,athlete,defender,,,original
-didier-drogba,Didier Drogba,athlete,soccer_attacker,,,original
-giancarlo-stanton,Giancarlo Stanton,athlete,baseball_power,,,original
-thomas-hearns,Thomas Hearns,athlete,boxer,,,original
-dina-asher-smith,Dina Asher-Smith,athlete,sprinter,,,original
-boris-becker,Boris Becker,athlete,other,,,original
-steven-stamkos,Steven Stamkos,athlete,hockey_forward,,,original
-alperen-sengun,Alperen Sengun,athlete,wing,,,original
-jamal-murray,Jamal Murray,athlete,point_guard,,,original
-pascal-siakam,Pascal Siakam,athlete,wing,,,original
-bennedict-mathurin,Bennedict Mathurin,athlete,wing,,,original
-andrew-wiggins,Andrew Wiggins,athlete,wing,,,original
-lauri-markkanen,Lauri Markkanen,athlete,wing,,,original
-rudy-gobert,Rudy Gobert,athlete,center,,,original
-franz-wagner,Franz Wagner,athlete,wing,,,original
-kristaps-porzingis,Kristaps Porziņģis,athlete,wing,,,original
-domantas-sabonis,Domantas Sabonis,athlete,wing,,,original
-deni-avdija,Deni Avdija,athlete,wing,,,original
-og-anunoby,OG Anunoby,athlete,wing,,,original
-josh-giddey,Josh Giddey,athlete,point_guard,,,original
-rj-barrett,RJ Barrett,athlete,wing,,,original
-ivica-zubac,Ivica Zubac,athlete,center,,,original
-jonathan-kuminga,Jonathan Kuminga,athlete,wing,,,original
-dyson-daniels,Dyson Daniels,athlete,point_guard,,,original
-zach-edey,Zach Edey,athlete,center,,,original
-alex-sarr,Alex Sarr,athlete,center,,,original
-vj-edgecombe,VJ Edgecombe,athlete,point_guard,,,original
-jusuf-nurkic,Jusuf Nurkić,athlete,center,,,original
-luguentz-dort,Luguentz Dort,athlete,wing,,,original
-andrew-nembhard,Andrew Nembhard,athlete,point_guard,,,original
-nickeil-alexander-walker,Nickeil Alexander-Walker,athlete,wing,,,original
-shaedon-sharpe,Shaedon Sharpe,athlete,wing,,,original
-deandre-ayton,Deandre Ayton,athlete,center,,,original
-buddy-hield,Buddy Hield,athlete,wing,,,original
-ben-simmons,Ben Simmons,athlete,point_guard,,,original
-dillon-brooks,Dillon Brooks,athlete,wing,,,original
-trey-lyles,Trey Lyles,athlete,wing,,,original
-clint-capela,Clint Capela,athlete,center,,,original
-isaiah-hartenstein,Isaiah Hartenstein,athlete,center,,,original
-goga-bitadze,Goga Bitadze,athlete,center,,,original
-rui-hachimura,Rui Hachimura,athlete,wing,,,original
-bogdan-bogdanovic,Bogdan Bogdanović,athlete,wing,,,original
-nikola-jovic,Nikola Jović,athlete,wing,,,original
-santi-aldama,Santi Aldama,athlete,wing,,,original
-al-horford,Al Horford,athlete,wing,,,original
-nick-richards,Nick Richards,athlete,wing,,,original
-tyrese-proctor,Tyrese Proctor,athlete,wing,,,original
-jock-landale,Jock Landale,athlete,wing,,,original
-johnny-furphy,Johnny Furphy,athlete,wing,,,original
-rocco-zikarsky,Rocco Zikarsky,athlete,wing,,,original
-josh-green,Josh Green,athlete,wing,,,original
-jakob-poeltl,Jakob Poeltl,athlete,wing,,,original
-ajay-mitchell,Ajay Mitchell,athlete,wing,,,original
-toumani-camara,Toumani Camara,athlete,wing,,,original
-gui-santos,Gui Santos,athlete,wing,,,original
-yves-missi,Yves Missi,athlete,wing,,,original
-leonard-miller,Leonard Miller,athlete,wing,,,original
-ryan-nembhard,Ryan Nembhard,athlete,wing,,,original
-olivier-maxence-prosper,Olivier-Maxence Prosper,athlete,wing,,,original
-will-riley,Will Riley,athlete,wing,,,original
-yang-hansen,Yang Hansen,athlete,wing,,,original
-mario-hezonja,Mario Hezonja,athlete,wing,,,original
-karlo-matkovic,Karlo Matković,athlete,wing,,,original
-vit-krejci,Vít Krejčí,athlete,wing,,,original
-oscar-tshiebwe,Oscar Tshiebwe,athlete,wing,,,original
-david-jones-garcia,David Jones Garcia,athlete,wing,,,original
-henri-veesaar,Henri Veesaar,athlete,wing,,,original
-nolan-traore,Nolan Traoré,athlete,wing,,,original
-moussa-diabate,Moussa Diabaté,athlete,wing,,,original
-tidjane-salaun,Tidjane Salaün,athlete,wing,,,original
-noa-essengue,Noa Essengue,athlete,wing,,,original
-zaccharie-risacher,Zaccharie Risacher,athlete,wing,,,original
-ousmane-dieng,Ousmane Dieng,athlete,wing,,,original
-joan-beringer,Joan Beringer,athlete,wing,,,original
-pacome-dadiet,Pacôme Dadiet,athlete,wing,,,original
-mohamed-diawara,Mohamed Diawara,athlete,wing,,,original
-noah-penda,Noah Penda,athlete,wing,,,original
-rayan-rupert,Rayan Rupert,athlete,wing,,,original
-sidy-cissoko,Sidy Cissoko,athlete,wing,,,original
-maxime-raynaud,Maxime Raynaud,athlete,wing,,,original
-bilal-coulibaly,Bilal Coulibaly,athlete,wing,,,original
-sandro-mamukelashvili,Sandro Mamukelashvili,athlete,wing,,,original
-moritz-wagner,Moritz Wagner,athlete,wing,,,original
-dennis-schroder,Dennis Schröder,athlete,point_guard,,,original
-hannes-steinbach,Hannes Steinbach,athlete,wing,,,original
-tristan-da-silva,Tristan da Silva,athlete,wing,,,original
-ariel-hukporti,Ariel Hukporti,athlete,wing,,,original
-moussa-cisse,Moussa Cissé,athlete,wing,,,original
-ben-saraf,Ben Saraf,athlete,wing,,,original
-simone-fontecchio,Simone Fontecchio,athlete,wing,,,original
-kasparas-jakucionis,Kasparas Jakučionis,athlete,wing,,,original
-karim-lopez,Karim López,athlete,wing,,,original
-nikola-vucevic,Nikola Vučević,athlete,wing,,,original
-tristan-enaruna,Tristan Enaruna,athlete,wing,,,original
-malevy-leons,Malevy Leons,athlete,wing,,,original
-quinten-post,Quinten Post,athlete,wing,,,original
-steven-adams,Steven Adams,athlete,wing,,,original
-ugonna-onyenso,Ugonna Onyenso,athlete,wing,,,original
-charles-bassey,Charles Bassey,athlete,wing,,,original
-adem-bona,Adem Bona,athlete,wing,,,original
-precious-achiuwa,Precious Achiuwa,athlete,wing,,,original
-josh-okogie,Josh Okogie,athlete,wing,,,original
-felix-okpara,Felix Okpara,athlete,wing,,,original
-neemias-queta,Neemias Queta,athlete,wing,,,original
-egor-dmin,Egor Dёmin,athlete,wing,,,original
-vladislav-goldin,Vladislav Goldin,athlete,wing,,,original
-mouhamed-gueye,Mouhamed Gueye,athlete,wing,,,original
-jacoby-brissett,Jacoby Brissett,athlete,quarterback,,,original
-michael-penix-jr,Michael Penix Jr.,athlete,quarterback,,,original
-tyler-huntley,Tyler Huntley,athlete,quarterback,,,original
-bryce-young,Bryce Young,athlete,quarterback,,,original
-caleb-williams,Caleb Williams,athlete,quarterback,,,original
-deshaun-watson,Deshaun Watson,athlete,quarterback,,,original
-dak-prescott,Dak Prescott,athlete,quarterback,,,original
-bo-nix,Bo Nix,athlete,quarterback,,,original
-jared-goff,Jared Goff,athlete,quarterback,,,original
-jordan-love,Jordan Love,athlete,quarterback,,,original
-c-j-stroud,C.J. Stroud,athlete,quarterback,,,original
-daniel-jones,Daniel Jones,athlete,quarterback,,,original
-trevor-lawrence,Trevor Lawrence,athlete,quarterback,,,original
-kirk-cousins,Kirk Cousins,athlete,quarterback,,,original
-justin-herbert,Justin Herbert,athlete,quarterback,,,original
-matthew-stafford,Matthew Stafford,athlete,quarterback,,,original
-malik-willis,Malik Willis,athlete,quarterback,,,original
-kyler-murray,Kyler Murray,athlete,quarterback,,,original
-drake-maye,Drake Maye,athlete,quarterback,,,original
-tyler-shough,Tyler Shough,athlete,quarterback,,,original
-j-j-mccarthy,J.J. McCarthy,athlete,quarterback,,,original
-geno-smith,Geno Smith,athlete,quarterback,,,original
-tanner-mckee,Tanner McKee,athlete,quarterback,,,original
-sam-darnold,Sam Darnold,athlete,quarterback,,,original
-jalon-daniels,Jalon Daniels,athlete,quarterback,,,original
-cam-ward,Cam Ward,athlete,quarterback,,,original
-jayden-daniels,Jayden Daniels,athlete,quarterback,,,original
-tyler-allgeier,Tyler Allgeier,athlete,running_back,,,original
-bijan-robinson,Bijan Robinson,athlete,running_back,,,original
-james-cook-iii,James Cook III,athlete,running_back,,,original
-chuba-hubbard,Chuba Hubbard,athlete,running_back,,,original
-d-andre-swift,D'Andre Swift,athlete,running_back,,,original
-chase-brown,Chase Brown,athlete,running_back,,,original
-michael-burton,Michael Burton,athlete,running_back,,,original
-javonte-williams,Javonte Williams,athlete,running_back,,,original
-j-k-dobbins,J.K. Dobbins,athlete,running_back,,,original
-jahmyr-gibbs,Jahmyr Gibbs,athlete,running_back,,,original
-josh-jacobs,Josh Jacobs,athlete,running_back,,,original
-woody-marks,Woody Marks,athlete,running_back,,,original
-jonathan-taylor,Jonathan Taylor,athlete,running_back,,,original
-bhayshul-tuten,Bhayshul Tuten,athlete,running_back,,,original
-kenneth-walker-iii,Kenneth Walker III,athlete,running_back,,,original
-ashton-jeanty,Ashton Jeanty,athlete,running_back,,,original
-omarion-hampton,Omarion Hampton,athlete,running_back,,,original
-kyren-williams,Kyren Williams,athlete,running_back,,,original
-ollie-gordon-ii,Ollie Gordon II,athlete,running_back,,,original
-aaron-jones-sr,Aaron Jones Sr.,athlete,running_back,,,original
-rhamondre-stevenson,Rhamondre Stevenson,athlete,running_back,,,original
-kendre-miller,Kendre Miller,athlete,running_back,,,original
-cam-skattebo,Cam Skattebo,athlete,running_back,,,original
-braelon-allen,Braelon Allen,athlete,running_back,,,original
-dameon-pierce,Dameon Pierce,athlete,running_back,,,original
-jaylen-warren,Jaylen Warren,athlete,running_back,,,original
-emanuel-wilson,Emanuel Wilson,athlete,running_back,,,original
-kenny-gainwell,Kenny Gainwell,athlete,running_back,,,original
-tony-pollard,Tony Pollard,athlete,running_back,,,original
-rachaad-white,Rachaad White,athlete,running_back,,,original
-michael-wilson,Michael Wilson,athlete,wide_receiver,,,original
-drake-london,Drake London,athlete,wide_receiver,,,original
-zay-flowers,Zay Flowers,athlete,wide_receiver,,,original
-khalil-shakir,Khalil Shakir,athlete,wide_receiver,,,original
-tetairoa-mcmillan,Tetairoa McMillan,athlete,wide_receiver,,,original
-rome-odunze,Rome Odunze,athlete,wide_receiver,,,original
-jerry-jeudy,Jerry Jeudy,athlete,wide_receiver,,,original
-courtland-sutton,Courtland Sutton,athlete,wide_receiver,,,original
-amon-ra-st-brown,Amon-Ra St. Brown,athlete,wide_receiver,,,original
-j-michael-sturdivant,J. Michael Sturdivant,athlete,wide_receiver,,,original
-nico-collins,Nico Collins,athlete,wide_receiver,,,original
-josh-downs,Josh Downs,athlete,wide_receiver,,,original
-parker-washington,Parker Washington,athlete,wide_receiver,,,original
-xavier-worthy,Xavier Worthy,athlete,wide_receiver,,,original
-tre-tucker,Tre Tucker,athlete,wide_receiver,,,original
-quentin-johnston,Quentin Johnston,athlete,wide_receiver,,,original
-konata-mumpfield,Konata Mumpfield,athlete,wide_receiver,,,original
-malik-washington,Malik Washington,athlete,wide_receiver,,,original
-chris-olave,Chris Olave,athlete,wide_receiver,,,original
-malik-nabers,Malik Nabers,athlete,wide_receiver,,,original
-garrett-wilson,Garrett Wilson,athlete,wide_receiver,,,original
-makai-lemon,Makai Lemon,athlete,wide_receiver,,,original
-dk-metcalf,DK Metcalf,athlete,wide_receiver,,,original
-jaxon-smith-njigba,Jaxon Smith-Njigba,athlete,wide_receiver,,,original
-chris-godwin-jr,Chris Godwin Jr.,athlete,wide_receiver,,,original
-carnell-tate,Carnell Tate,athlete,wide_receiver,,,original
-stefon-diggs,Stefon Diggs,athlete,wide_receiver,,,original
-trey-mcbride,Trey McBride,athlete,tight_end,,,original
-kyle-pitts-sr,Kyle Pitts Sr.,athlete,tight_end,,,original
-mark-andrews,Mark Andrews,athlete,tight_end,,,original
-dalton-kincaid,Dalton Kincaid,athlete,tight_end,,,original
-tommy-tremble,Tommy Tremble,athlete,tight_end,,,original
-colston-loveland,Colston Loveland,athlete,tight_end,,,original
-mike-gesicki,Mike Gesicki,athlete,tight_end,,,original
-harold-fannin-jr,Harold Fannin Jr.,athlete,tight_end,,,original
-jake-ferguson,Jake Ferguson,athlete,tight_end,,,original
-evan-engram,Evan Engram,athlete,tight_end,,,original
-sam-laporta,Sam LaPorta,athlete,tight_end,,,original
-tucker-kraft,Tucker Kraft,athlete,tight_end,,,original
-foster-moreau,Foster Moreau,athlete,tight_end,,,original
-will-mallory,Will Mallory,athlete,tight_end,,,original
-brenton-strange,Brenton Strange,athlete,tight_end,,,original
-noah-gray,Noah Gray,athlete,tight_end,,,original
-dick-butkus,Dick Butkus,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-bronko-nagurski,Bronko Nagurski,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-sid-luckman,Sid Luckman,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-gale-sayers,Gale Sayers,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-mike-ditka,Mike Ditka,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-bill-george,Bill George,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-clyde-bulldog-turner,Clyde Bulldog Turner,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-doug-atkins,Doug Atkins,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-danny-fortmann,Danny Fortmann,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-dan-hampton,Dan Hampton,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-richard-dent,Richard Dent,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-jimbo-covert,Jimbo Covert,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-brian-urlacher,Brian Urlacher,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-mike-singletary,Mike Singletary,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-bill-hewitt,Bill Hewitt,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-stan-jones,Stan Jones,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-jay-hilgenberg,Jay Hilgenberg,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-steve-mcmichael,Steve McMichael,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-devin-hester,Devin Hester,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-joe-stydahar,Joe Stydahar,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-george-connor,George Connor,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-george-mcafee,George McAfee,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-joe-fortunato,Joe Fortunato,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-ed-sprinkle,Ed Sprinkle,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-ed-healey,Ed Healey,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-olin-kreutz,Olin Kreutz,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-lance-briggs,Lance Briggs,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-rick-casares,Rick Casares,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-gary-fencik,Gary Fencik,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-charles-tillman,Charles Tillman,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-paddy-driscoll,Paddy Driscoll,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-george-trafton,George Trafton,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-matt-forte,Matt Forte,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-george-musso,George Musso,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-red-grange,Red Grange,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-george-halas,George Halas,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-link-lyman,Link Lyman,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-harlon-hill,Harlon Hill,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-ken-kavanaugh,Ken Kavanaugh,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-neal-anderson,Neal Anderson,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-richie-petitbon,Richie Petitbon,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-wilber-marshall,Wilber Marshall,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-johnny-morris,Johnny Morris,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-otis-wilson,Otis Wilson,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-doug-buffone,Doug Buffone,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-dave-duerson,Dave Duerson,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-fred-williams,Fred Williams,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-ray-bray,Ray Bray,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-mark-bortz,Mark Bortz,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-keith-van-horne,Keith Van Horne,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-joe-kopcha,Joe Kopcha,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-jim-mcmahon,Jim McMahon,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-ed-brown,Ed Brown,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-johnny-lujack,Johnny Lujack,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-roosevelt-taylor,Roosevelt Taylor,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-jim-osborne,Jim Osborne,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-wally-chambers,Wally Chambers,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-julius-peppers,Julius Peppers,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-khalil-mack,Khalil Mack,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-willie-galimore,Willie Galimore,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-robbie-gould,Robbie Gould,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-mike-brown,Mike Brown,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-james-williams,James Williams,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-dick-gordon,Dick Gordon,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-mike-hartenstine,Mike Hartenstine,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-ed-o-bradovich,Ed O'Bradovich,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-dick-barwegen,Dick Barwegen,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-bill-wade,Bill Wade,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-matt-suhey,Matt Suhey,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-kevin-butler,Kevin Butler,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-mark-carrier,Mark Carrier,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-tommie-harris,Tommie Harris,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-kyle-long,Kyle Long,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-akiem-hicks,Akiem Hicks,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-j-c-caroline,J.C. Caroline,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-bennie-mcrae,Bennie McRae,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-donnell-woolford,Donnell Woolford,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-dennis-mckinnon,Dennis McKinnon,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-alshon-jeffery,Alshon Jeffery,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-brandon-marshall,Brandon Marshall,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-george-blanda,George Blanda,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-willie-gault,Willie Gault,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-tom-thayer,Tom Thayer,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-jay-cutler,Jay Cutler,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-allan-ellis,Allan Ellis,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-luke-johnsos,Luke Johnsos,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-joey-sternaman,Joey Sternaman,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-mike-pyle,Mike Pyle,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-beattie-feathers,Beattie Feathers,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-bob-wetoska,Bob Wetoska,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-bill-osmanski,Bill Osmanski,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-herm-lee,Herm Lee,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-jim-dooley,Jim Dooley,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-larry-morris,Larry Morris,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-eddie-jackson,Eddie Jackson,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-bobby-joe-green,Bobby Joe Green,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-trace-armstrong,Trace Armstrong,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-doug-plank,Doug Plank,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-patrick-mannelly,Patrick Mannelly,athlete,football_legend,Chicago Bears,BEARS_TOP_100,NOT_VERIFIED
-roman-hemby,Roman Hemby,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-elijah-sarratt,Elijah Sarratt,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-fernando-mendoza,Fernando Mendoza,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-omar-cooper-jr,Omar Cooper Jr.,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-riley-nowakowski,Riley Nowakowski,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-drew-evans,Drew Evans,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-carter-smith,Carter Smith,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-kahlil-benson,Kahlil Benson,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-bray-lynch,Bray Lynch,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-pat-coogan,Pat Coogan,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-charlie-becker,Charlie Becker,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-amare-ferrell,Amare Ferrell,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-rolijah-hardy,Rolijah Hardy,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-jamari-sharpe,Jamari Sharpe,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-aiden-fisher,Aiden Fisher,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-isaiah-jones,Isaiah Jones,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-d-angelo-ponds,D'Angelo Ponds,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-mikail-kamara,Mikail Kamara,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-louis-moore,Louis Moore,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-dominique-ratcliff,Dominique Ratcliff,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-tyrique-tucker,Tyrique Tucker,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-mario-landino,Mario Landino,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
-hosea-wheeler,Hosea Wheeler,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-jonathan-brady,Jonathan Brady,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-ryland-gandy,Ryland Gandy,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-devan-boykin,Devan Boykin,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-kaiden-turner,Kaiden Turner,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-nicolas-radicic,Nicolas Radicic,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-daniel-ndukwe,Daniel Ndukwe,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-solomon-vanhorse,Solomon Vanhorse,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-holden-staes,Holden Staes,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-byron-baldwin-jr,Byron Baldwin Jr.,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-jaylen-bell,Jaylen Bell,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-anthony-chung,Anthony Chung,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-garrett-reese,Garrett Reese,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-jeff-utzinger,Jeff Utzinger,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-brendan-franke,Brendan Franke,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-clay-conner,Clay Conner,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-quentin-clark,Quentin Clark,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-mitch-mccarthy,Mitch McCarthy,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-mark-langston,Mark Langston,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-james-bomba,James Bomba,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-e-j-williams-jr,E.J. Williams Jr.,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-adedamola-ajani,Adedamola Ajani,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-zen-michalski,Zen Michalski,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-kaelon-black,Kaelon Black,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-j-mari-monnette,J'mari Monnette,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-quinn-warren,Quinn Warren,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
-andrew-turvy,Andrew Turvy,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NOT_VERIFIED
-alberto-mendoza,Alberto Mendoza,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
-lee-beebe-jr,Lee Beebe Jr.,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
-davion-chandler,Davion Chandler,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
-lebron-bond,LeBron Bond,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
-stephen-daley,Stephen Daley,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
-kellan-wyatt,Kellan Wyatt,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
-andrew-depaepe,Andrew Depaepe,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
-tobi-osunsanmi,Tobi Osunsanmi,athlete,college_football,Indiana Hoosiers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
-ray-rice,Ray Rice,athlete,running_back,,FRIENDS_REQUESTS,NOT_VERIFIED
-ben-roethlisberger,Ben Roethlisberger,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-andrew-luck,Andrew Luck,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-o-j-simpson,O.J. Simpson,athlete,running_back,,FRIENDS_REQUESTS,NOT_VERIFIED
-secretariat,Secretariat,animal,racehorse,,FRIENDS_REQUESTS,NOT_VERIFIED
-ron-turcotte,Ron Turcotte,athlete,jockey,,FRIENDS_REQUESTS,NOT_VERIFIED
-american-pharoah,American Pharoah,animal,racehorse,,FRIENDS_REQUESTS,NOT_VERIFIED
-victor-espinoza,Victor Espinoza,athlete,jockey,,FRIENDS_REQUESTS,NOT_VERIFIED
-bailey-grupe,Bailey Grupe,athlete,kicker,,FRIENDS_REQUESTS,NOT_VERIFIED
-t-j-mcconnell,T.J. McConnell,athlete,guard,,FRIENDS_REQUESTS,NOT_VERIFIED
-lance-stephenson,Lance Stephenson,athlete,guard,,FRIENDS_REQUESTS,NOT_VERIFIED
-bobby-knight,Bobby Knight,coach,coach,,FRIENDS_REQUESTS,NOT_VERIFIED
-ron-artest,Ron Artest,athlete,wing,,FRIENDS_REQUESTS,NOT_VERIFIED
-chad-powers,Chad Powers,fictional,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-brian-scalabrine,Brian Scalabrine,athlete,forward,,FRIENDS_REQUESTS,NOT_VERIFIED
-lightning-mcqueen,Lightning McQueen,fictional,racecar,,FRIENDS_REQUESTS,NOT_VERIFIED
-eddie-hall,Eddie Hall,athlete,strongman,,FRIENDS_REQUESTS,NOT_VERIFIED
-shamu,Shamu,animal,orca,,FRIENDS_REQUESTS,NOT_VERIFIED
-doc-hudson,Doc Hudson,fictional,racecar,,FRIENDS_REQUESTS,NOT_VERIFIED
-paul-blart,Paul Blart,fictional,mall_cop,,FRIENDS_REQUESTS,NOT_VERIFIED
-thad-castle,Thad Castle,fictional,linebacker,,FRIENDS_REQUESTS,NOT_VERIFIED
-paul-crewe,Paul Crewe,fictional,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-kenny-powers,Kenny Powers,fictional,baseball_pitcher,,FRIENDS_REQUESTS,NOT_VERIFIED
-carson-walton,Carson Walton,unverified,unknown,,FRIENDS_REQUESTS,NEEDS_IDENTITY_REVIEW
-deacon-moss,Deacon Moss,fictional,football_player,,FRIENDS_REQUESTS,NOT_VERIFIED
-ricky-vaughn,Ricky Vaughn,fictional,baseball_pitcher,,FRIENDS_REQUESTS,NOT_VERIFIED
-ricky-bobby,Ricky Bobby,fictional,race_driver,,FRIENDS_REQUESTS,NOT_VERIFIED
-jackie-moon,Jackie Moon,fictional,basketball_player,,FRIENDS_REQUESTS,NOT_VERIFIED
-jaden-newman,Jaden Newman,athlete,guard,,FRIENDS_REQUESTS,NOT_VERIFIED
-vontae-mack,Vontae Mack,fictional,linebacker,,FRIENDS_REQUESTS,NOT_VERIFIED
-bo-callahan,Bo Callahan,fictional,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-joey-chestnut,Joey Chestnut,athlete,competitive_eater,,FRIENDS_REQUESTS,NOT_VERIFIED
-rudy-gillespie,Rudy Gillespie,unverified,unknown,,FRIENDS_REQUESTS,NEEDS_IDENTITY_REVIEW
-mike-katic,Mike Katic,athlete,lineman,,FRIENDS_REQUESTS,NOT_VERIFIED
-peyton-ramsey,Peyton Ramsey,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-zander-diamont,Zander Diamont,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-jordan-howard,Jordan Howard,athlete,running_back,,FRIENDS_REQUESTS,NOT_VERIFIED
-tevin-coleman,Tevin Coleman,athlete,running_back,,FRIENDS_REQUESTS,NOT_VERIFIED
-nate-sudfeld,Nate Sudfeld,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-dennis-rodman,Dennis Rodman,athlete,forward,,FRIENDS_REQUESTS,NOT_VERIFIED
-jack-tuttle,Jack Tuttle,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-connor-bazelak,Connor Bazelak,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-brendan-sorsby,Brendan Sorsby,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-micah-mcfadden,Micah McFadden,athlete,linebacker,,FRIENDS_REQUESTS,NOT_VERIFIED
-antwaan-randle-el,Antwaan Randle El,athlete,receiver,,FRIENDS_REQUESTS,NOT_VERIFIED
-dan-feeney,Dan Feeney,athlete,lineman,,FRIENDS_REQUESTS,NOT_VERIFIED
-tegray-scales,Tegray Scales,athlete,linebacker,,FRIENDS_REQUESTS,NOT_VERIFIED
-whop-philyor,Whop Philyor,athlete,receiver,,FRIENDS_REQUESTS,NOT_VERIFIED
-ty-fryfogle,Ty Fryfogle,athlete,receiver,,FRIENDS_REQUESTS,NOT_VERIFIED
-peyton-hendershot,Peyton Hendershot,athlete,tight_end,,FRIENDS_REQUESTS,NOT_VERIFIED
-boomer-esiason-prime,Boomer Esiason (Prime),athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-boomer-esiason-current,Boomer Esiason (Current),athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-damien-woody,Damien Woody,athlete,lineman,,FRIENDS_REQUESTS,NOT_VERIFIED
-anthony-richardson,Anthony Richardson,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
-amari-skolnik,Amari Skolnik,athlete,track,,FRIENDS_REQUESTS,NEEDS_IDENTITY_REVIEW
-vinny-chase,Vinny Chase,fictional,actor,,FRIENDS_REQUESTS,NOT_VERIFIED
-turtle-entourage,Turtle (Entourage),fictional,actor,,FRIENDS_REQUESTS,NOT_VERIFIED
-drama-entourage,Drama (Entourage),fictional,actor,,FRIENDS_REQUESTS,NOT_VERIFIED
-e-entourage,E (Entourage),fictional,actor,,FRIENDS_REQUESTS,NOT_VERIFIED
-ari-gold,Ari Gold,fictional,agent,,FRIENDS_REQUESTS,NOT_VERIFIED
-tony-soprano,Tony Soprano,fictional,mob_boss,,FRIENDS_REQUESTS,NOT_VERIFIED
-jon-snow,Jon Snow,fictional,knight,,FRIENDS_REQUESTS,NOT_VERIFIED
-arya-stark,Arya Stark,fictional,knight,,FRIENDS_REQUESTS,NOT_VERIFIED
-the-night-king,The Night King,fictional,fantasy_magic,,FRIENDS_REQUESTS,NOT_VERIFIED
-hodor,Hodor,fictional,gentle_giant,,FRIENDS_REQUESTS,NOT_VERIFIED
-tyrion-lannister,Tyrion Lannister,fictional,strategist,,FRIENDS_REQUESTS,NOT_VERIFIED
-batman,Batman,fictional,superhero,,FRIENDS_REQUESTS,NOT_VERIFIED
-superman,Superman,fictional,superhero,,FRIENDS_REQUESTS,NOT_VERIFIED
-homelander,Homelander,fictional,superhero,,FRIENDS_REQUESTS,NOT_VERIFIED
-billy-butcher,Billy Butcher,fictional,antihero,,FRIENDS_REQUESTS,NOT_VERIFIED
-a-train-the-boys,A-Train (The Boys),fictional,super_speedster,,FRIENDS_REQUESTS,NOT_VERIFIED
-dominik-szoboszlai,Dominik Szoboszlai,athlete,soccer_midfielder,,FRIENDS_REQUESTS,NOT_VERIFIED
-dustin-brown,Dustin Brown,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-learner-tien,Learner Tien,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-rafael-jodar,Rafael Jódar,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-emma-raducanu,Emma Raducanu,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-jakub-mensik,Jakub Menšík,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-jiri-lehecka,Jiří Lehečka,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-paula-badosa,Paula Badosa,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-tommy-paul,Tommy Paul,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-alex-eala,Alex Eala,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-iva-jovic,Iva Jovic,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-emilio-nava,Emilio Nava,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-alex-michelsen,Alex Michelsen,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-dominic-thiem,Dominic Thiem,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-gael-monfils,Gaël Monfils,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-karen-khachanov,Karen Khachanov,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-nishesh-basavareddy,Nishesh Basavareddy,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-amanda-anisimova,Amanda Anisimova,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
-mascot-college-army-black-knights-mule,Mule,mascot,mascot,Army Black Knights,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-charlotte-49ers-norm-the-niner,Norm the Niner,mascot,mascot,Charlotte 49ers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-east-carolina-pirates-peedee-the-pirate,PeeDee the Pirate,mascot,mascot,East Carolina Pirates,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-florida-atlantic-owls-owlsley-the-owl,Owlsley the Owl,mascot,mascot,Florida Atlantic Owls,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-memphis-tigers-pouncer,Pouncer,mascot,mascot,Memphis Tigers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-navy-midshipmen-bill-the-goat,Bill the Goat,mascot,mascot,Navy Midshipmen,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-north-texas-mean-green-scrappy,Scrappy,mascot,mascot,North Texas Mean Green,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-rice-owls-sammy-the-owl,Sammy the Owl,mascot,mascot,Rice Owls,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-south-florida-bulls-rocky-d-bull,Rocky D. Bull,mascot,mascot,South Florida Bulls,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-temple-owls-hooter-the-owl,Hooter the Owl,mascot,mascot,Temple Owls,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-tulane-green-wave-riptide-the-pelican,Riptide the Pelican,mascot,mascot,Tulane Green Wave,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-tulsa-golden-hurricane-captain-cane,Captain Cane,mascot,mascot,Tulsa Golden Hurricane,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-uab-blazers-blaze-the-dragon,Blaze the Dragon,mascot,mascot,UAB Blazers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-utsa-roadrunners-rowdy-the-roadrunner,Rowdy the Roadrunner,mascot,mascot,UTSA Roadrunners,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-boston-college-eagles-baldwin-the-eagle,Baldwin the Eagle,mascot,mascot,Boston College Eagles,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-california-golden-bears-oski,Oski,mascot,mascot,California Golden Bears,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-clemson-tigers-the-tiger,The Tiger,mascot,mascot,Clemson Tigers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-duke-blue-devils-the-blue-devil,The Blue Devil,mascot,mascot,Duke Blue Devils,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-florida-state-seminoles-renegade,Renegade,mascot,mascot,Florida State Seminoles,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-georgia-tech-yellow-jackets-buzz,Buzz,mascot,mascot,Georgia Tech Yellow Jackets,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-louisville-cardinals-cardinal-bird,Cardinal Bird,mascot,mascot,Louisville Cardinals,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-miami-hurricanes-sebastian-the-ibis,Sebastian the Ibis,mascot,mascot,Miami Hurricanes,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-nc-state-wolfpack-mr-wuf,Mr. Wuf,mascot,mascot,NC State Wolfpack,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-north-carolina-tar-heels-rameses,Rameses,mascot,mascot,North Carolina Tar Heels,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-pittsburgh-panthers-roc-the-panther,Roc the Panther,mascot,mascot,Pittsburgh Panthers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-smu-mustangs-peruna,Peruna,mascot,mascot,SMU Mustangs,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-stanford-cardinal-stanford-tree,Stanford Tree,mascot,mascot,Stanford Cardinal,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-syracuse-orange-otto-the-orange,Otto the Orange,mascot,mascot,Syracuse Orange,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-virginia-cavaliers-the-cavalier,The Cavalier,mascot,mascot,Virginia Cavaliers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-virginia-tech-hokies-hokie-bird,Hokie Bird,mascot,mascot,Virginia Tech Hokies,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-wake-forest-demon-deacons-demon-deacon,Demon Deacon,mascot,mascot,Wake Forest Demon Deacons,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-arizona-wildcats-wilbur-the-wildcat,Wilbur the Wildcat,mascot,mascot,Arizona Wildcats,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-arizona-state-sun-devils-sparky-the-sun-devil,Sparky the Sun Devil,mascot,mascot,Arizona State Sun Devils,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-baylor-bears-bruiser,Bruiser,mascot,mascot,Baylor Bears,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-cincinnati-bearcats-the-bearcat,The Bearcat,mascot,mascot,Cincinnati Bearcats,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-colorado-buffaloes-ralphie-the-buffalo,Ralphie the Buffalo,mascot,mascot,Colorado Buffaloes,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-houston-cougars-shasta,Shasta,mascot,mascot,Houston Cougars,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-iowa-state-cyclones-cy,Cy,mascot,mascot,Iowa State Cyclones,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-kansas-jayhawks-big-jay,Big Jay,mascot,mascot,Kansas Jayhawks,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-kansas-state-wildcats-willie-the-wildcat,Willie the Wildcat,mascot,mascot,Kansas State Wildcats,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-oklahoma-state-cowboys-pistol-pete,Pistol Pete,mascot,mascot,Oklahoma State Cowboys,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-tcu-horned-frogs-super-frog,Super Frog,mascot,mascot,TCU Horned Frogs,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-texas-tech-red-raiders-raider-red,Raider Red,mascot,mascot,Texas Tech Red Raiders,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-ucf-knights-knightro,Knightro,mascot,mascot,UCF Knights,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-utah-utes-swoop,Swoop,mascot,mascot,Utah Utes,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-west-virginia-mountaineers-mountaineer,Mountaineer,mascot,mascot,West Virginia Mountaineers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-indiana-hoosiers-hoosier-the-bison,Hoosier the Bison,mascot,mascot,Indiana Hoosiers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-iowa-hawkeyes-herky-the-hawk,Herky the Hawk,mascot,mascot,Iowa Hawkeyes,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-maryland-terrapins-testudo,Testudo,mascot,mascot,Maryland Terrapins,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-michigan-wolverines-biff-the-wolverine,Biff the Wolverine,mascot,mascot,Michigan Wolverines,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-michigan-state-spartans-sparty,Sparty,mascot,mascot,Michigan State Spartans,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-minnesota-gophers-goldy-gopher,Goldy Gopher,mascot,mascot,Minnesota Gophers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-nebraska-cornhuskers-herbie-husker,Herbie Husker,mascot,mascot,Nebraska Cornhuskers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-northwestern-wildcats-willie-the-wildcat,Willie the Wildcat,mascot,mascot,Northwestern Wildcats,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-ohio-state-buckeyes-brutus-the-buckeye,Brutus the Buckeye,mascot,mascot,Ohio State Buckeyes,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-oregon-ducks-the-oregon-duck,The Oregon Duck,mascot,mascot,Oregon Ducks,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-penn-state-nittany-lions-nittany-lion,Nittany Lion,mascot,mascot,Penn State Nittany Lions,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-purdue-boilermakers-boilermaker-special,Boilermaker Special,mascot,mascot,Purdue Boilermakers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-rutgers-scarlet-knights-scarlet-knight,Scarlet Knight,mascot,mascot,Rutgers Scarlet Knights,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-ucla-bruins-joe-bruin,Joe Bruin,mascot,mascot,UCLA Bruins,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-usc-trojans-traveler,Traveler,mascot,mascot,USC Trojans,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-washington-huskies-harry-the-husky,Harry the Husky,mascot,mascot,Washington Huskies,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-wisconsin-badgers-bucky-the-badger,Bucky the Badger,mascot,mascot,Wisconsin Badgers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-fiu-panthers-roary-the-panther,Roary the Panther,mascot,mascot,FIU Panthers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-jacksonville-state-gamecocks-cocky-the-gamecock,Cocky the Gamecock,mascot,mascot,Jacksonville State Gamecocks,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-kennesaw-state-owls-scrappy,Scrappy,mascot,mascot,Kennesaw State Owls,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-liberty-flames-sparky,Sparky,mascot,mascot,Liberty Flames,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-louisiana-tech-bulldogs-tech,Tech,mascot,mascot,Louisiana Tech Bulldogs,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-middle-tennessee-blue-raiders-lightning,Lightning,mascot,mascot,Middle Tennessee Blue Raiders,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-new-mexico-state-aggies-pistol-pete,Pistol Pete,mascot,mascot,New Mexico State Aggies,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-sam-houston-bearkats-sammy-bearkat,Sammy Bearkat,mascot,mascot,Sam Houston Bearkats,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-utep-miners-paydirt-pete,Paydirt Pete,mascot,mascot,UTEP Miners,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-wku-hilltoppers-big-red,Big Red,mascot,mascot,WKU Hilltoppers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-delaware-blue-hens-youdee,YoUDee,mascot,mascot,Delaware Blue Hens,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-missouri-state-bears-boomer-the-bear,Boomer the Bear,mascot,mascot,Missouri State Bears,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-notre-dame-fighting-irish-leprechaun,Leprechaun,mascot,mascot,Notre Dame Fighting Irish,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-uconn-huskies-jonathan-the-husky,Jonathan the Husky,mascot,mascot,UConn Huskies,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-akron-zips-zippy,Zippy,mascot,mascot,Akron Zips,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-ball-state-cardinals-charlie-cardinal,Charlie Cardinal,mascot,mascot,Ball State Cardinals,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-bowling-green-falcons-freddie-falcon,Freddie Falcon,mascot,mascot,Bowling Green Falcons,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-buffalo-bulls-victor-e-bull,Victor E. Bull,mascot,mascot,Buffalo Bulls,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-central-michigan-chippewas-flying-c,Flying C,mascot,mascot,Central Michigan Chippewas,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-eastern-michigan-eagles-swoop,Swoop,mascot,mascot,Eastern Michigan Eagles,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-kent-state-golden-flashes-the-golden-eagle,The Golden Eagle,mascot,mascot,Kent State Golden Flashes,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-miami-oh-redhawks-swoop,Swoop,mascot,mascot,Miami (OH) RedHawks,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-northern-illinois-huskies-mission,Mission,mascot,mascot,Northern Illinois Huskies,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-ohio-bobcats-rufus,Rufus,mascot,mascot,Ohio Bobcats,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-toledo-rockets-rocky,Rocky,mascot,mascot,Toledo Rockets,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-western-michigan-broncos-buster-bronco,Buster Bronco,mascot,mascot,Western Michigan Broncos,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-umass-minutemen-sam-the-minuteman,Sam the Minuteman,mascot,mascot,UMass Minutemen,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-alabama-crimson-tide-big-al,Big Al,mascot,mascot,Alabama Crimson Tide,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-auburn-tigers-aubie-the-tiger,Aubie the Tiger,mascot,mascot,Auburn Tigers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-georgia-bulldogs-uga,Uga,mascot,mascot,Georgia Bulldogs,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-texas-longhorns-bevo,Bevo,mascot,mascot,Texas Longhorns,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-oklahoma-sooners-boomer-and-sooner,Boomer and Sooner,mascot,mascot,Oklahoma Sooners,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-tennessee-volunteers-smokey,Smokey,mascot,mascot,Tennessee Volunteers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-lsu-tigers-mike-the-tiger,Mike the Tiger,mascot,mascot,LSU Tigers,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-texas-a-m-aggies-reveille,Reveille,mascot,mascot,Texas A&M Aggies,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-florida-gators-albert-the-alligator,Albert the Alligator,mascot,mascot,Florida Gators,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-college-mississippi-state-bulldogs-bully,Bully,mascot,mascot,Mississippi State Bulldogs,COLLEGE_MASCOTS,NOT_VERIFIED
-mascot-nfl-arizona-cardinals-big-red,Big Red,mascot,mascot,Arizona Cardinals,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-atlanta-falcons-freddie-falcon,Freddie Falcon,mascot,mascot,Atlanta Falcons,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-baltimore-ravens-poe,Poe,mascot,mascot,Baltimore Ravens,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-baltimore-ravens-edgar,Edgar,mascot,mascot,Baltimore Ravens,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-baltimore-ravens-allen,Allen,mascot,mascot,Baltimore Ravens,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-buffalo-bills-billy-buffalo,Billy Buffalo,mascot,mascot,Buffalo Bills,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-carolina-panthers-sir-purr,Sir Purr,mascot,mascot,Carolina Panthers,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-chicago-bears-staley-da-bear,Staley Da Bear,mascot,mascot,Chicago Bears,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-cincinnati-bengals-who-dey,Who Dey,mascot,mascot,Cincinnati Bengals,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-cleveland-browns-chomps,Chomps,mascot,mascot,Cleveland Browns,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-cleveland-browns-brownie-the-elf,Brownie the Elf,mascot,mascot,Cleveland Browns,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-dallas-cowboys-rowdy,Rowdy,mascot,mascot,Dallas Cowboys,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-denver-broncos-miles,Miles,mascot,mascot,Denver Broncos,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-denver-broncos-thunder,Thunder,mascot,mascot,Denver Broncos,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-detroit-lions-roary,Roary,mascot,mascot,Detroit Lions,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-houston-texans-toro,Toro,mascot,mascot,Houston Texans,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-indianapolis-colts-blue,Blue,mascot,mascot,Indianapolis Colts,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-jacksonville-jaguars-jaxson-de-ville,Jaxson de Ville,mascot,mascot,Jacksonville Jaguars,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-kansas-city-chiefs-k-c-wolf,K. C. Wolf,mascot,mascot,Kansas City Chiefs,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-las-vegas-raiders-raider-rusher,Raider Rusher,mascot,mascot,Las Vegas Raiders,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-los-angeles-rams-rampage,Rampage,mascot,mascot,Los Angeles Rams,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-miami-dolphins-t-d,T. D.,mascot,mascot,Miami Dolphins,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-minnesota-vikings-viktor,Viktor,mascot,mascot,Minnesota Vikings,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-new-england-patriots-pat-patriot,Pat Patriot,mascot,mascot,New England Patriots,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-new-orleans-saints-gumbo,Gumbo,mascot,mascot,New Orleans Saints,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-new-orleans-saints-sir-saint,Sir Saint,mascot,mascot,New Orleans Saints,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-philadelphia-eagles-swoop,Swoop,mascot,mascot,Philadelphia Eagles,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-pittsburgh-steelers-steely-mcbeam,Steely McBeam,mascot,mascot,Pittsburgh Steelers,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-san-francisco-49ers-sourdough-sam,Sourdough Sam,mascot,mascot,San Francisco 49ers,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-seattle-seahawks-blitz,Blitz,mascot,mascot,Seattle Seahawks,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-seattle-seahawks-boom,Boom,mascot,mascot,Seattle Seahawks,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-seattle-seahawks-taima,Taima,mascot,mascot,Seattle Seahawks,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-tampa-bay-buccaneers-captain-fear,Captain Fear,mascot,mascot,Tampa Bay Buccaneers,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-tennessee-titans-t-rac,T-Rac,mascot,mascot,Tennessee Titans,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-washington-commanders-major-tuddy,Major Tuddy,mascot,mascot,Washington Commanders,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nfl-philadelphia-eagles-air-swoop,Air Swoop,mascot,mascot,Philadelphia Eagles,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
-mascot-nba-atlanta-hawks-harry-the-hawk,Harry the Hawk,mascot,mascot,Atlanta Hawks,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-boston-celtics-lucky-the-leprechaun,Lucky the Leprechaun,mascot,mascot,Boston Celtics,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-charlotte-hornets-hugo-the-hornet,Hugo the Hornet,mascot,mascot,Charlotte Hornets,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-charlotte-hornets-super-hugo,Super Hugo,mascot,mascot,Charlotte Hornets,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-chicago-bulls-benny-the-bull,Benny the Bull,mascot,mascot,Chicago Bulls,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-chicago-bulls-mini-benny,Mini Benny,mascot,mascot,Chicago Bulls,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-chicago-bulls-big-ben,Big Ben,mascot,mascot,Chicago Bulls,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-cleveland-cavaliers-moondog,Moondog,mascot,mascot,Cleveland Cavaliers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-cleveland-cavaliers-sir-cc,Sir CC,mascot,mascot,Cleveland Cavaliers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-dallas-mavericks-champ,Champ,mascot,mascot,Dallas Mavericks,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-dallas-mavericks-mavs-man,Mavs Man,mascot,mascot,Dallas Mavericks,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-denver-nuggets-rocky-the-mountain-lion,Rocky the Mountain Lion,mascot,mascot,Denver Nuggets,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-detroit-pistons-hooper,Hooper,mascot,mascot,Detroit Pistons,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-houston-rockets-clutch-the-bear,Clutch the Bear,mascot,mascot,Houston Rockets,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-indiana-pacers-boomer,Boomer,mascot,mascot,Indiana Pacers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-indiana-pacers-mini-boomer,Mini Boomer,mascot,mascot,Indiana Pacers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-los-angeles-clippers-chuck-the-condor,Chuck the Condor,mascot,mascot,Los Angeles Clippers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-memphis-grizzlies-grizz,Grizz,mascot,mascot,Memphis Grizzlies,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-miami-heat-burnie,Burnie,mascot,mascot,Miami Heat,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-milwaukee-bucks-bango,Bango,mascot,mascot,Milwaukee Bucks,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-minnesota-timberwolves-crunch-the-wolf,Crunch the Wolf,mascot,mascot,Minnesota Timberwolves,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-new-orleans-pelicans-pierre-the-pelican,Pierre the Pelican,mascot,mascot,New Orleans Pelicans,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-oklahoma-city-thunder-rumble-the-bison,Rumble the Bison,mascot,mascot,Oklahoma City Thunder,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-orlando-magic-stuff-the-magic-dragon,Stuff the Magic Dragon,mascot,mascot,Orlando Magic,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-philadelphia-76ers-franklin-the-dog,Franklin the Dog,mascot,mascot,Philadelphia 76ers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-phoenix-suns-the-gorilla,The Gorilla,mascot,mascot,Phoenix Suns,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-portland-trail-blazers-blaze-the-trail-cat,Blaze the Trail Cat,mascot,mascot,Portland Trail Blazers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-sacramento-kings-slamson-the-lion,Slamson the Lion,mascot,mascot,Sacramento Kings,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-san-antonio-spurs-the-coyote,The Coyote,mascot,mascot,San Antonio Spurs,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-toronto-raptors-the-raptor,The Raptor,mascot,mascot,Toronto Raptors,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-utah-jazz-jazz-bear,Jazz Bear,mascot,mascot,Utah Jazz,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-washington-wizards-g-wiz,G-Wiz,mascot,mascot,Washington Wizards,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-chicago-bulls-benji,Benji,mascot,mascot,Chicago Bulls,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-chicago-bulls-mama-betty,Mama Betty,mascot,mascot,Chicago Bulls,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-chicago-bulls-inflatabulls,Inflatabulls,mascot,mascot,Chicago Bulls,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-detroit-pistons-mini-hooper,Mini Hooper,mascot,mascot,Detroit Pistons,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-houston-rockets-mini-clutch,Mini Clutch,mascot,mascot,Houston Rockets,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-milwaukee-bucks-bango-jr,Bango Jr.,mascot,mascot,Milwaukee Bucks,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-utah-jazz-lil-bear,Lil Bear,mascot,mascot,Utah Jazz,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-portland-trail-blazers-douglas-fur,Douglas Fur,mascot,mascot,Portland Trail Blazers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-nba-washington-wizards-g-man,G-Man,mascot,mascot,Washington Wizards,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
-mascot-mlb-arizona-diamondbacks-baxter-the-bobcat,Baxter the Bobcat,mascot,mascot,Arizona Diamondbacks,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-arizona-diamondbacks-d-backs-luchador,D-backs Luchador,mascot,mascot,Arizona Diamondbacks,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-atlanta-braves-blooper,Blooper,mascot,mascot,Atlanta Braves,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-baltimore-orioles-the-oriole-bird,The Oriole Bird,mascot,mascot,Baltimore Orioles,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-boston-red-sox-wally-the-green-monster,Wally the Green Monster,mascot,mascot,Boston Red Sox,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-boston-red-sox-tessie-the-green-monster,Tessie the Green Monster,mascot,mascot,Boston Red Sox,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-chicago-cubs-clark-the-cub,Clark the Cub,mascot,mascot,Chicago Cubs,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-chicago-white-sox-southpaw,Southpaw,mascot,mascot,Chicago White Sox,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-cleveland-guardians-slider,Slider,mascot,mascot,Cleveland Guardians,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-colorado-rockies-dinger,Dinger,mascot,mascot,Colorado Rockies,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-detroit-tigers-paws,PAWS,mascot,mascot,Detroit Tigers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-houston-astros-orbit,Orbit,mascot,mascot,Houston Astros,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-kansas-city-royals-sluggerrr,Sluggerrr,mascot,mascot,Kansas City Royals,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-miami-marlins-billy-the-marlin,Billy the Marlin,mascot,mascot,Miami Marlins,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-milwaukee-brewers-bernie-brewer,Bernie Brewer,mascot,mascot,Milwaukee Brewers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-milwaukee-brewers-the-racing-sausages,The Racing Sausages,mascot,mascot,Milwaukee Brewers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-minnesota-twins-t-c-bear,T. C. Bear,mascot,mascot,Minnesota Twins,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-new-york-mets-mr-met,Mr. Met,mascot,mascot,New York Mets,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-new-york-mets-mrs-met,Mrs. Met,mascot,mascot,New York Mets,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-athletics-stomper,Stomper,mascot,mascot,Athletics,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-philadelphia-phillies-phillie-phanatic,Phillie Phanatic,mascot,mascot,Philadelphia Phillies,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-pittsburgh-pirates-pirate-parrot,Pirate Parrot,mascot,mascot,Pittsburgh Pirates,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-pittsburgh-pirates-the-pierogis,The Pierogis,mascot,mascot,Pittsburgh Pirates,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-san-diego-padres-swinging-friar,Swinging Friar,mascot,mascot,San Diego Padres,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-san-francisco-giants-lou-seal,Lou Seal,mascot,mascot,San Francisco Giants,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-seattle-mariners-mariner-moose,Mariner Moose,mascot,mascot,Seattle Mariners,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-st-louis-cardinals-fredbird,Fredbird,mascot,mascot,St. Louis Cardinals,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-tampa-bay-rays-raymond,Raymond,mascot,mascot,Tampa Bay Rays,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-texas-rangers-rangers-captain,Rangers Captain,mascot,mascot,Texas Rangers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-toronto-blue-jays-ace,Ace,mascot,mascot,Toronto Blue Jays,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-washington-nationals-screech,Screech,mascot,mascot,Washington Nationals,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-washington-nationals-the-racing-presidents,The Racing Presidents,mascot,mascot,Washington Nationals,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-cincinnati-reds-mr-red,Mr. Red,mascot,mascot,Cincinnati Reds,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-cincinnati-reds-rosie-red,Rosie Red,mascot,mascot,Cincinnati Reds,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-milwaukee-brewers-barrelman,Barrelman,mascot,mascot,Milwaukee Brewers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-tampa-bay-rays-dj-kitty,DJ Kitty,mascot,mascot,Tampa Bay Rays,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-cincinnati-reds-gapper,Gapper,mascot,mascot,Cincinnati Reds,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-toronto-blue-jays-junior,Junior,mascot,mascot,Toronto Blue Jays,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-cincinnati-reds-mr-redlegs,Mr. Redlegs,mascot,mascot,Cincinnati Reds,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-philadelphia-phillies-phoebe-phanatic,Phoebe Phanatic,mascot,mascot,Philadelphia Phillies,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-philadelphia-phillies-phred,Phred,mascot,mascot,Philadelphia Phillies,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-st-louis-cardinals-rally-squirrel,Rally Squirrel,mascot,mascot,St. Louis Cardinals,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-seattle-mariners-the-salmon-run,The Salmon Run,mascot,mascot,Seattle Mariners,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-tampa-bay-rays-stinger,Stinger,mascot,mascot,Tampa Bay Rays,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-mlb-new-york-mets-5-borough-mascot-race,5-Borough Mascot Race,mascot,mascot,New York Mets,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
-mascot-nhl-anaheim-ducks-wild-wing,Wild Wing,mascot,mascot,Anaheim Ducks,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-boston-bruins-blades,Blades,mascot,mascot,Boston Bruins,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-buffalo-sabres-sabretooth,Sabretooth,mascot,mascot,Buffalo Sabres,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-calgary-flames-harvey-the-hound,Harvey the Hound,mascot,mascot,Calgary Flames,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-carolina-hurricanes-stormy-the-ice-hog,Stormy the Ice Hog,mascot,mascot,Carolina Hurricanes,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-chicago-blackhawks-tommy-hawk,Tommy Hawk,mascot,mascot,Chicago Blackhawks,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-colorado-avalanche-bernie,Bernie,mascot,mascot,Colorado Avalanche,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-columbus-blue-jackets-stinger,Stinger,mascot,mascot,Columbus Blue Jackets,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-dallas-stars-victor-e-green,Victor E. Green,mascot,mascot,Dallas Stars,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-detroit-red-wings-al-the-octopus,Al the Octopus,mascot,mascot,Detroit Red Wings,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-edmonton-oilers-hunter,Hunter,mascot,mascot,Edmonton Oilers,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-florida-panthers-stanley-c-panther,Stanley C. Panther,mascot,mascot,Florida Panthers,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-florida-panthers-viktor-e-rat,Viktor E. Rat,mascot,mascot,Florida Panthers,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-los-angeles-kings-bailey,Bailey,mascot,mascot,Los Angeles Kings,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-minnesota-wild-nordy,Nordy,mascot,mascot,Minnesota Wild,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-montreal-canadiens-youppi,Youppi!,mascot,mascot,Montreal Canadiens,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-nashville-predators-gnash,Gnash,mascot,mascot,Nashville Predators,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-new-jersey-devils-nj-devil,NJ Devil,mascot,mascot,New Jersey Devils,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-new-york-islanders-sparky-the-dragon,Sparky the Dragon,mascot,mascot,New York Islanders,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-ottawa-senators-spartacat,Spartacat,mascot,mascot,Ottawa Senators,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-philadelphia-flyers-gritty,Gritty,mascot,mascot,Philadelphia Flyers,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-pittsburgh-penguins-iceburgh,Iceburgh,mascot,mascot,Pittsburgh Penguins,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-san-jose-sharks-s-j-sharkie,S.J. Sharkie,mascot,mascot,San Jose Sharks,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-seattle-kraken-buoy,Buoy,mascot,mascot,Seattle Kraken,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-st-louis-blues-louie,Louie,mascot,mascot,St. Louis Blues,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-tampa-bay-lightning-thunderbug,Thunderbug,mascot,mascot,Tampa Bay Lightning,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-toronto-maple-leafs-carlton-the-bear,Carlton the Bear,mascot,mascot,Toronto Maple Leafs,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-utah-mammoth-tusky,Tusky,mascot,mascot,Utah Mammoth,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-vancouver-canucks-fin,Fin,mascot,mascot,Vancouver Canucks,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-vegas-golden-knights-chance,Chance,mascot,mascot,Vegas Golden Knights,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-washington-capitals-slapshot,Slapshot,mascot,mascot,Washington Capitals,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-winnipeg-jets-mick-e-moose,Mick E. Moose,mascot,mascot,Winnipeg Jets,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-carolina-hurricanes-caroline,Caroline,mascot,mascot,Carolina Hurricanes,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-colorado-avalanche-lil-bern,Lil Bern,mascot,mascot,Colorado Avalanche,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-montreal-canadiens-metal,METAL!,mascot,mascot,Montreal Canadiens,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
-mascot-nhl-winnipeg-jets-benny,Benny,mascot,mascot,Winnipeg Jets,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+dario-brackster,Dario Brackster,athlete,wing,,,original
+cassius-veyner,Cassius Veyner,athlete,wing,,,original
+odessa-sablemore,Odessa Sablemore,athlete,wing,,,original
+xiomara-garmere,Xiomara Garmere,athlete,center,,,original
+santi-kelstead,Santi Kelstead,athlete,point_guard,,,original
+auden-yaring,Auden Yaring,athlete,point_guard,,,original
+orrin-wesford,Orrin Wesford,athlete,wing,,,original
+hollis-wickcombe,Hollis Wickcombe,athlete,center,,,original
+esme-veyner,Esme Veyner,athlete,center,,,original
+evander-garstead,Evander Garstead,athlete,center,,,original
+orrin-thornard,Orrin Thornard,athlete,wing,,,original
+ren-inglevale,Ren Inglevale,athlete,wing,,,original
+paloma-selman,Paloma Selman,athlete,center,,,original
+tomas-aberton,Tomas Aberton,athlete,wing,,,original
+lark-wesden-nikola-joki,Lark Wesden,athlete,center,,,original
+marek-branthorpe,Marek Branthorpe,athlete,wing,,,original
+cassius-galeston,Cassius Galeston,athlete,wing,,,original
+lorcan-kirkston,Lorcan Kirkston,athlete,point_guard,,,original
+adaeze-garlow,Adaeze Garlow,athlete,wing,,,original
+dax-jorett,Dax Jorett,athlete,wing,,,original
+osric-fenett,Osric Fenett,athlete,center,,,original
+selah-larfield,Selah Larfield,athlete,point_guard,,,original
+niall-jasvale,Niall Jasvale,athlete,point_guard,,,original
+lennox-jorthorpe,Lennox Jorthorpe,athlete,wing,,,original
+yannick-corrmere,Yannick Corrmere,athlete,wing,,,original
+paulo-ulmley,Paulo Ulmley,athlete,point_guard,,,original
+oakley-norham,Oakley Norham,athlete,point_guard,,,original
+dorian-kelwin-luka-don-i,Dorian Kelwin,athlete,point_guard,,,original
+isolde-uxmore,Isolde Uxmore,athlete,point_guard,,,original
+elodie-aberwick,Elodie Aberwick,athlete,center,,,original
+zeke-larster,Zeke Larster,athlete,center,,,original
+finnian-pellster,Finnian Pellster,athlete,wing,,,original
+nash-belton,Nash Belton,athlete,wing,,,original
+petra-lindby,Petra Lindby,athlete,wing,,,original
+bastian-hollinmore,Bastian Hollinmore,athlete,wing,,,original
+jensen-corrstead,Jensen Corrstead,athlete,quarterback,,,original
+evander-jasworth,Evander Jasworth,athlete,quarterback,,,original
+amara-garholt,Amara Garholt,athlete,receiver,,,original
+jory-quilllow,Jory Quilllow,athlete,running_back,,,original
+sloane-veyhurst,Sloane Veyhurst,athlete,running_back,,PIONEERS_TOP_100,original
+avalon-ellingworth,Avalon Ellingworth,athlete,running_back,,,original
+dario-hartmere,Dario Hartmere,athlete,quarterback,,,original
+jonah-pellwood,Jonah Pellwood,athlete,quarterback,,,original
+ardell-uxson,Ardell Uxson,athlete,quarterback,,,original
+asher-draman,Asher Draman,athlete,quarterback,,,original
+ezra-aberer,Ezra Aberer,athlete,quarterback,,,original
+taro-treden,Taro Treden,athlete,receiver,,,original
+isolde-woldelow,Isolde Woldelow,athlete,receiver,,,original
+amara-lomson,Amara Lomson,athlete,receiver,,,original
+asher-ellingmore,Asher Ellingmore,athlete,receiver,,,original
+bayo-quilllow,Bayo Quilllow,athlete,receiver,,,original
+merritt-branmont,Merritt Branmont,athlete,receiver,,,original
+ilan-taler,Ilan Taler,athlete,defender,,,original
+paloma-kirkwell,Paloma Kirkwell,athlete,defender,,,original
+liora-pryham,Liora Pryham,athlete,lineman,,,original
+cormac-zellworth,Cormac Zellworth,athlete,defender,,,original
+jessa-thornett,Jessa Thornett,athlete,defender,,,original
+nico-radby,Nico Radby,athlete,defender,,,original
+cillian-fenster,Cillian Fenster,athlete,lineman,,,original
+jensen-rookson,Jensen Rookson,athlete,lineman,,,original
+florian-dalow,Florian Dalow,athlete,running_back,,,original
+obi-penmont,Obi Penmont,athlete,running_back,,,original
+thaddeus-zellby,Thaddeus Zellby,athlete,quarterback,,,original
+farah-quenden,Farah Quenden,athlete,quarterback,,FRIENDS_REQUESTS,original
+hadley-stanner,Hadley Stanner,athlete,running_back,,,original
+kieran-lommont,Kieran Lommont,athlete,soccer_attacker,,,original
+stellan-galegate,Stellan Galegate,athlete,soccer_attacker,,,original
+linus-kelstead-pel,Linus Kelstead,athlete,soccer_attacker,,,original
+silas-quenline,Silas Quenline,athlete,soccer_attacker,,,original
+imara-jorham,Imara Jorham,athlete,soccer_midfielder,,,original
+hagen-jorby-ronaldo-naz-,Hagen Jorby,athlete,soccer_attacker,,,original
+emeric-nevfield,Emeric Nevfield,athlete,soccer_attacker,,,original
+rhett-fengate-kylian-mbapp,Rhett Fengate,athlete,soccer_attacker,,,original
+greer-ivesing,Greer Ivesing,athlete,soccer_attacker,,,original
+emeka-jasford,Emeka Jasford,athlete,soccer_attacker,,,original
+dalia-duncroft-andr-s-inies,Dalia Duncroft,athlete,soccer_midfielder,,,original
+osric-eskgate-xavi-hern-nd,Osric Eskgate,athlete,soccer_midfielder,,,original
+ambrose-wickett-luka-modri,Ambrose Wickett,athlete,soccer_midfielder,,,original
+kaia-hartsby,Kaia Hartsby,athlete,soccer_midfielder,,,original
+chidi-branworth,Chidi Branworth,athlete,soccer_attacker,,,original
+ilan-eskley,Ilan Eskley,athlete,soccer_attacker,,,original
+nolan-dunstead,Nolan Dunstead,athlete,soccer_attacker,,,original
+selah-jormont,Selah Jormont,athlete,soccer_attacker,,,original
+chidi-branwood,Chidi Branwood,athlete,soccer_midfielder,,,original
+emeric-cressmore,Emeric Cressmore,athlete,soccer_defender,,,original
+seren-fenwell,Seren Fenwell,athlete,soccer_defender,,,original
+chidi-dunline,Chidi Dunline,athlete,soccer_defender,,,original
+jun-penson,Jun Penson,athlete,soccer_defender,,,original
+fenwick-sableston,Fenwick Sableston,athlete,soccer_keeper,,,original
+merritt-garvale,Merritt Garvale,athlete,soccer_keeper,,,original
+bayo-stansby,Bayo Stansby,athlete,soccer_attacker,,,original
+avalon-oaking,Avalon Oaking,athlete,soccer_attacker,,,original
+maren-hartsby,Maren Hartsby,athlete,soccer_attacker,,,original
+isolde-quillley,Isolde Quillley,athlete,soccer_midfielder,,,original
+joaquin-dalgate-aitana-bonma,Joaquin Dalgate,athlete,soccer_midfielder,,,original
+cillian-aberfield,Cillian Aberfield,athlete,baseball_power,,,original
+thaddeus-vancevale,Thaddeus Vancevale,athlete,baseball_speed,,,original
+anders-jorard,Anders Jorard,athlete,baseball_power,,,original
+yara-rookholt,Yara Rookholt,athlete,baseball_power,,,original
+cormac-sablevale,Cormac Sablevale,athlete,baseball_power,,,original
+marisol-lindbrook,Marisol Lindbrook,athlete,baseball_speed,,,original
+idris-thorncroft,Idris Thorncroft,athlete,baseball_power,,,original
+cedric-marley,Cedric Marley,athlete,baseball_power,,,original
+yannick-morman,Yannick Morman,athlete,baseball_power,,,original
+teodor-dracombe,Teodor Dracombe,athlete,baseball_power,,,original
+alani-larworth,Alani Larworth,athlete,baseball_power,,,original
+calla-fenvale,Calla Fenvale,athlete,baseball_power,,,original
+lyra-pellsby,Lyra Pellsby,athlete,baseball_power,,,original
+leander-sablewood,Leander Sablewood,athlete,baseball_speed,,,original
+florian-freymere,Florian Freymere,athlete,baseball_speed,,,original
+noa-sablener-pedro-mart-n,Noa Sablener,athlete,baseball_pitcher,,,original
+davin-belwin,Davin Belwin,athlete,baseball_pitcher,,,original
+haru-thornson,Haru Thornson,athlete,baseball_pitcher,,,original
+saoirse-galelow,Saoirse Galelow,athlete,baseball_pitcher,,,original
+ines-veywood,Ines Veywood,athlete,baseball_pitcher,,,original
+sawyer-corrfield,Sawyer Corrfield,athlete,hockey_forward,,,original
+holt-drawick,Holt Drawick,athlete,hockey_forward,,,original
+keaton-harting,Keaton Harting,athlete,hockey_forward,,,original
+paloma-marmore,Paloma Marmore,athlete,hockey_forward,,,original
+thaddeus-stangate,Thaddeus Stangate,athlete,hockey_forward,,,original
+kaia-freyner,Kaia Freyner,athlete,hockey_forward,,,original
+rhett-brackett,Rhett Brackett,athlete,hockey_defender,,,original
+dashiell-kessmere-jarom-r-j-gr,Dashiell Kessmere,athlete,hockey_forward,,,original
+mateo-wickett,Mateo Wickett,athlete,hockey_forward,,,original
+selah-thornstead,Selah Thornstead,athlete,hockey_forward,,,original
+yara-jaswick-dominik-ha-e,Yara Jaswick,athlete,hockey_goalie,,,original
+beckett-veyfield,Beckett Veyfield,athlete,hockey_goalie,,,original
+cerys-jasbrook-nicklas-lids,Cerys Jasbrook,athlete,hockey_defender,,,original
+jory-quillman,Jory Quillman,athlete,hockey_goalie,,,original
+emeka-faler,Emeka Faler,athlete,hockey_forward,,,original
+sloane-caling,Sloane Caling,athlete,boxer,,,original
+tobiah-thorning,Tobiah Thorning,athlete,boxer,,,original
+cormac-uxster,Cormac Uxster,athlete,boxer,,,original
+emeka-selmore,Emeka Selmore,athlete,boxer,,,original
+sawyer-treby,Sawyer Treby,athlete,boxer,,,original
+reid-halline,Reid Halline,athlete,boxer,,,original
+kasimir-jasfield,Kasimir Jasfield,athlete,boxer,,,original
+declan-aberow,Declan Aberow,athlete,boxer,,,original
+quillon-mabard,Quillon Mabard,athlete,boxer,,,original
+dario-calston,Dario Calston,athlete,boxer,,,original
+rafferty-ulmfield-roberto-dur-,Rafferty Ulmfield,athlete,boxer,,,original
+thaddeus-ingleer-canelo-lvare,Thaddeus Ingleer,athlete,boxer,,,original
+maren-tremore,Maren Tremore,athlete,boxer,,,original
+stellan-pellhurst,Stellan Pellhurst,athlete,boxer,,,original
+jonah-seldale,Jonah Seldale,athlete,mma_striker,,,original
+ezra-morner,Ezra Morner,athlete,mma_grappler,,,original
+jory-hartcroft,Jory Hartcroft,athlete,mma_grappler,,,original
+keira-radmore,Keira Radmore,athlete,mma_grappler,,,original
+jessa-eskdale,Jessa Eskdale,athlete,mma_striker,,,original
+tomas-sablewood,Tomas Sablewood,athlete,mma_striker,,,original
+esme-larthorpe,Esme Larthorpe,athlete,mma_grappler,,,original
+haru-norvale,Haru Norvale,athlete,mma_striker,,,original
+avalon-quenmere,Avalon Quenmere,athlete,sprinter,,,original
+arlo-branbrook,Arlo Branbrook,athlete,sprinter,,,original
+una-dalford,Una Dalford,athlete,sprinter,,,original
+seren-fenridge,Seren Fenridge,athlete,sprinter,,,original
+talia-grimwell,Talia Grimwell,athlete,sprinter,,,original
+cormac-galeridge,Cormac Galeridge,athlete,sprinter,,,original
+orrin-belwell,Orrin Belwell,athlete,sprinter,,,original
+jasper-corrcombe,Jasper Corrcombe,athlete,sprinter,,,original
+fenwick-vancemont,Fenwick Vancemont,athlete,sprinter,,,original
+keaton-fenett,Keaton Fenett,athlete,sprinter,,,original
+evander-radline,Evander Radline,athlete,distance_runner,,,original
+stellan-lindridge,Stellan Lindridge,athlete,distance_runner,,,original
+dax-garbrook,Dax Garbrook,athlete,distance_runner,,,original
+lennox-oakstead,Lennox Oakstead,athlete,distance_runner,,,original
+ezra-kelwell,Ezra Kelwell,athlete,sprinter,,,original
+yara-dalby,Yara Dalby,athlete,field_athlete,,,original
+landry-lindby,Landry Lindby,athlete,field_athlete,,,original
+selah-kirkton,Selah Kirkton,athlete,field_athlete,,,original
+elric-ingleden,Elric Ingleden,athlete,swimmer,,,original
+imara-kelcroft,Imara Kelcroft,athlete,swimmer,,,original
+lachlan-pellthorpe,Lachlan Pellthorpe,athlete,swimmer,,,original
+willa-morcroft,Willa Morcroft,athlete,swimmer,,,original
+noa-fenton,Noa Fenton,athlete,swimmer,,,original
+jasper-prysby,Jasper Prysby,athlete,swimmer,,,original
+brooks-freyden,Brooks Freyden,athlete,swimmer,,,original
+quentin-kessholt-sarah-sj-str,Quentin Kessholt,athlete,swimmer,,,original
+linus-veycroft,Linus Veycroft,athlete,swimmer,,,original
+ulric-ulmthorpe,Ulric Ulmthorpe,athlete,swimmer,,,original
+brennan-kirkvale,Brennan Kirkvale,athlete,swimmer,,,original
+leander-uxworth,Leander Uxworth,athlete,swimmer,,,original
+calla-inglemore,Calla Inglemore,athlete,other,,,original
+thaddeus-quillwin,Thaddeus Quillwin,athlete,other,,,original
+kofi-lomwood,Kofi Lomwood,athlete,other,,,original
+rafferty-rosbrook,Rafferty Rosbrook,athlete,other,,,original
+xiomara-prycroft,Xiomara Prycroft,athlete,other,,,original
+fenwick-woldemere,Fenwick Woldemere,athlete,other,,,original
+lorcan-rosworth,Lorcan Rosworth,athlete,other,,,original
+farah-aberner,Farah Aberner,athlete,other,,,original
+ivo-halwood,Ivo Halwood,athlete,other,,,original
+osric-draow,Osric Draow,athlete,other,,,original
+rafferty-norton,Rafferty Norton,athlete,other,,,original
+finnian-nevford,Finnian Nevford,athlete,other,,,original
+kai-radton,Kai Radton,athlete,other,,,original
+vesper-lomcombe-bj-rn-borg,Vesper Lomcombe,athlete,other,,,original
+bram-vancecombe,Bram Vancecombe,athlete,other,,,original
+declan-talline-iga-wi-tek,Declan Talline,athlete,other,,,original
+bayo-hollinline,Bayo Hollinline,athlete,gymnast,,,original
+remy-ellingvale-nadia-com-ne,Remy Ellingvale,athlete,gymnast,,,original
+declan-ivesow,Declan Ivesow,athlete,gymnast,,,original
+lachlan-vancecombe,Lachlan Vancecombe,athlete,gymnast,,,original
+quillon-kirkcombe,Quillon Kirkcombe,athlete,gymnast,,,original
+kieran-pellard,Kieran Pellard,athlete,gymnast,,,original
+juno-stanstead,Juno Stanstead,athlete,gymnast,,,original
+bastian-laring,Bastian Laring,athlete,gymnast,,,original
+corbin-halson,Corbin Halson,athlete,gymnast,,,original
+wren-uxgate,Wren Uxgate,athlete,gymnast,,,original
+marisol-veyham,Marisol Veyham,athlete,golf_precision,,,original
+paloma-sablener,Paloma Sablener,athlete,golf_precision,,,original
+eira-jasner,Eira Jasner,athlete,golf_precision,,,original
+ardell-grimworth,Ardell Grimworth,athlete,golf_precision,,,original
+femi-cresshurst,Femi Cresshurst,athlete,golf_precision,,,original
+beckett-dalgate,Beckett Dalgate,athlete,golf_precision,,,original
+orrin-ivesston,Orrin Ivesston,athlete,golf_precision,,,original
+anders-falard,Anders Falard,athlete,golf_precision,,,original
+tamsin-hollinbrook-annika-s-ren,Tamsin Hollinbrook,athlete,golf_precision,,,original
+anouk-sablemere,Anouk Sablemere,athlete,golf_precision,,,original
+corbin-cressow,Corbin Cressow,athlete,cycling_endurance,,,original
+ines-oakwell,Ines Oakwell,athlete,cycling_endurance,,,original
+magnus-cressow-tadej-poga-a,Magnus Cressow,athlete,cycling_endurance,,,original
+santi-veyster,Santi Veyster,athlete,cycling_endurance,,,original
+tamsin-thorncombe,Tamsin Thorncombe,athlete,cycling_endurance,,,original
+teodor-radford,Teodor Radford,athlete,cycling_endurance,,,original
+talia-kirkvale,Talia Kirkvale,athlete,motorsport_driver,,,original
+teodor-dravale,Teodor Dravale,athlete,motorsport_driver,,,original
+paulo-calmere,Paulo Calmere,athlete,motorsport_driver,,,original
+ivo-orldale,Ivo Orldale,athlete,motorsport_driver,,,original
+neve-oakholt,Neve Oakholt,athlete,motorsport_driver,,,original
+thaddeus-ingleford,Thaddeus Ingleford,athlete,motorsport_driver,,,original
+declan-kessard,Declan Kessard,athlete,motorsport_driver,,,original
+ambrose-radline,Ambrose Radline,athlete,snow_athlete,,,original
+quinn-oakby,Quinn Oakby,athlete,snow_athlete,,,original
+ren-galeton,Ren Galeton,athlete,snow_athlete,,,original
+linus-grimard,Linus Grimard,athlete,snow_athlete,,,original
+hollis-norstead,Hollis Norstead,athlete,snow_athlete,,,original
+liora-treridge,Liora Treridge,athlete,snow_athlete,,,original
+willa-oakworth,Willa Oakworth,athlete,cricket_batter,,,original
+ilan-quillworth,Ilan Quillworth,athlete,cricket_batter,,,original
+sloane-vancesby,Sloane Vancesby,athlete,cricket_batter,,,original
+vaughn-lindmont,Vaughn Lindmont,athlete,cricket_batter,,,original
+anouk-treman,Anouk Treman,athlete,cricket_batter,,,original
+ardell-larer,Ardell Larer,athlete,cricket_batter,,,original
+landry-cressline,Landry Cressline,athlete,cricket_batter,,,original
+hollis-jorridge,Hollis Jorridge,athlete,combat_grappler,,,original
+paloma-taldale,Paloma Taldale,athlete,other,,,original
+wade-fenwood,Wade Fenwood,athlete,combat_grappler,,,original
+jonah-mabwood,Jonah Mabwood,athlete,combat_grappler,,,original
+zadie-woldestead-mija-n-l-pez,Zadie Woldestead,athlete,combat_grappler,,,original
+jonah-rookson,Jonah Rookson,athlete,other,,,original
+jarrah-thornline,Jarrah Thornline,athlete,point_guard,,,original
+tomas-jorford,Tomas Jorford,athlete,baseball_power,,,original
+cassius-abermere,Cassius Abermere,athlete,wing,,,original
+dashiell-selham,Dashiell Selham,athlete,defender,,,original
+talia-fenholt,Talia Fenholt,athlete,soccer_attacker,,,original
+leander-ingleham,Leander Ingleham,athlete,baseball_power,,,original
+cassius-penby,Cassius Penby,athlete,boxer,,,original
+quinn-rosvale,Quinn Rosvale,athlete,sprinter,,,original
+freya-oakworth,Freya Oakworth,athlete,other,,,original
+sloane-halard,Sloane Halard,athlete,hockey_forward,,,original
+remy-dunston,Remy Dunston,athlete,swimmer,,,original
+emmett-lindstead,Emmett Lindstead,athlete,gymnast,,,original
+callum-larett,Callum Larett,athlete,golf_precision,,,original
+barrett-veyby,Barrett Veyby,athlete,cycling_endurance,,,original
+quinn-mabgate,Quinn Mabgate,athlete,motorsport_driver,,,original
+holt-quilling,Holt Quilling,athlete,cricket_batter,,,original
+teodor-ellingholt,Teodor Ellingholt,athlete,snow_athlete,,,original
+noa-fenwell,Noa Fenwell,athlete,other,,,original
+evander-falmore,Evander Falmore,athlete,wing,,,original
+vesper-morline,Vesper Morline,athlete,defender,,,original
+niall-stancombe,Niall Stancombe,athlete,soccer_attacker,,,original
+lachlan-oakton,Lachlan Oakton,athlete,baseball_power,,,original
+paloma-ulmard,Paloma Ulmard,athlete,boxer,,,original
+isolde-hollinard,Isolde Hollinard,athlete,sprinter,,,original
+jessa-cressard,Jessa Cressard,athlete,other,,,original
+yannick-hollincombe,Yannick Hollincombe,athlete,hockey_forward,,,original
+tristan-belbrook,Tristan Belbrook,athlete,swimmer,,,original
+greer-wickridge,Greer Wickridge,athlete,gymnast,,,original
+kasimir-ingleing,Kasimir Ingleing,athlete,golf_precision,,,original
+orrin-pryson,Orrin Pryson,athlete,cycling_endurance,,,original
+una-jasby,Una Jasby,athlete,motorsport_driver,,,original
+jory-wickcroft,Jory Wickcroft,athlete,cricket_batter,,,original
+davin-beling,Davin Beling,athlete,snow_athlete,,,original
+nico-woldewell,Nico Woldewell,athlete,other,,,original
+sawyer-dunworth,Sawyer Dunworth,athlete,wing,,,original
+keaton-fenwick,Keaton Fenwick,athlete,defender,,,original
+brooks-oakow,Brooks Oakow,athlete,soccer_attacker,,,original
+vaughn-dalwick,Vaughn Dalwick,athlete,baseball_power,,,original
+quentin-prygate,Quentin Prygate,athlete,boxer,,,original
+davin-kirking,Davin Kirking,athlete,sprinter,,,original
+zane-pellett,Zane Pellett,athlete,other,,FRIENDS_REQUESTS,original
+noa-orlford,Noa Orlford,athlete,hockey_forward,,,original
+reid-seler,Reid Seler,athlete,swimmer,,,original
+eira-dalgate,Eira Dalgate,athlete,gymnast,,,original
+pascal-corrby,Pascal Corrby,athlete,golf_precision,,,original
+maren-yarworth,Maren Yarworth,athlete,cycling_endurance,,,original
+eamon-corrow,Eamon Corrow,athlete,motorsport_driver,,,original
+griffin-orlsby,Griffin Orlsby,athlete,cricket_batter,,,original
+adaeze-kelwin,Adaeze Kelwin,athlete,snow_athlete,,,original
+wren-thornton,Wren Thornton,athlete,other,,,original
+fenwick-eskworth,Fenwick Eskworth,athlete,wing,,,original
+davin-everline,Davin Everline,athlete,defender,,,original
+cormac-dalwell,Cormac Dalwell,athlete,soccer_attacker,,,original
+wren-esksby,Wren Esksby,athlete,baseball_power,,,original
+landry-everden,Landry Everden,athlete,boxer,,,original
+galen-lindden,Galen Lindden,athlete,sprinter,,,original
+haru-selham,Haru Selham,athlete,other,,,original
+finnian-kirkridge,Finnian Kirkridge,athlete,hockey_forward,,,original
+barrett-nevstead,Barrett Nevstead,athlete,swimmer,,,original
+merritt-dramere,Merritt Dramere,athlete,gymnast,,,original
+remy-veycombe,Remy Veycombe,athlete,golf_precision,,,original
+beckett-fenwin,Beckett Fenwin,athlete,cycling_endurance,,,original
+una-yarson,Una Yarson,athlete,motorsport_driver,,,original
+lucan-mabford,Lucan Mabford,athlete,cricket_batter,,,original
+davin-yarwell,Davin Yarwell,athlete,snow_athlete,,,original
+quinn-calard,Quinn Calard,athlete,other,,,original
+zane-dunner,Zane Dunner,athlete,wing,,,original
+matthias-woldester,Matthias Woldester,athlete,defender,,,original
+willa-trecroft,Willa Trecroft,athlete,soccer_attacker,,,original
+lucan-kelsby,Lucan Kelsby,athlete,baseball_power,,,original
+ambrose-falworth,Ambrose Falworth,athlete,boxer,,,original
+silas-belston,Silas Belston,athlete,sprinter,,,original
+cassius-larster,Cassius Larster,athlete,other,,FRIENDS_REQUESTS,original
+yuki-inglethorpe,Yuki Inglethorpe,athlete,hockey_forward,,,original
+auden-stanmere,Auden Stanmere,athlete,swimmer,,,original
+kestrel-sablester,Kestrel Sablester,athlete,gymnast,,,original
+holt-mabholt,Holt Mabholt,athlete,golf_precision,,,original
+femi-mabford,Femi Mabford,athlete,cycling_endurance,,,original
+gideon-marworth,Gideon Marworth,athlete,motorsport_driver,,,original
+finnian-lindwin,Finnian Lindwin,athlete,cricket_batter,,,original
+emeka-veying,Emeka Veying,athlete,snow_athlete,,,original
+tamsin-dunby,Tamsin Dunby,athlete,other,,,original
+silas-pellham,Silas Pellham,athlete,wing,,,original
+teodor-rosworth,Teodor Rosworth,athlete,defender,,,original
+rhea-branthorpe,Rhea Branthorpe,athlete,soccer_attacker,,,original
+dashiell-grimmere,Dashiell Grimmere,athlete,baseball_power,,,original
+oriel-pryley,Oriel Pryley,athlete,boxer,,,original
+bram-everer,Bram Everer,athlete,sprinter,,,original
+quillon-yardale,Quillon Yardale,athlete,other,,FRIENDS_REQUESTS,original
+remy-uxfield,Remy Uxfield,athlete,hockey_forward,,,original
+dalia-penlow,Dalia Penlow,athlete,swimmer,,,original
+easton-braner,Easton Braner,athlete,gymnast,,,original
+freya-freyham,Freya Freyham,athlete,golf_precision,,,original
+nico-talmont,Nico Talmont,athlete,cycling_endurance,,,original
+isolde-pryson,Isolde Pryson,athlete,motorsport_driver,,,original
+aria-garridge,Aria Garridge,athlete,cricket_batter,,,original
+adaeze-yarlow,Adaeze Yarlow,athlete,snow_athlete,,,original
+dax-wickworth,Dax Wickworth,athlete,other,,,original
+obi-nevholt,Obi Nevholt,athlete,wing,,,original
+remy-galemont,Remy Galemont,athlete,defender,,,original
+torin-ashthorpe,Torin Ashthorpe,athlete,soccer_attacker,,,original
+fenwick-penworth,Fenwick Penworth,athlete,baseball_power,,,original
+yuki-kelhurst,Yuki Kelhurst,athlete,boxer,,,original
+avalon-cressow,Avalon Cressow,athlete,sprinter,,,original
+magnus-mabthorpe,Magnus Mabthorpe,athlete,other,,,original
+marisol-freymere,Marisol Freymere,athlete,hockey_forward,,,original
+lennox-ingleson,Lennox Ingleson,athlete,swimmer,,,original
+isolde-wesridge,Isolde Wesridge,athlete,gymnast,,,original
+isolde-selholt,Isolde Selholt,athlete,golf_precision,,,original
+kai-penline,Kai Penline,athlete,cycling_endurance,,,original
+selah-oakson,Selah Oakson,athlete,motorsport_driver,,,original
+kieran-dalwood,Kieran Dalwood,athlete,cricket_batter,,,original
+rowan-hartsby,Rowan Hartsby,athlete,snow_athlete,,,original
+kasimir-lomwell,Kasimir Lomwell,athlete,other,,,original
+anders-abermont,Anders Abermont,athlete,wing,,,original
+rafferty-calwin,Rafferty Calwin,athlete,defender,,,original
+elric-kelgate,Elric Kelgate,athlete,soccer_attacker,,,original
+ezra-aberson,Ezra Aberson,athlete,baseball_power,,,original
+taro-quensby,Taro Quensby,athlete,boxer,,,original
+freya-woldeden,Freya Woldeden,athlete,sprinter,,,original
+anson-marmere,Anson Marmere,athlete,other,,,original
+easton-hollinston,Easton Hollinston,athlete,hockey_forward,,,original
+soren-penley,Soren Penley,athlete,swimmer,,,original
+hagen-faler,Hagen Faler,athlete,gymnast,,,original
+rafferty-calwell,Rafferty Calwell,athlete,golf_precision,,,original
+orrin-draner,Orrin Draner,athlete,cycling_endurance,,,original
+amara-mordale,Amara Mordale,athlete,motorsport_driver,,,original
+marek-talvale,Marek Talvale,athlete,cricket_batter,,,original
+torin-evervale,Torin Evervale,athlete,snow_athlete,,,original
+lachlan-zellden,Lachlan Zellden,athlete,other,,,original
+davin-faldale,Davin Faldale,athlete,wing,,,original
+emmett-falwood,Emmett Falwood,athlete,defender,,,original
+anouk-bracker,Anouk Bracker,athlete,soccer_attacker,,,original
+lachlan-ivesthorpe,Lachlan Ivesthorpe,athlete,baseball_power,,,original
+holt-garline,Holt Garline,athlete,boxer,,,original
+dalia-sablevale,Dalia Sablevale,athlete,sprinter,,,original
+beckett-ivesstead,Beckett Ivesstead,athlete,other,,,original
+cerys-draer,Cerys Draer,athlete,hockey_forward,,,original
+obi-mormont,Obi Mormont,athlete,swimmer,,,original
+cerys-talden,Cerys Talden,athlete,gymnast,,,original
+tamsin-hollinvale,Tamsin Hollinvale,athlete,golf_precision,,,original
+ikaika-woldeing,Ikaika Woldeing,athlete,cycling_endurance,,,original
+kasimir-bracking,Kasimir Bracking,athlete,motorsport_driver,,,original
+hollis-dradale,Hollis Dradale,athlete,cricket_batter,,,original
+petra-everard,Petra Everard,athlete,snow_athlete,,,original
+kasimir-freymont,Kasimir Freymont,athlete,other,,,original
+corbin-lindfield,Corbin Lindfield,athlete,wing,,,original
+mateo-uxbrook,Mateo Uxbrook,athlete,defender,,,original
+marisol-uxfield,Marisol Uxfield,athlete,soccer_attacker,,,original
+kai-uxby,Kai Uxby,athlete,baseball_power,,,original
+arlo-grimson,Arlo Grimson,athlete,boxer,,,original
+oriel-oakson,Oriel Oakson,athlete,sprinter,,,original
+emeric-hollindale,Emeric Hollindale,athlete,other,,,original
+lennox-ellingley,Lennox Ellingley,athlete,hockey_forward,,,original
+florian-halster,Florian Halster,athlete,swimmer,,,original
+kellan-vancelow,Kellan Vancelow,athlete,gymnast,,,original
+quinn-zellster,Quinn Zellster,athlete,golf_precision,,,original
+taro-caldale,Taro Caldale,athlete,cycling_endurance,,,original
+niall-fenworth,Niall Fenworth,athlete,motorsport_driver,,,original
+leander-ingleley,Leander Ingleley,athlete,cricket_batter,,,original
+ren-norston,Ren Norston,athlete,snow_athlete,,,original
+sawyer-cressley,Sawyer Cressley,athlete,other,,,original
+lark-yarsby,Lark Yarsby,athlete,wing,,,original
+anders-yarner,Anders Yarner,athlete,defender,,,original
+aldric-lindvale,Aldric Lindvale,athlete,soccer_attacker,,,original
+isolde-kirkby,Isolde Kirkby,athlete,baseball_power,,,original
+ulric-rosham,Ulric Rosham,athlete,boxer,,,original
+marek-jorholt,Marek Jorholt,athlete,sprinter,,,original
+yara-orlhurst,Yara Orlhurst,athlete,other,,,original
+brennan-penlow,Brennan Penlow,athlete,hockey_forward,,,original
+jarrah-grimston,Jarrah Grimston,athlete,swimmer,,,original
+leona-belham,Leona Belham,athlete,gymnast,,,original
+noa-uxett,Noa Uxett,athlete,golf_precision,,,original
+lyra-garner,Lyra Garner,athlete,cycling_endurance,,,original
+amara-kelbrook,Amara Kelbrook,athlete,motorsport_driver,,,original
+quinn-thorncroft,Quinn Thorncroft,athlete,cricket_batter,,,original
+haru-duncroft,Haru Duncroft,athlete,snow_athlete,,,original
+xiomara-prybrook,Xiomara Prybrook,athlete,other,,,original
+jasper-woldehurst,Jasper Woldehurst,athlete,wing,,,original
+seren-woldeow,Seren Woldeow,athlete,defender,,,original
+talia-kirkham,Talia Kirkham,athlete,soccer_attacker,,,original
+juno-corrden,Juno Corrden,athlete,baseball_power,,,original
+tomas-belford,Tomas Belford,athlete,boxer,,,original
+matthias-stancroft,Matthias Stancroft,athlete,sprinter,,,original
+lennox-galecombe,Lennox Galecombe,athlete,other,,,original
+farah-falbrook,Farah Falbrook,athlete,hockey_forward,,,original
+declan-oakham,Declan Oakham,athlete,swimmer,,,original
+cassius-garman,Cassius Garman,athlete,gymnast,,,original
+wade-selline,Wade Selline,athlete,golf_precision,,,original
+jory-quillgate,Jory Quillgate,athlete,cycling_endurance,,,original
+barrett-rosby,Barrett Rosby,athlete,motorsport_driver,,,original
+davin-lomett,Davin Lomett,athlete,cricket_batter,,,original
+marisol-pryett,Marisol Pryett,athlete,snow_athlete,,,original
+yuki-sableow,Yuki Sableow,athlete,other,,,original
+teodor-rookline,Teodor Rookline,athlete,wing,,,original
+elric-ingleline,Elric Ingleline,athlete,defender,,,original
+thaddeus-hartard,Thaddeus Hartard,athlete,soccer_attacker,,,original
+jory-garmont,Jory Garmont,athlete,baseball_power,,,original
+lachlan-ingleby,Lachlan Ingleby,athlete,boxer,,,original
+anouk-norard,Anouk Norard,athlete,sprinter,,,original
+ardell-ingleden,Ardell Ingleden,athlete,other,,FRIENDS_REQUESTS,original
+malcolm-pellston,Malcolm Pellston,athlete,hockey_forward,,,original
+chidi-woldeett,Chidi Woldeett,athlete,swimmer,,,original
+yara-pellwick,Yara Pellwick,athlete,gymnast,,,original
+thaddeus-zellridge,Thaddeus Zellridge,athlete,golf_precision,,,original
+dalia-mabham,Dalia Mabham,athlete,cycling_endurance,,,original
+keaton-rosdale,Keaton Rosdale,athlete,motorsport_driver,,,original
+declan-garlow,Declan Garlow,athlete,cricket_batter,,,original
+neve-oakline,Neve Oakline,athlete,snow_athlete,,,original
+reid-quillby,Reid Quillby,athlete,other,,,original
+odessa-talstead,Odessa Talstead,athlete,wing,,,original
+sloane-kirkett,Sloane Kirkett,athlete,defender,,,original
+ugo-treing,Ugo Treing,athlete,soccer_attacker,,,original
+emeka-quenett,Emeka Quenett,athlete,baseball_power,,,original
+silas-morow,Silas Morow,athlete,boxer,,,original
+calla-freyham,Calla Freyham,athlete,sprinter,,,original
+oriel-quilldale,Oriel Quilldale,athlete,other,,,original
+paloma-larlow,Paloma Larlow,athlete,hockey_forward,,,original
+wade-uxmere,Wade Uxmere,athlete,swimmer,,,original
+tomas-garford,Tomas Garford,athlete,gymnast,,,original
+cormac-jasfield,Cormac Jasfield,athlete,golf_precision,,,original
+perrin-hartford,Perrin Hartford,athlete,cycling_endurance,,,original
+linus-corrmere,Linus Corrmere,athlete,motorsport_driver,,,original
+torin-lindsby,Torin Lindsby,athlete,cricket_batter,,,original
+lorcan-trener,Lorcan Trener,athlete,snow_athlete,,,original
+femi-halline-christian-sr,Femi Halline,athlete,other,,,original
+milo-dalwin,Milo Dalwin,athlete,wing,,,original
+corbin-woldeley,Corbin Woldeley,athlete,defender,,,original
+malcolm-dalcroft,Malcolm Dalcroft,athlete,soccer_attacker,,,original
+stellan-zellline,Stellan Zellline,athlete,baseball_power,,,original
+mateo-dunman,Mateo Dunman,athlete,boxer,,,original
+magnus-radmont,Magnus Radmont,athlete,sprinter,,,original
+quentin-halman,Quentin Halman,athlete,other,,,original
+jessa-ellingstead,Jessa Ellingstead,athlete,hockey_forward,,,original
+jasper-ingleholt,Jasper Ingleholt,athlete,swimmer,,,original
+selah-nevbrook,Selah Nevbrook,athlete,gymnast,,,original
+galen-hollinson,Galen Hollinson,athlete,golf_precision,,,original
+yara-stanmont,Yara Stanmont,athlete,cycling_endurance,,,original
+dalia-morfield,Dalia Morfield,athlete,motorsport_driver,,,original
+osric-norham,Osric Norham,athlete,cricket_batter,,,original
+juno-selwood,Juno Selwood,athlete,snow_athlete,,,original
+silas-correr,Silas Correr,athlete,other,,,original
+ugo-eskdale,Ugo Eskdale,athlete,wing,,,original
+yara-zellmont,Yara Zellmont,athlete,defender,,,original
+anders-hartworth,Anders Hartworth,athlete,soccer_attacker,,,original
+vaughn-falfield,Vaughn Falfield,athlete,baseball_power,,,original
+hadley-veyby,Hadley Veyby,athlete,boxer,,,original
+sloane-wicking,Sloane Wicking,athlete,sprinter,,,original
+femi-grimstead,Femi Grimstead,athlete,other,,,original
+kai-nevford,Kai Nevford,athlete,hockey_forward,,,original
+wren-beling,Wren Beling,athlete,wing,,,original
+teodor-dalson,Teodor Dalson,athlete,point_guard,,,original
+anson-rosvale,Anson Rosvale,athlete,wing,,,original
+eira-lomridge,Eira Lomridge,athlete,wing,,,original
+emeka-ulmsby,Emeka Ulmsby,athlete,wing,,,original
+nash-sableford,Nash Sableford,athlete,wing,,,original
+soren-kirkmore,Soren Kirkmore,athlete,center,,,original
+greer-ulmlow,Greer Ulmlow,athlete,wing,,,original
+brennan-grimlow,Brennan Grimlow,athlete,wing,,,original
+florian-ivesner,Florian Ivesner,athlete,wing,,,original
+nash-lindline,Nash Lindline,athlete,wing,,,original
+obi-nevthorpe,Obi Nevthorpe,athlete,wing,,,original
+malcolm-kelett,Malcolm Kelett,athlete,point_guard,,,original
+tamsin-dalson,Tamsin Dalson,athlete,wing,,,original
+griffin-corrbrook,Griffin Corrbrook,athlete,center,,,original
+declan-vanceford,Declan Vanceford,athlete,wing,,,original
+ardell-morby,Ardell Morby,athlete,point_guard,,,original
+landry-rosham,Landry Rosham,athlete,center,,,original
+juno-selmont,Juno Selmont,athlete,center,,,original
+nico-cressmore,Nico Cressmore,athlete,point_guard,,,original
+greer-drathorpe,Greer Drathorpe,athlete,center,,,original
+aldric-lomline,Aldric Lomline,athlete,wing,,,original
+ambrose-selby,Ambrose Selby,athlete,point_guard,,,original
+ines-nevfield,Ines Nevfield,athlete,wing,,,original
+jonah-dalton,Jonah Dalton,athlete,wing,,,original
+cassius-veyvale,Cassius Veyvale,athlete,center,,,original
+galen-penson,Galen Penson,athlete,wing,,,original
+farah-oakden,Farah Oakden,athlete,point_guard,,,original
+dashiell-sablener,Dashiell Sablener,athlete,wing,,,original
+esme-rosbrook,Esme Rosbrook,athlete,wing,,,original
+emeric-belden,Emeric Belden,athlete,center,,,original
+leander-ulmwell,Leander Ulmwell,athlete,center,,,original
+eamon-lindmere,Eamon Lindmere,athlete,center,,,original
+neve-veyfield,Neve Veyfield,athlete,wing,,,original
+lio-oakcroft,Lio Oakcroft,athlete,wing,,,original
+lio-ashsby,Lio Ashsby,athlete,wing,,,original
+farah-duner,Farah Duner,athlete,wing,,,original
+zeke-cressholt,Zeke Cressholt,athlete,wing,,,original
+quinn-jasham,Quinn Jasham,athlete,wing,,,original
+liora-wescroft,Liora Wescroft,athlete,wing,,,original
+ilan-vancefield,Ilan Vancefield,athlete,wing,,,original
+ivo-rookley,Ivo Rookley,athlete,wing,,,original
+tobiah-orlwood,Tobiah Orlwood,athlete,wing,,,original
+lucan-dalstead,Lucan Dalstead,athlete,wing,,,original
+xiomara-dunwick,Xiomara Dunwick,athlete,wing,,,original
+pascal-fenmore,Pascal Fenmore,athlete,wing,,,original
+juno-rookridge,Juno Rookridge,athlete,wing,,,original
+cerys-dunham,Cerys Dunham,athlete,wing,,,original
+kasimir-garmont,Kasimir Garmont,athlete,wing,,,original
+tomas-veysby,Tomas Veysby,athlete,wing,,,original
+tomas-veyman,Tomas Veyman,athlete,wing,,,original
+lark-draston,Lark Draston,athlete,wing,,,original
+dario-corrow,Dario Corrow,athlete,wing,,,original
+kestrel-falthorpe,Kestrel Falthorpe,athlete,wing,,,original
+paloma-kelner,Paloma Kelner,athlete,wing,,,original
+rhett-morbrook,Rhett Morbrook,athlete,wing,,,original
+graham-corrsby,Graham Corrsby,athlete,wing,,,original
+nash-mormore,Nash Mormore,athlete,wing,,,original
+lucan-galeham,Lucan Galeham,athlete,wing,,,original
+haru-galemont,Haru Galemont,athlete,wing,,,original
+callum-yardale,Callum Yardale,athlete,wing,,,original
+auden-marsby,Auden Marsby,athlete,wing,,,original
+elric-corrson,Elric Corrson,athlete,wing,,,original
+jun-oakvale,Jun Oakvale,athlete,wing,,,original
+adaeze-nevden,Adaeze Nevden,athlete,wing,,,original
+malcolm-oaklow,Malcolm Oaklow,athlete,wing,,,original
+mateo-kelvale,Mateo Kelvale,athlete,wing,,,original
+landry-brackett,Landry Brackett,athlete,wing,,,original
+ambrose-oakbrook,Ambrose Oakbrook,athlete,wing,,,original
+imara-branvale,Imara Branvale,athlete,wing,,,original
+roarke-prydale,Roarke Prydale,athlete,wing,,,original
+nash-linder,Nash Linder,athlete,wing,,,original
+tristan-treby,Tristan Treby,athlete,wing,,,original
+ines-hartvale,Ines Hartvale,athlete,wing,,,original
+lio-marridge,Lio Marridge,athlete,wing,,,original
+gideon-jaston,Gideon Jaston,athlete,wing,,,original
+soren-fenham,Soren Fenham,athlete,point_guard,,,original
+callum-roscroft,Callum Roscroft,athlete,wing,,,original
+graham-thornett,Graham Thornett,athlete,wing,,,original
+neve-norley,Neve Norley,athlete,wing,,,original
+joaquin-yarthorpe,Joaquin Yarthorpe,athlete,wing,,,original
+ezra-yarhurst,Ezra Yarhurst,athlete,wing,,,original
+linus-lomley,Linus Lomley,athlete,wing,,,original
+oriel-caldale,Oriel Caldale,athlete,wing,,,original
+wren-jorfield,Wren Jorfield,athlete,wing,,,original
+eira-garing,Eira Garing,athlete,wing,,,original
+ivo-jaswell,Ivo Jaswell,athlete,wing,,,original
+quinn-lomham,Quinn Lomham,athlete,wing,,,original
+avalon-kirkwick,Avalon Kirkwick,athlete,wing,,,original
+vaughn-radwick,Vaughn Radwick,athlete,wing,,,original
+talia-uxman,Talia Uxman,athlete,wing,,,original
+ezra-trener,Ezra Trener,athlete,wing,,,original
+emeka-sablehurst,Emeka Sablehurst,athlete,wing,,,original
+linus-freystead,Linus Freystead,athlete,wing,,,original
+roarke-ivescombe,Roarke Ivescombe,athlete,wing,,,original
+neve-radhurst,Neve Radhurst,athlete,wing,,,original
+landry-wickholt,Landry Wickholt,athlete,wing,,,original
+ugo-calman-egor-dmin,Ugo Calman,athlete,wing,,,original
+lorcan-stanton,Lorcan Stanton,athlete,wing,,,original
+emmett-nevner,Emmett Nevner,athlete,wing,,,original
+galen-trecroft,Galen Trecroft,athlete,quarterback,,,original
+yara-lindthorpe,Yara Lindthorpe,athlete,quarterback,,,original
+vaughn-jasson,Vaughn Jasson,athlete,quarterback,,,original
+bram-eskmore,Bram Eskmore,athlete,quarterback,,,original
+tavish-fenlow,Tavish Fenlow,athlete,quarterback,,,original
+paulo-freyford,Paulo Freyford,athlete,quarterback,,,original
+kofi-pryston,Kofi Pryston,athlete,quarterback,,,original
+bayo-marwick,Bayo Marwick,athlete,quarterback,,,original
+lark-morley,Lark Morley,athlete,quarterback,,,original
+emeric-woldevale,Emeric Woldevale,athlete,quarterback,,,original
+yuki-eskman,Yuki Eskman,athlete,quarterback,,,original
+kieran-wescroft,Kieran Wescroft,athlete,quarterback,,,original
+lachlan-selfield,Lachlan Selfield,athlete,quarterback,,,original
+nico-vanceridge,Nico Vanceridge,athlete,quarterback,,,original
+ilan-thornridge,Ilan Thornridge,athlete,quarterback,,,original
+easton-lomham,Easton Lomham,athlete,quarterback,,,original
+dalia-everner,Dalia Everner,athlete,quarterback,,,original
+lucan-lomdale,Lucan Lomdale,athlete,quarterback,,,original
+kofi-nevfield,Kofi Nevfield,athlete,quarterback,,,original
+eamon-quillster,Eamon Quillster,athlete,quarterback,,,original
+wade-evering,Wade Evering,athlete,quarterback,,,original
+una-talsby,Una Talsby,athlete,quarterback,,,original
+adaeze-freymont,Adaeze Freymont,athlete,quarterback,,,original
+bastian-mormont,Bastian Mormont,athlete,quarterback,,,original
+wilder-ivesmont,Wilder Ivesmont,athlete,quarterback,,,original
+kai-morsby,Kai Morsby,athlete,quarterback,,,original
+ugo-norby,Ugo Norby,athlete,quarterback,,,original
+ren-callow,Ren Callow,athlete,running_back,,,original
+zane-hollinman,Zane Hollinman,athlete,running_back,,,original
+lyra-norford,Lyra Norford,athlete,running_back,,,original
+saoirse-orlfield,Saoirse Orlfield,athlete,running_back,,,original
+corbin-ulmston,Corbin Ulmston,athlete,running_back,,,original
+anson-garvale,Anson Garvale,athlete,running_back,,,original
+cedric-rookcroft,Cedric Rookcroft,athlete,running_back,,,original
+elric-branline,Elric Branline,athlete,running_back,,,original
+stellan-ulmett,Stellan Ulmett,athlete,running_back,,,original
+pascal-calmont,Pascal Calmont,athlete,running_back,,,original
+bram-lomett,Bram Lomett,athlete,running_back,,,original
+emeric-woldecombe,Emeric Woldecombe,athlete,running_back,,,original
+ezra-corrton,Ezra Corrton,athlete,running_back,,,original
+neve-tallow,Neve Tallow,athlete,running_back,,,original
+hadley-quenham,Hadley Quenham,athlete,running_back,,,original
+malcolm-woldewick,Malcolm Woldewick,athlete,running_back,,,original
+idris-yarman,Idris Yarman,athlete,running_back,,,original
+lark-grimline,Lark Grimline,athlete,running_back,,,original
+ambrose-mabman,Ambrose Mabman,athlete,running_back,,,original
+jarrah-talgate,Jarrah Talgate,athlete,running_back,,,original
+reid-pellworth,Reid Pellworth,athlete,running_back,,,original
+thea-rosner,Thea Rosner,athlete,running_back,,,original
+jasper-quening,Jasper Quening,athlete,running_back,,,original
+ikaika-roswin,Ikaika Roswin,athlete,running_back,,,original
+ulric-stanston,Ulric Stanston,athlete,running_back,,,original
+juno-falner,Juno Falner,athlete,running_back,,,original
+soren-morham,Soren Morham,athlete,running_back,,,original
+cassius-rookby,Cassius Rookby,athlete,running_back,,,original
+maren-dunton,Maren Dunton,athlete,running_back,,,original
+emeric-eskton,Emeric Eskton,athlete,running_back,,,original
+cedric-morwin,Cedric Morwin,athlete,wide_receiver,,,original
+merritt-selgate,Merritt Selgate,athlete,wide_receiver,,,original
+idris-stanwin,Idris Stanwin,athlete,wide_receiver,,,original
+nolan-ashett,Nolan Ashett,athlete,wide_receiver,,,original
+adaeze-veying,Adaeze Veying,athlete,wide_receiver,,,original
+asher-garmere,Asher Garmere,athlete,wide_receiver,,,original
+ulric-rosow,Ulric Rosow,athlete,wide_receiver,,,original
+malcolm-fendale,Malcolm Fendale,athlete,wide_receiver,,,original
+greer-prymont,Greer Prymont,athlete,wide_receiver,,,original
+adaeze-aberster,Adaeze Aberster,athlete,wide_receiver,,,original
+thea-aberdale,Thea Aberdale,athlete,wide_receiver,,,original
+cormac-lomwin,Cormac Lomwin,athlete,wide_receiver,,,original
+reid-radholt,Reid Radholt,athlete,wide_receiver,,,original
+beckett-larham,Beckett Larham,athlete,wide_receiver,,,original
+quentin-drawick,Quentin Drawick,athlete,wide_receiver,,,original
+kasimir-iveshurst,Kasimir Iveshurst,athlete,wide_receiver,,,original
+paloma-dalley,Paloma Dalley,athlete,wide_receiver,,,original
+kaia-wicksby,Kaia Wicksby,athlete,wide_receiver,,,original
+juno-orlton,Juno Orlton,athlete,wide_receiver,,,original
+ivo-brackstead,Ivo Brackstead,athlete,wide_receiver,,,original
+nico-freyhurst,Nico Freyhurst,athlete,wide_receiver,,,original
+freya-radcroft,Freya Radcroft,athlete,wide_receiver,,,original
+tavish-nevbrook,Tavish Nevbrook,athlete,wide_receiver,,,original
+torin-treridge,Torin Treridge,athlete,wide_receiver,,,original
+jessa-orlvale,Jessa Orlvale,athlete,wide_receiver,,,original
+bram-branline,Bram Branline,athlete,wide_receiver,,,original
+brielle-corrham,Brielle Corrham,athlete,wide_receiver,,,original
+elric-dalcombe,Elric Dalcombe,athlete,tight_end,,,original
+landry-jasgate,Landry Jasgate,athlete,tight_end,,,original
+esme-dunsby,Esme Dunsby,athlete,tight_end,,,original
+chidi-ingleham,Chidi Ingleham,athlete,tight_end,,,original
+nash-talbrook,Nash Talbrook,athlete,tight_end,,,original
+tomas-norholt,Tomas Norholt,athlete,tight_end,,,original
+cerys-sableham,Cerys Sableham,athlete,tight_end,,,original
+jun-belson,Jun Belson,athlete,tight_end,,,original
+imara-marard,Imara Marard,athlete,tight_end,,,original
+ren-marner,Ren Marner,athlete,tight_end,,,original
+marisol-quillden,Marisol Quillden,athlete,tight_end,,,original
+yuki-roscombe,Yuki Roscombe,athlete,tight_end,,,original
+asher-yarster,Asher Yarster,athlete,tight_end,,,original
+elric-morwick,Elric Morwick,athlete,tight_end,,,original
+tobiah-calstead,Tobiah Calstead,athlete,tight_end,,,original
+remy-veydale,Remy Veydale,athlete,tight_end,,,original
+emeric-draden,Emeric Draden,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+roarke-lomholt,Roarke Lomholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+leander-uxmore,Leander Uxmore,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+marek-talholt,Marek Talholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+jonah-calwin,Jonah Calwin,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+quillon-iveswin,Quillon Iveswin,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+easton-nevden,Easton Nevden,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+kaia-radston,Kaia Radston,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+avalon-eskmont,Avalon Eskmont,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+maren-mabby,Maren Mabby,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+cerys-ulmmore,Cerys Ulmmore,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+hagen-esker,Hagen Esker,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+zane-bracker,Zane Bracker,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+ezra-veyline,Ezra Veyline,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+cassius-thornholt,Cassius Thornholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+thaddeus-jasfield,Thaddeus Jasfield,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+teodor-zellwin,Teodor Zellwin,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+soren-ellinging,Soren Ellinging,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+ivo-galelow,Ivo Galelow,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+juno-dunsby,Juno Dunsby,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+kestrel-halby,Kestrel Halby,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+asher-calfield,Asher Calfield,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+kasimir-draholt,Kasimir Draholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+emmett-calner,Emmett Calner,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+dalia-vanceett,Dalia Vanceett,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+haru-jorridge,Haru Jorridge,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+keira-jasbrook,Keira Jasbrook,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+ren-stanley,Ren Stanley,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+wilder-mabcroft,Wilder Mabcroft,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+rhea-galelow,Rhea Galelow,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+silas-nevholt,Silas Nevholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+teodor-dalmont,Teodor Dalmont,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+noa-jordale,Noa Jordale,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+soren-wickett,Soren Wickett,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+lucan-pryston,Lucan Pryston,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+teodor-wicklow,Teodor Wicklow,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+kasimir-drasby,Kasimir Drasby,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+emeric-aberman,Emeric Aberman,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+una-calett,Una Calett,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+elric-kelfield,Elric Kelfield,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+esme-brackhurst,Esme Brackhurst,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+tamsin-fenvale,Tamsin Fenvale,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+anouk-uxholt,Anouk Uxholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+joaquin-ellingstead,Joaquin Ellingstead,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+bayo-ellingvale,Bayo Ellingvale,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+obi-standen,Obi Standen,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+nolan-freysby,Nolan Freysby,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+brennan-yardale,Brennan Yardale,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+oakley-pryard,Oakley Pryard,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+talia-oakholt,Talia Oakholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+hadley-thornholt,Hadley Thornholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+brennan-yarmore,Brennan Yarmore,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+amara-branman,Amara Branman,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+yannick-brackwood,Yannick Brackwood,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+ezra-larwell,Ezra Larwell,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+anders-kessfield,Anders Kessfield,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+lark-kelman,Lark Kelman,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+linus-selden,Linus Selden,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+landry-belsby,Landry Belsby,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+nolan-pryline,Nolan Pryline,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+thea-hollinwood,Thea Hollinwood,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+tobiah-grimstead,Tobiah Grimstead,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+liora-kirklow,Liora Kirklow,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+petra-morwin,Petra Morwin,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+cillian-eskgate,Cillian Eskgate,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+avalon-yarstead,Avalon Yarstead,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+zane-morworth,Zane Morworth,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+niall-jorard,Niall Jorard,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+bram-stanman,Bram Stanman,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+santi-inglemere,Santi Inglemere,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+xiomara-thornden,Xiomara Thornden,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+nolan-talsby,Nolan Talsby,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+cerys-radwood,Cerys Radwood,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+paulo-branley,Paulo Branley,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+magnus-fenner,Magnus Fenner,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+graham-thornbrook,Graham Thornbrook,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+paloma-drasby,Paloma Drasby,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+eamon-aberman,Eamon Aberman,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+nico-orlcroft,Nico Orlcroft,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+wilder-pellwood,Wilder Pellwood,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+freya-lindholt,Freya Lindholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+ilan-uxwick,Ilan Uxwick,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+emeka-calmere,Emeka Calmere,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+nolan-fenline,Nolan Fenline,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+vaughn-quenline,Vaughn Quenline,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+santi-radholt,Santi Radholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+cedric-corrgate,Cedric Corrgate,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+rowan-cressgate,Rowan Cressgate,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+easton-aberline,Easton Aberline,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+malcolm-quenden,Malcolm Quenden,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+malcolm-nevner,Malcolm Nevner,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+yara-orldale,Yara Orldale,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+dorian-cresshurst,Dorian Cresshurst,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+eira-fenholt,Eira Fenholt,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+gideon-calstead,Gideon Calstead,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+asher-draston,Asher Draston,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+rafferty-zellman,Rafferty Zellman,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+bayo-selston,Bayo Selston,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+eamon-thornton,Eamon Thornton,athlete,football_legend,Elmstead Pioneers,PIONEERS_TOP_100,NOT_VERIFIED
+lark-jasstead,Lark Jasstead,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+esme-jorridge,Esme Jorridge,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+gideon-westhorpe,Gideon Westhorpe,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+aldric-stanlow,Aldric Stanlow,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+kai-bracking,Kai Bracking,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+jun-lindline,Jun Lindline,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+finnian-zellgate,Finnian Zellgate,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+brielle-rosster,Brielle Rosster,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+emmett-dalett,Emmett Dalett,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+wren-inglewood,Wren Inglewood,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+liora-pellgate,Liora Pellgate,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+mateo-vancewick,Mateo Vancewick,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+rowan-yarholt,Rowan Yarholt,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+matthias-kirkman,Matthias Kirkman,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+maren-radwick,Maren Radwick,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+paulo-penton,Paulo Penton,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+brielle-prydale,Brielle Prydale,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+ezra-ashcroft,Ezra Ashcroft,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+farah-aberston,Farah Aberston,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+selah-radley,Selah Radley,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+lyra-pryden,Lyra Pryden,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+pascal-weston,Pascal Weston,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_STARTERS,NOT_VERIFIED
+noa-vancegate,Noa Vancegate,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+rafferty-jaswood,Rafferty Jaswood,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+thea-eskard,Thea Eskard,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+jasper-radwin,Jasper Radwin,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+yara-dunster,Yara Dunster,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+arlo-oakby,Arlo Oakby,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+lark-eskston,Lark Eskston,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+quentin-jorgate,Quentin Jorgate,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+kellan-garlow,Kellan Garlow,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+easton-hartmont,Easton Hartmont,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+lyra-kessby,Lyra Kessby,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+emeric-dunwood,Emeric Dunwood,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+wilder-morcombe,Wilder Morcombe,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+ines-wickcombe,Ines Wickcombe,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+yuki-nevholt,Yuki Nevholt,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+liora-trecroft,Liora Trecroft,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+lark-marhurst,Lark Marhurst,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+zeke-lindwick,Zeke Lindwick,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+ambrose-selgate,Ambrose Selgate,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+nico-halston,Nico Halston,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+talia-ellingard,Talia Ellingard,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+marek-calwell,Marek Calwell,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+petra-aberster,Petra Aberster,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+willa-woldester,Willa Woldester,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+silas-falett,Silas Falett,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+cedric-aberlow,Cedric Aberlow,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_RESERVES,NOT_VERIFIED
+hollis-larline,Hollis Larline,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NOT_VERIFIED
+eamon-rookley,Eamon Rookley,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
+una-aberwin,Una Aberwin,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
+landry-lindline,Landry Lindline,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
+ugo-garholt,Ugo Garholt,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
+roarke-rosdale,Roarke Rosdale,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
+marisol-kirkwood,Marisol Kirkwood,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
+vesper-wickson,Vesper Wickson,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
+emeka-dunley,Emeka Dunley,athlete,college_football,Frostmouth Smokejumpers 2025,IU_2025_CHAMPIONS;IU_ADDITIONAL,NEEDS_IDENTITY_REVIEW
+femi-selsby,Femi Selsby,athlete,running_back,,FRIENDS_REQUESTS,NOT_VERIFIED
+corbin-falley,Corbin Falley,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+hollis-nevow,Hollis Nevow,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+jensen-wesworth,Jensen Wesworth,athlete,running_back,,FRIENDS_REQUESTS,NOT_VERIFIED
+midnight-lantern,Midnight Lantern,animal,racehorse,,FRIENDS_REQUESTS,NOT_VERIFIED
+kai-aberstead,Kai Aberstead,athlete,jockey,,FRIENDS_REQUESTS,NOT_VERIFIED
+shadow-harbor,Shadow Harbor,animal,racehorse,,FRIENDS_REQUESTS,NOT_VERIFIED
+sawyer-ashlow,Sawyer Ashlow,athlete,jockey,,FRIENDS_REQUESTS,NOT_VERIFIED
+aldric-morard,Aldric Morard,athlete,kicker,,FRIENDS_REQUESTS,NOT_VERIFIED
+keaton-dalwell,Keaton Dalwell,athlete,guard,,FRIENDS_REQUESTS,NOT_VERIFIED
+xander-sablesby,Xander Sablesby,athlete,guard,,FRIENDS_REQUESTS,NOT_VERIFIED
+ugo-radson,Ugo Radson,coach,coach,,FRIENDS_REQUESTS,NOT_VERIFIED
+soren-rookmore,Soren Rookmore,athlete,wing,,FRIENDS_REQUESTS,NOT_VERIFIED
+saoirse-morstead,Saoirse Morstead,fictional,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+landry-jorwood,Landry Jorwood,athlete,forward,,FRIENDS_REQUESTS,NOT_VERIFIED
+quillon-hollinman,Quillon Hollinman,fictional,racecar,,FRIENDS_REQUESTS,NOT_VERIFIED
+nico-cressster,Nico Cressster,athlete,strongman,,FRIENDS_REQUESTS,NOT_VERIFIED
+hopper-the-otter,Hopper the Otter,animal,orca,,FRIENDS_REQUESTS,NOT_VERIFIED
+evander-norster,Evander Norster,fictional,racecar,,FRIENDS_REQUESTS,NOT_VERIFIED
+una-grimstead,Una Grimstead,fictional,mall_cop,,FRIENDS_REQUESTS,NOT_VERIFIED
+seren-kirkton,Seren Kirkton,fictional,linebacker,,FRIENDS_REQUESTS,NOT_VERIFIED
+dario-faldale,Dario Faldale,fictional,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+lyra-ingleridge,Lyra Ingleridge,fictional,baseball_pitcher,,FRIENDS_REQUESTS,NOT_VERIFIED
+jonah-ulmwin,Jonah Ulmwin,unverified,unknown,,FRIENDS_REQUESTS,NEEDS_IDENTITY_REVIEW
+cerys-wickholt,Cerys Wickholt,fictional,football_player,,FRIENDS_REQUESTS,NOT_VERIFIED
+magnus-tresby,Magnus Tresby,fictional,baseball_pitcher,,FRIENDS_REQUESTS,NOT_VERIFIED
+rhea-quillett,Rhea Quillett,fictional,race_driver,,FRIENDS_REQUESTS,NOT_VERIFIED
+reid-wickby,Reid Wickby,fictional,basketball_player,,FRIENDS_REQUESTS,NOT_VERIFIED
+asher-radwood,Asher Radwood,athlete,guard,,FRIENDS_REQUESTS,NOT_VERIFIED
+florian-hollinster,Florian Hollinster,fictional,linebacker,,FRIENDS_REQUESTS,NOT_VERIFIED
+arlo-stanmore,Arlo Stanmore,fictional,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+remy-veyline,Remy Veyline,athlete,competitive_eater,,FRIENDS_REQUESTS,NOT_VERIFIED
+jonah-uxwick,Jonah Uxwick,unverified,unknown,,FRIENDS_REQUESTS,NEEDS_IDENTITY_REVIEW
+neve-radmore,Neve Radmore,athlete,lineman,,FRIENDS_REQUESTS,NOT_VERIFIED
+matthias-lomhurst,Matthias Lomhurst,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+avalon-dunfield,Avalon Dunfield,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+quillon-hollinwell,Quillon Hollinwell,athlete,running_back,,FRIENDS_REQUESTS,NOT_VERIFIED
+brennan-galebrook,Brennan Galebrook,athlete,running_back,,FRIENDS_REQUESTS,NOT_VERIFIED
+cillian-talby,Cillian Talby,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+roarke-morard,Roarke Morard,athlete,forward,,FRIENDS_REQUESTS,NOT_VERIFIED
+dario-dalman,Dario Dalman,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+orrin-cressmere,Orrin Cressmere,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+farah-freybrook,Farah Freybrook,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+wade-lindwell,Wade Lindwell,athlete,linebacker,,FRIENDS_REQUESTS,NOT_VERIFIED
+avalon-trewin,Avalon Trewin,athlete,receiver,,FRIENDS_REQUESTS,NOT_VERIFIED
+soren-talow,Soren Talow,athlete,lineman,,FRIENDS_REQUESTS,NOT_VERIFIED
+kasimir-jorby,Kasimir Jorby,athlete,linebacker,,FRIENDS_REQUESTS,NOT_VERIFIED
+rowan-nevmere,Rowan Nevmere,athlete,receiver,,FRIENDS_REQUESTS,NOT_VERIFIED
+esme-calfield,Esme Calfield,athlete,receiver,,FRIENDS_REQUESTS,NOT_VERIFIED
+reid-stanhurst,Reid Stanhurst,athlete,tight_end,,FRIENDS_REQUESTS,NOT_VERIFIED
+keira-veyston,Keira Veyston,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+wilder-nevby,Wilder Nevby,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+marek-kirklow,Marek Kirklow,athlete,lineman,,FRIENDS_REQUESTS,NOT_VERIFIED
+dax-dalvale,Dax Dalvale,athlete,quarterback,,FRIENDS_REQUESTS,NOT_VERIFIED
+linus-inglegate,Linus Inglegate,athlete,track,,FRIENDS_REQUESTS,NEEDS_IDENTITY_REVIEW
+brooks-ellingmore,Brooks Ellingmore,fictional,actor,,FRIENDS_REQUESTS,NOT_VERIFIED
+mateo-quenline,Mateo Quenline,fictional,actor,,FRIENDS_REQUESTS,NOT_VERIFIED
+landry-norden,Landry Norden,fictional,actor,,FRIENDS_REQUESTS,NOT_VERIFIED
+ulric-quillner,Ulric Quillner,fictional,actor,,FRIENDS_REQUESTS,NOT_VERIFIED
+cillian-zellbrook,Cillian Zellbrook,fictional,agent,,FRIENDS_REQUESTS,NOT_VERIFIED
+anders-zellow,Anders Zellow,fictional,mob_boss,,FRIENDS_REQUESTS,NOT_VERIFIED
+thaddeus-kelfield,Thaddeus Kelfield,fictional,knight,,FRIENDS_REQUESTS,NOT_VERIFIED
+jasper-hartford,Jasper Hartford,fictional,knight,,FRIENDS_REQUESTS,NOT_VERIFIED
+hagen-garston,Hagen Garston,fictional,fantasy_magic,,FRIENDS_REQUESTS,NOT_VERIFIED
+joaquin-norvale,Joaquin Norvale,fictional,gentle_giant,,FRIENDS_REQUESTS,NOT_VERIFIED
+jory-norner,Jory Norner,fictional,strategist,,FRIENDS_REQUESTS,NOT_VERIFIED
+dashiell-galeson,Dashiell Galeson,fictional,superhero,,FRIENDS_REQUESTS,NOT_VERIFIED
+keira-quening,Keira Quening,fictional,superhero,,FRIENDS_REQUESTS,NOT_VERIFIED
+ren-weshurst,Ren Weshurst,fictional,superhero,,FRIENDS_REQUESTS,NOT_VERIFIED
+santi-eskwood,Santi Eskwood,fictional,antihero,,FRIENDS_REQUESTS,NOT_VERIFIED
+brooks-yarlow,Brooks Yarlow,fictional,super_speedster,,FRIENDS_REQUESTS,NOT_VERIFIED
+quillon-galemont,Quillon Galemont,athlete,soccer_midfielder,,FRIENDS_REQUESTS,NOT_VERIFIED
+tomas-corrson,Tomas Corrson,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+auden-rookmont,Auden Rookmont,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+reid-lomett,Reid Lomett,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+nico-corrcombe,Nico Corrcombe,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+leona-cressmere,Leona Cressmere,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+tamsin-branmore,Tamsin Branmore,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+elodie-freyford,Elodie Freyford,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+zadie-harter,Zadie Harter,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+niall-brackley,Niall Brackley,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+lachlan-pryard,Lachlan Pryard,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+brooks-orlridge,Brooks Orlridge,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+wade-brackstead,Wade Brackstead,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+marisol-uxhurst,Marisol Uxhurst,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+jessa-nevman,Jessa Nevman,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+elric-garridge,Elric Garridge,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+lennox-inglemont,Lennox Inglemont,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+ikaika-sablestead,Ikaika Sablestead,athlete,tennis,,FRIENDS_REQUESTS,NOT_VERIFIED
+mascot-college-marshstead-gondoliers-yodel-the-shark,Yodel the Shark,mascot,mascot,Marshstead Gondoliers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-wolfvale-excavators-honk-the-wombat,Honk the Wombat,mascot,mascot,Wolfvale Excavators,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-greenview-steelheads-yodel-the-toad,Yodel the Toad,mascot,mascot,Greenview Steelheads,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-halbrook-sparrowhawks-gizmo-the-narwhal,Gizmo the Narwhal,mascot,mascot,Halbrook Sparrowhawks,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-crestview-sirens-flint-the-moose,Flint the Moose,mascot,mascot,Crestview Sirens,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-portside-tundra-bolt-the-sloth,Bolt the Sloth,mascot,mascot,Portside Tundra,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-stormshire-sandpipers-knuckles-the-wombat,Jinx the Gator,mascot,mascot,Stormshire Sandpipers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-kingsholm-sparrowhawks-whirl-the-crow,Whirl the Crow,mascot,mascot,Kingsholm Sparrowhawks,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-silverhaven-plainsmen-yodel-the-stag,Yodel the Stag,mascot,mascot,Silverhaven Plainsmen,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-fairridge-sparrowhawks-juniper-the-narwhal,Juniper the Narwhal,mascot,mascot,Fairridge Sparrowhawks,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-branwell-rattlers-waffle-the-puffin,Waffle the Puffin,mascot,mascot,Branwell Rattlers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-harborridge-drakes-honk-the-raccoon,Honk the Raccoon,mascot,mascot,Harborridge Drakes,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-halwick-dynamos-gizmo-the-crow,Gizmo the Crow,mascot,mascot,Halwick Dynamos,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-marshbridge-caribou-mango-the-dragon,Mango the Dragon,mascot,mascot,Marshbridge Caribou,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-marshwood-vultures-gizmo-the-comet,Gizmo the Comet,mascot,mascot,Marshwood Vultures,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-glenbrook-skyliners-biscuit-the-robot,Biscuit the Robot,mascot,mascot,Glenbrook Skyliners,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-stormland-sirens-waffle-the-narwhal,Waffle the Narwhal,mascot,mascot,Stormland Sirens,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-silverview-arrows-ziggy-the-bison,Ziggy the Bison,mascot,mascot,Silverview Arrows,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-rockdale-basilisks-zap-the-otter,Zap the Otter,mascot,mascot,Rockdale Basilisks,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-halbridge-cinders-cobble-the-dragon,Cobble the Dragon,mascot,mascot,Halbridge Cinders,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-greenwick-cartographers-knuckles-the-puffin,Knuckles the Puffin,mascot,mascot,Greenwick Cartographers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-greenhaven-highlanders-moxie-the-hawk,Moxie the Hawk,mascot,mascot,Greenhaven Highlanders,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-lakewick-herons-gusto-the-badger,Gusto the Badger,mascot,mascot,Lakewick Herons,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-embershire-waveriders-waffle-the-comet,Waffle the Comet,mascot,mascot,Embershire Waveriders,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-granitevale-nighthawks-jinx-the-ram,Jinx the Ram,mascot,mascot,Granitevale Nighthawks,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-eastside-shipwrights-rumble-the-wombat,Rumble the Wombat,mascot,mascot,Eastside Shipwrights,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-frostmere-ferrymen-lumen-the-goat,Lumen the Goat,mascot,mascot,Frostmere Ferrymen,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-hollowpoint-blacksmiths-bolt-the-shark,Bolt the Shark,mascot,mascot,Hollowpoint Blacksmiths,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-granitebrook-zephyrs-moxie-the-toad,Moxie the Toad,mascot,mascot,Granitebrook Zephyrs,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-graniteshire-meteors-gizmo-the-goat,Gizmo the Goat,mascot,mascot,Graniteshire Meteors,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-highmere-tempest-juniper-the-toad,Juniper the Toad,mascot,mascot,Highmere Tempest,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-graniteview-weavers-fizz-the-fox,Fizz the Fox,mascot,mascot,Graniteview Weavers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-portshire-vipers-kip-the-raccoon,Kip the Raccoon,mascot,mascot,Portshire Vipers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-lanhurst-pioneers-nugget-the-shark,Nugget the Shark,mascot,mascot,Lanhurst Pioneers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-wolfholm-tortoises-cobble-the-toad,Cobble the Toad,mascot,mascot,Wolfholm Tortoises,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-westton-oarsmen-nugget-the-ferret,Nugget the Ferret,mascot,mascot,Westton Oarsmen,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-glengate-firebirds-flint-the-robot,Flint the Robot,mascot,mascot,Glengate Firebirds,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-lakeholm-tumbleweeds-tumble-the-crow,Tumble the Crow,mascot,mascot,Lakeholm Tumbleweeds,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-stonefield-wasps-doodle-the-wombat,Doodle the Wombat,mascot,mascot,Stonefield Wasps,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-calpoint-weavers-whirl-the-shark,Tumble the Comet,mascot,mascot,Calpoint Weavers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-millside-magpies-knuckles-the-comet,Bramble the Dragon,mascot,mascot,Millside Magpies,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-clayby-hammerheads-juniper-the-moose,Juniper the Moose,mascot,mascot,Clayby Hammerheads,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-belvale-marauders-sprocket-the-bison,Sprocket the Bison,mascot,mascot,Belvale Marauders,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-wolffield-keelbacks-echo-the-goat,Echo the Goat,mascot,mascot,Wolffield Keelbacks,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-frostby-falconers-sizzle-the-crow,Tumble the Shark,mascot,mascot,Frostby Falconers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-stormbrook-breakers-biscuit-the-hawk,Biscuit the Hawk,mascot,mascot,Stormbrook Breakers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-frostmouth-smokejumpers-sizzle-the-badger,Sizzle the Badger,mascot,mascot,Frostmouth Smokejumpers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-stormmarsh-bristlecones-sizzle-the-robot,Sizzle the Robot,mascot,mascot,Stormmarsh Bristlecones,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-elmcliff-mastodons-gusto-the-shark,Gusto the Shark,mascot,mascot,Elmcliff Mastodons,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-rockwell-rovers-cobble-the-goat,Cobble the Goat,mascot,mascot,Rockwell Rovers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-millstead-squalls-echo-the-otter,Echo the Otter,mascot,mascot,Millstead Squalls,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-northburgh-mesas-gizmo-the-raccoon,Gizmo the Raccoon,mascot,mascot,Northburgh Mesas,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-saltmouth-lamplighters-rumble-the-shark,Rumble the Shark,mascot,mascot,Saltmouth Lamplighters,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-sunbridge-weavers-tumble-the-comet,Tumble the Comet,mascot,mascot,Sunbridge Weavers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-dunlake-pumas-whirl-the-llama,Whirl the Llama,mascot,mascot,Dunlake Pumas,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-millmouth-frostbacks-ziggy-the-puffin,Ziggy the Puffin,mascot,mascot,Millmouth Frostbacks,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-ashton-blizzards-dizzy-the-pelican,Dizzy the Pelican,mascot,mascot,Ashton Blizzards,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-crestford-stingrays-bramble-the-pelican,Bramble the Pelican,mascot,mascot,Crestford Stingrays,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-lanmoor-stags-tumble-the-bison,Tumble the Bison,mascot,mascot,Lanmoor Stags,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-kingsvale-cliffhangers-gusto-the-fox,Gusto the Fox,mascot,mascot,Kingsvale Cliffhangers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-crestby-flintlocks-bramble-the-narwhal,Bramble the Narwhal,mascot,mascot,Crestby Flintlocks,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-cedarland-bison-yodel-the-gator,Yodel the Gator,mascot,mascot,Cedarland Bison,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-coldholm-narwhals-lumen-the-hawk,Lumen the Hawk,mascot,mascot,Coldholm Narwhals,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-kingsford-nighthawks-fizz-the-ferret,Fizz the Ferret,mascot,mascot,Kingsford Nighthawks,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-amberwick-yetis-kip-the-badger,Kip the Badger,mascot,mascot,Amberwick Yetis,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-dunmont-sparrowhawks-jinx-the-gator,Jinx the Gator,mascot,mascot,Dunmont Sparrowhawks,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-eastlake-ospreys-yodel-the-otter,Yodel the Otter,mascot,mascot,Eastlake Ospreys,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-willowmont-direwolves-cobble-the-bison,Cobble the Bison,mascot,mascot,Willowmont Direwolves,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-lanburgh-ironclads-flint-the-raccoon,Flint the Raccoon,mascot,mascot,Lanburgh Ironclads,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-highburgh-orcas-bramble-the-dragon,Bramble the Dragon,mascot,mascot,Highburgh Orcas,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-fernshire-gargoyles-ziggy-the-ram,Ziggy the Ram,mascot,mascot,Fernshire Gargoyles,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-eastmouth-trawlers-lumen-the-shark,Lumen the Shark,mascot,mascot,Eastmouth Trawlers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-granitemouth-stonecutters-moxie-the-gator,Honk the Hawk,mascot,mascot,Granitemouth Stonecutters,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-fairland-trailblazers-dizzy-the-shark,Dizzy the Shark,mascot,mascot,Fairland Trailblazers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-saltbridge-pioneers-zap-the-stag,Zap the Stag,mascot,mascot,Saltbridge Pioneers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-westbridge-quarrymen-kip-the-yak,Kip the Yak,mascot,mascot,Westbridge Quarrymen,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-wolfwood-bison-moxie-the-panda,Moxie the Panda,mascot,mascot,Wolfwood Bison,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-milllake-iceberg-thimble-the-ferret,Thimble the Ferret,mascot,mascot,Milllake Iceberg,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-cedarwood-cartographers-flint-the-wombat,Flint the Wombat,mascot,mascot,Cedarwood Cartographers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-fernmont-scouts-thimble-the-pelican,Juniper the Stag,mascot,mascot,Fernmont Scouts,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-claywood-plainsmen-bramble-the-raccoon,Bramble the Raccoon,mascot,mascot,Claywood Plainsmen,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-saltby-tidewaters-mango-the-crow,Mango the Crow,mascot,mascot,Saltby Tidewaters,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-calton-vultures-thimble-the-llama,Tumble the Shark,mascot,mascot,Calton Vultures,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-rockside-moonrakers-pebble-the-stag,Pebble the Stag,mascot,mascot,Rockside Moonrakers,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-wolfridge-mavens-whirl-the-sloth,Tumble the Shark,mascot,mascot,Wolfridge Mavens,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-amberhaven-bison-hopper-the-walrus,Hopper the Walrus,mascot,mascot,Amberhaven Bison,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-hollowfield-cobras-moxie-the-raccoon,Moxie the Raccoon,mascot,mascot,Hollowfield Cobras,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-stonemoor-inferno-pebble-the-moose,Pebble the Moose,mascot,mascot,Stonemoor Inferno,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-embermarsh-scorpions-juniper-the-otter,Juniper the Otter,mascot,mascot,Embermarsh Scorpions,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-pinebrook-thunderbirds-jinx-the-ferret,Jinx the Ferret,mascot,mascot,Pinebrook Thunderbirds,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-millbrook-javelins-honk-the-panda,Honk the Panda,mascot,mascot,Millbrook Javelins,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-halland-sirens-mango-the-hawk,Mango the Hawk,mascot,mascot,Halland Sirens,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-fernhaven-direwolves-quirk-the-moose,Quirk the Moose,mascot,mascot,Fernhaven Direwolves,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-harbormouth-stallions-biscuit-the-pelican,Biscuit the Pelican,mascot,mascot,Harbormouth Stallions,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-eastholm-vanguards-cinder-the-otter,Cinder the Otter,mascot,mascot,Eastholm Vanguards,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-greenburgh-brigands-quirk-the-wombat,Quirk the Wombat,mascot,mascot,Greenburgh Brigands,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-stormwell-sirens-fizz-the-narwhal,Fizz the Narwhal,mascot,mascot,Stormwell Sirens,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-goldridge-orcas-tumble-the-goat,Tumble the Goat,mascot,mascot,Goldridge Orcas,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-marshton-monarchs-honk-the-badger,Honk the Badger,mascot,mascot,Marshton Monarchs,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-college-kingswell-direwolves-gizmo-the-robot,Gizmo the Robot,mascot,mascot,Kingswell Direwolves,COLLEGE_MASCOTS,NOT_VERIFIED
+mascot-gfl-graniteview-cartographers-honk-the-hawk,Honk the Hawk,mascot,mascot,Graniteview Cartographers,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-crestbrook-scouts-juniper-the-stag,Juniper the Stag,mascot,mascot,Crestbrook Scouts,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-claylake-foxhounds-zest-the-yak,Zest the Yak,mascot,mascot,Claylake Foxhounds,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-claylake-foxhounds-tumble-the-otter,Tumble the Otter,mascot,mascot,Claylake Foxhounds,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-claylake-foxhounds-rascal-the-puffin,Rascal the Puffin,mascot,mascot,Claylake Foxhounds,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-claywood-nor-easters-rascal-the-otter,Rascal the Otter,mascot,mascot,Claywood Northwinds,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-goldvale-nighthawks-bolt-the-bison,Bolt the Bison,mascot,mascot,Goldvale Nighthawks,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-elmstead-pioneers-gusto-the-hawk,Gusto the Hawk,mascot,mascot,Elmstead Pioneers,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-wolfholm-beacons-mango-the-fox,Mango the Fox,mascot,mascot,Wolfholm Beacons,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-ironmarsh-jackrabbits-pebble-the-owl,Pebble the Owl,mascot,mascot,Ironmarsh Jackrabbits,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-ironmarsh-jackrabbits-cinder-the-ferret,Cinder the Ferret,mascot,mascot,Ironmarsh Jackrabbits,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-stormhaven-magpies-dizzy-the-owl,Dizzy the Owl,mascot,mascot,Stormhaven Magpies,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-saltwood-scorpions-waffle-the-ferret,Waffle the Ferret,mascot,mascot,Saltwood Scorpions,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-saltwood-scorpions-rascal-the-wombat,Rascal the Wombat,mascot,mascot,Saltwood Scorpions,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-oaklake-bowmen-kip-the-fox,Kip the Fox,mascot,mascot,Oaklake Bowmen,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-glengate-surveyors-sprocket-the-shark,Sprocket the Shark,mascot,mascot,Glengate Surveyors,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-graniteby-windjammers-mango-the-robot,Mango the Robot,mascot,mascot,Graniteby Windjammers,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-belford-woodsmen-pebble-the-crow,Pebble the Crow,mascot,mascot,Belford Woodsmen,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-redford-sphinxes-biscuit-the-narwhal,Biscuit the Narwhal,mascot,mascot,Redford Sphinxes,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-stormdale-banshees-rascal-the-hawk,Rascal the Hawk,mascot,mascot,Stormdale Banshees,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-dunmere-corsairs-waffle-the-crow,Waffle the Crow,mascot,mascot,Dunmere Corsairs,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-greenhaven-crossbows-ziggy-the-badger,Ziggy the Badger,mascot,mascot,Greenhaven Crossbows,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-northburgh-minotaurs-flint-the-bison,Flint the Bison,mascot,mascot,Northburgh Minotaurs,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-lakestead-egrets-bramble-the-ferret,Bramble the Ferret,mascot,mascot,Lakestead Egrets,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-dunby-outriders-whirl-the-robot,Whirl the Robot,mascot,mascot,Dunby Outriders,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-dunby-outriders-zap-the-llama,Zap the Llama,mascot,mascot,Dunby Outriders,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-belholm-vultures-tumble-the-shark,Tumble the Shark,mascot,mascot,Belholm Vultures,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-granitevale-warblers-cobble-the-fox,Cobble the Fox,mascot,mascot,Granitevale Warblers,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-havenholm-excavators-dizzy-the-puffin,Dizzy the Puffin,mascot,mascot,Havenholm Excavators,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-sunwood-salamanders-bramble-the-shark,Bramble the Shark,mascot,mascot,Sunwood Salamanders,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-sunwood-salamanders-waffle-the-pelican,Waffle the Pelican,mascot,mascot,Sunwood Salamanders,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-sunwood-salamanders-waffle-the-bison,Waffle the Bison,mascot,mascot,Sunwood Salamanders,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-willowgate-kingfishers-whirl-the-toad,Whirl the Toad,mascot,mascot,Willowgate Kingfishers,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-greenburgh-coyotes-nugget-the-ram,Nugget the Ram,mascot,mascot,Greenburgh Coyotes,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-cedarland-kites-knuckles-the-crow,Knuckles the Crow,mascot,mascot,Cedarland Kites,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-gfl-belholm-vultures-hopper-the-yak,Hopper the Yak,mascot,mascot,Belholm Vultures,PRO_MASCOTS;NFL_MASCOTS,NOT_VERIFIED
+mascot-hbl-crestbrook-coachmen-loopy-the-yak,Loopy the Yak,mascot,mascot,Crestbrook Coachmen,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-marshfield-glaciers-gusto-the-sloth,Gusto the Sloth,mascot,mascot,Marshfield Glaciers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-wolfvale-swifts-bramble-the-badger,Bramble the Badger,mascot,mascot,Wolfvale Swifts,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-wolfvale-swifts-rascal-the-narwhal,Rascal the Narwhal,mascot,mascot,Wolfvale Swifts,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-elmstead-plainsmen-zest-the-owl,Zest the Owl,mascot,mascot,Elmstead Plainsmen,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-elmstead-plainsmen-knuckles-the-bison,Knuckles the Bison,mascot,mascot,Elmstead Plainsmen,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-elmstead-plainsmen-lumen-the-yak,Lumen the Yak,mascot,mascot,Elmstead Plainsmen,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-ironmarsh-zephyrs-tumble-the-sloth,Tumble the Sloth,mascot,mascot,Ironmarsh Zephyrs,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-ironmarsh-zephyrs-biscuit-the-puffin,Biscuit the Puffin,mascot,mascot,Ironmarsh Zephyrs,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-stormhaven-leopards-scoot-the-owl,Scoot the Owl,mascot,mascot,Stormhaven Leopards,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-stormhaven-leopards-loopy-the-panda,Loopy the Panda,mascot,mascot,Stormhaven Leopards,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-saltwood-watchmen-pebble-the-narwhal,Pebble the Narwhal,mascot,mascot,Saltwood Watchmen,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-oaklake-jackals-zap-the-bison,Zap the Bison,mascot,mascot,Oaklake Jackals,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-glengate-inferno-noodle-the-fox,Noodle the Fox,mascot,mascot,Glengate Inferno,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-frostmouth-boatmen-hopper-the-shark,Hopper the Shark,mascot,mascot,Frostmouth Boatmen,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-frostmouth-boatmen-scoot-the-otter,Scoot the Otter,mascot,mascot,Frostmouth Boatmen,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-dunmere-typhoons-honk-the-comet,Honk the Comet,mascot,mascot,Dunmere Typhoons,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-crestview-wildfire-honk-the-yak,Honk the Yak,mascot,mascot,Crestview Wildfire,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-greenhaven-canyoneers-knuckles-the-hawk,Knuckles the Hawk,mascot,mascot,Greenhaven Canyoneers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-harborbrook-eclipse-biscuit-the-bison,Biscuit the Bison,mascot,mascot,Harborbrook Eclipse,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-northburgh-halberds-gusto-the-toad,Gusto the Toad,mascot,mascot,Northburgh Halberds,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-dunby-drifters-zest-the-moose,Zest the Moose,mascot,mascot,Dunby Drifters,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-hollowvale-summit-fizz-the-goat,Fizz the Goat,mascot,mascot,Hollowvale Summit,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-glenmont-snowhawks-gusto-the-stag,Gusto the Stag,mascot,mascot,Glenmont Snowhawks,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-belholm-rangefinders-pebble-the-yak,Pebble the Yak,mascot,mascot,Belholm Rangefinders,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-fernmouth-lumberjacks-noodle-the-robot,Noodle the Robot,mascot,mascot,Fernmouth Lumberjacks,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-millburgh-hornbills-scoot-the-pelican,Scoot the Pelican,mascot,mascot,Millburgh Hornbills,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-branmarsh-redwoods-hopper-the-sloth,Hopper the Sloth,mascot,mascot,Branmarsh Redwoods,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-millmont-sawtooths-noodle-the-pelican,Noodle the Pelican,mascot,mascot,Millmont Sawtooths,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-belridge-talons-juniper-the-bison,Juniper the Bison,mascot,mascot,Belridge Talons,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-frostby-longbows-bramble-the-robot,Bramble the Robot,mascot,mascot,Frostby Longbows,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-cedarland-wranglers-sizzle-the-narwhal,Sizzle the Narwhal,mascot,mascot,Cedarland Wranglers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-elmstead-plainsmen-lumen-the-toad,Lumen the Toad,mascot,mascot,Elmstead Plainsmen,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-elmstead-plainsmen-doodle-the-narwhal,Doodle the Narwhal,mascot,mascot,Elmstead Plainsmen,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-elmstead-plainsmen-noodle-the-walrus,Noodle the Walrus,mascot,mascot,Elmstead Plainsmen,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-oaklake-jackals-bolt-the-stag,Bolt the Stag,mascot,mascot,Oaklake Jackals,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-glengate-inferno-nugget-the-owl,Nugget the Owl,mascot,mascot,Glengate Inferno,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-harborbrook-eclipse-noodle-the-moose,Noodle the Moose,mascot,mascot,Harborbrook Eclipse,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-frostby-longbows-waffle-the-shark,Waffle the Shark,mascot,mascot,Frostby Longbows,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-millburgh-hornbills-whirl-the-hawk,Whirl the Hawk,mascot,mascot,Millburgh Hornbills,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-hbl-cedarland-wranglers-gizmo-the-otter,Gizmo the Otter,mascot,mascot,Cedarland Wranglers,PRO_MASCOTS;NBA_MASCOTS,NOT_VERIFIED
+mascot-dbl-graniteview-zebras-kip-the-moose,Kip the Moose,mascot,mascot,Graniteview Zebras,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-graniteview-zebras-rascal-the-sloth,Rascal the Sloth,mascot,mascot,Graniteview Zebras,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-crestbrook-gales-ziggy-the-otter,Ziggy the Otter,mascot,mascot,Crestbrook Gales,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-claylake-foresters-kip-the-otter,Kip the Otter,mascot,mascot,Claylake Foresters,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-marshfield-undertow-zap-the-crow,Zap the Crow,mascot,mascot,Marshfield Undertow,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-marshfield-undertow-dizzy-the-bison,Dizzy the Bison,mascot,mascot,Marshfield Undertow,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-elmstead-steamers-pip-the-ferret,Pip the Ferret,mascot,mascot,Elmstead Steamers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-elmstead-hailstones-juniper-the-llama,Juniper the Llama,mascot,mascot,Elmstead Hailstones,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-ironmarsh-hawkmoths-biscuit-the-panda,Biscuit the Panda,mascot,mascot,Ironmarsh Hawkmoths,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-westton-ironbacks-bolt-the-toad,Bolt the Toad,mascot,mascot,Westton Ironbacks,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-oaklake-sirens-thimble-the-crow,Thimble the Crow,mascot,mascot,Oaklake Sirens,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-glengate-kestrels-quirk-the-puffin,Quirk the Puffin,mascot,mascot,Glengate Kestrels,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-redford-tarpons-cobble-the-shark,Cobble the Shark,mascot,mascot,Redford Tarpons,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-greenhaven-lancers-quirk-the-raccoon,Quirk the Raccoon,mascot,mascot,Greenhaven Lancers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-harborbrook-phoenixes-cinder-the-toad,Cinder the Toad,mascot,mascot,Harborbrook Phoenixes,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-harborbrook-phoenixes-pip-the-stag,Pip the Stag,mascot,mascot,Harborbrook Phoenixes,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-northburgh-tinkers-noodle-the-bison,Noodle the Bison,mascot,mascot,Northburgh Tinkers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-redmere-archers-cobble-the-moose,Cobble the Moose,mascot,mascot,Redmere Archers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-redmere-archers-echo-the-hawk,Echo the Hawk,mascot,mascot,Redmere Archers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-foundry-yodel-the-robot,Yodel the Robot,mascot,mascot,Foundry,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-belholm-fireflies-hopper-the-ram,Hopper the Ram,mascot,mascot,Belholm Fireflies,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-granitevale-steelheads-quirk-the-hawk,Quirk the Hawk,mascot,mascot,Granitevale Steelheads,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-granitevale-steelheads-juniper-the-comet,Juniper the Comet,mascot,mascot,Granitevale Steelheads,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-westwell-caracals-sizzle-the-fox,Sizzle the Fox,mascot,mascot,Westwell Caracals,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-havenholm-crows-cobble-the-badger,Cobble the Badger,mascot,mascot,Havenholm Crows,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-sunwood-nightjars-yodel-the-comet,Yodel the Comet,mascot,mascot,Sunwood Nightjars,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-westridge-cartographers-knuckles-the-ferret,Knuckles the Ferret,mascot,mascot,Westridge Cartographers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-willowgate-quakes-gizmo-the-moose,Gizmo the Moose,mascot,mascot,Willowgate Quakes,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-harbormouth-harpooners-knuckles-the-owl,Knuckles the Owl,mascot,mascot,Harbormouth Harpooners,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-belridge-millers-ziggy-the-stag,Ziggy the Stag,mascot,mascot,Belridge Millers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-cedarland-jaguarundis-doodle-the-robot,Doodle the Robot,mascot,mascot,Cedarland Jaguarundis,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-cedarland-jaguarundis-thimble-the-walrus,Thimble the Walrus,mascot,mascot,Cedarland Jaguarundis,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-wolfholm-sledgehammers-moxie-the-llama,Moxie the Llama,mascot,mascot,Wolfholm Sledgehammers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-wolfholm-sledgehammers-yodel-the-pelican,Yodel the Pelican,mascot,mascot,Wolfholm Sledgehammers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-harborbrook-phoenixes-pebble-the-llama,Pebble the Llama,mascot,mascot,Harborbrook Phoenixes,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-willowgate-quakes-gusto-the-ferret,Gusto the Ferret,mascot,mascot,Willowgate Quakes,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-wolfholm-sledgehammers-tumble-the-ferret,Tumble the Ferret,mascot,mascot,Wolfholm Sledgehammers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-belridge-millers-cobble-the-wombat,Cobble the Wombat,mascot,mascot,Belridge Millers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-wolfholm-sledgehammers-rascal-the-comet,Rascal the Comet,mascot,mascot,Wolfholm Sledgehammers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-belholm-fireflies-sprocket-the-panda,Sprocket the Panda,mascot,mascot,Belholm Fireflies,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-belholm-fireflies-hopper-the-ferret,Hopper the Ferret,mascot,mascot,Belholm Fireflies,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-westridge-cartographers-echo-the-panda,Echo the Panda,mascot,mascot,Westridge Cartographers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-sunwood-nightjars-scoot-the-comet,Scoot the Comet,mascot,mascot,Sunwood Nightjars,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-willowgate-quakes-knuckles-the-gator,Sprocket the Ferret,mascot,mascot,Willowgate Quakes,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-dbl-redmere-archers-biscuit-the-sloth,Biscuit the Sloth,mascot,mascot,Redmere Archers,PRO_MASCOTS;MLB_MASCOTS,NOT_VERIFIED
+mascot-fhl-branmoor-frostbacks-whirl-the-fox,Whirl the Fox,mascot,mascot,Branmoor Frostbacks,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-marshfield-cliffhangers-mango-the-raccoon,Mango the Raccoon,mascot,mascot,Marshfield Cliffhangers,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-claywood-copperheads-thimble-the-moose,Thimble the Moose,mascot,mascot,Claywood Copperheads,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-ashburgh-ospreys-quirk-the-otter,Quirk the Otter,mascot,mascot,Ashburgh Ospreys,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-goldvale-highlanders-loopy-the-owl,Loopy the Owl,mascot,mascot,Goldvale Highlanders,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-elmstead-vanguard-sizzle-the-goat,Sizzle the Goat,mascot,mascot,Elmstead Vanguard,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-westton-otters-dizzy-the-llama,Dizzy the Llama,mascot,mascot,Westton Otters,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-halford-condors-sprocket-the-ferret,Sprocket the Ferret,mascot,mascot,Halford Condors,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-stormhaven-cormorants-sizzle-the-yak,Sizzle the Yak,mascot,mascot,Stormhaven Cormorants,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-oaklake-voyagers-rumble-the-pelican,Rumble the Pelican,mascot,mascot,Oaklake Voyagers,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-hollowview-rapids-echo-the-badger,Echo the Badger,mascot,mascot,Hollowview Rapids,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-marshton-nighthawks-loopy-the-wombat,Loopy the Wombat,mascot,mascot,Marshton Nighthawks,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-marshton-nighthawks-scoot-the-sloth,Scoot the Sloth,mascot,mascot,Marshton Nighthawks,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-dunmere-redwoods-mango-the-shark,Mango the Shark,mascot,mascot,Dunmere Redwoods,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-northburgh-dragons-tumble-the-gator,Tumble the Gator,mascot,mascot,Northburgh Dragons,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-kingsfield-riveters-bolt-the-moose,Bolt the Moose,mascot,mascot,Kingsfield Riveters,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-glenlake-embers-zest-the-ferret,Zest the Ferret,mascot,mascot,Glenlake Embers,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-hollowland-lionfish-rumble-the-dragon,Rumble the Dragon,mascot,mascot,Hollowland Lionfish,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-redmere-juggernauts-lumen-the-otter,Lumen the Otter,mascot,mascot,Redmere Juggernauts,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-millcliff-stormcrows-sizzle-the-owl,Sizzle the Owl,mascot,mascot,Millcliff Stormcrows,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-belholm-sequoias-moxie-the-robot,Moxie the Robot,mascot,mascot,Belholm Sequoias,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-granitevale-ibexes-pip-the-narwhal,Pip the Narwhal,mascot,mascot,Granitevale Ibexes,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-dunbridge-mammoths-ziggy-the-llama,Ziggy the Llama,mascot,mascot,Dunbridge Mammoths,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-sunwood-wardens-sizzle-the-pelican,Sizzle the Pelican,mascot,mascot,Sunwood Wardens,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-westridge-kodiaks-flint-the-hawk,Flint the Hawk,mascot,mascot,Westridge Kodiaks,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-willowgate-wolfhounds-yodel-the-panda,Yodel the Panda,mascot,mascot,Willowgate Wolfhounds,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-belridge-wyverns-whirl-the-dragon,Whirl the Dragon,mascot,mascot,Belridge Wyverns,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-frostby-peregrines-tumble-the-moose,Tumble the Moose,mascot,mascot,Frostby Peregrines,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-lanmarsh-redcaps-flint-the-panda,Flint the Panda,mascot,mascot,Lanmarsh Redcaps,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-westmoor-ridgebacks-zest-the-hawk,Zest the Hawk,mascot,mascot,Westmoor Ridgebacks,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-cedarland-skyhawks-fizz-the-toad,Fizz the Toad,mascot,mascot,Cedarland Skyhawks,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-portwell-asteroids-pip-the-moose,Pip the Moose,mascot,mascot,Portwell Asteroids,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-goldvale-highlanders-noodle-the-ferret,Noodle the Ferret,mascot,mascot,Goldvale Highlanders,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-westton-otters-dizzy-the-goat,Dizzy the Goat,mascot,mascot,Westton Otters,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-kingsfield-riveters-lumen-the-pelican,Lumen the Pelican,mascot,mascot,Kingsfield Riveters,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED
+mascot-fhl-portwell-asteroids-zap-the-ferret,Zap the Ferret,mascot,mascot,Portwell Asteroids,PRO_MASCOTS;NHL_MASCOTS,NOT_VERIFIED

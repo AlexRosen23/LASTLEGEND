@@ -2,7 +2,7 @@
 
 **Version:** 0.2.0 | **Prepared:** October 22, 2026 | **Status:** Functioning **headless reference simulator** and offline replay preview, with a complete but **provisional** playable 252-athlete dataset. The full React game still needs to be built using the included master prompt.
 
-> 12 athletes per game. 252 selectable athlete profiles (original 250 preserved, plus Tyrese Haliburton and Aaron Judge). 20 attributes + 5 fictional behavior settings per athlete. One signature perk and two secondary perks per athlete. Four map setups and three randomness presets. Deterministic seeded outcomes, event-backed eliminations and one winner. Stick figures with sport-correct kit classes and ONLY source-verified jersey numbers visible. Every real appearance number other than Haliburton #0 and Judge #99 must be researched/approved before public display.
+> 12 athletes per game. 252 selectable athlete profiles (original 250 preserved, plus Jarrah Thornline and Tomas Jorford). 20 attributes + 5 fictional behavior settings per athlete. One signature perk and two secondary perks per athlete. Four map setups and three randomness presets. Deterministic seeded outcomes, event-backed eliminations and one winner. Stick figures with sport-correct kit classes and ONLY source-verified jersey numbers visible. Every real appearance number other than Thornline #0 and Jorford #99 must be researched/approved before public display.
 
 ## Start here
 
@@ -27,14 +27,14 @@ Run Python commands from this package root. Python 3.10+ recommended. No network
 | `data/secondary_perks.json` | 25 secondary modifiers |
 | `data/ruleset_config.json` | Eight contest scoring weight sets, presets and four arena configurations |
 | `data/appearance_verification_queue.json` | Pending costume and number research queue |
-| `data/official_verified_appearance_sources.json` | Official source links for Haliburton #0 and Judge #99 |
+| `data/official_verified_appearance_sources.json` | Official source links for Thornline #0 and Jorford #99 |
 | `engine/simulation.py` | Executable **reference** engine with seeded decisions, 2D positions, contact/chase/fights/alliances, supplies, zones, final stat-based encounters and event log |
 | `engine/cli.py` | Single-match runner and batch runner |
 | `tests/test_simulation.py` | Data and core simulation regression tests |
 | `examples/sample_match.json` | Full recorded match (original 12) |
-| `examples/haliburton_judge_match.json` | Full recorded match including both requested additions |
+| `examples/thornline_jorford_match.json` | Full recorded match including both requested additions |
 | `preview/index.html` | Play/pause/seek narrated 2D viewer for recorded match, using SVG stick figures |
-| `preview/verified_kit_encounter.svg` | Standalone schematic of Haliburton, Judge and Tyson with appropriate kit number rules |
+| `preview/verified_kit_encounter.svg` | Standalone schematic of Thornline, Jorford and Thorning with appropriate kit number rules |
 | `docs/` | Release scope, data QA, limitations, tests and developer handoff notes |
 | `source_v0_1/` | Original design and initial input dataset preserved, not overwritten |
 
@@ -45,8 +45,8 @@ Run Python commands from this package root. Python 3.10+ recommended. No network
 **Still to implement or independently verify:** a true interactive browser simulation engine/TypeScript port; sophisticated 3–6-way coalition logic; advanced spatial pathfinding/line-of-sight, water and obstacle terrain effects; fully executable behavior for every situational perk trigger in the Python reference; source-quality athlete ratings for **all 252**; candidate jersey numbers and historical appearance editions; rights/licensing; multi-thousand-run calibrated tuning; game-grade animation/performance/mobile QA. These are mandatory tasks in the Claude Code prompt. Do not present this ZIP as a finished commercial game or a scientifically validated prediction engine.
 
 ## Decision log
-- Added Tyrese Haliburton, basketball, Pacers #0 confirmed via NBA official profile.
-- Added Aaron Judge, baseball, Yankees #99 confirmed via MLB official profile.
+- Added Jarrah Thornline, basketball, Boatmen #0 confirmed via HBL official profile.
+- Added Tomas Jorford, baseball, Sentinels #99 confirmed via DBL official profile.
 - Preserved all original 250 choices, so pool size is **252**; selection remains exactly **12** per match.
 - No assumption that the athlete's real behavior resembles any fictional game choice. No generated claims of real-world violence.
 - All non-verified jersey numbers remain candidate metadata and **must not render** until reviewed. For sports without permanent numbers, no made-up number.

@@ -1,251 +1,251 @@
 id,display_name,sport,draft_uniform_context,uniform_type,jersey_number,number_type,appearance_verification,rating_verification,perks_verification,rights_review
-michael-jordan,Michael Jordan,Basketball,Bulls 1995-96,basketball_jersey,23,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-lebron-james,LeBron James,Basketball,Cavaliers 2015-16,basketball_jersey,23,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kobe-bryant,Kobe Bryant,Basketball,Lakers 2007-08,basketball_jersey,24,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-shaquille-o-neal,Shaquille O'Neal,Basketball,Lakers 1999-00,basketball_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-stephen-curry,Stephen Curry,Basketball,Warriors 2015-16,basketball_jersey,30,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-magic-johnson,Magic Johnson,Basketball,Lakers 1986-87,basketball_jersey,32,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-larry-bird,Larry Bird,Basketball,Celtics 1985-86,basketball_jersey,33,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kareem-abdul-jabbar,Kareem Abdul-Jabbar,Basketball,Lakers 1979-80,basketball_jersey,33,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-wilt-chamberlain,Wilt Chamberlain,Basketball,76ers 1966-67,basketball_jersey,13,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-bill-russell,Bill Russell,Basketball,Celtics 1961-62,basketball_jersey,6,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-tim-duncan,Tim Duncan,Basketball,Spurs 2002-03,basketball_jersey,21,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kevin-durant,Kevin Durant,Basketball,Thunder 2013-14,basketball_jersey,35,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-hakeem-olajuwon,Hakeem Olajuwon,Basketball,Rockets 1993-94,basketball_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-giannis-antetokounmpo,Giannis Antetokounmpo,Basketball,Bucks 2019-20,basketball_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-nikola-joki,Nikola Jokić,Basketball,Nuggets 2022-23,basketball_jersey,15,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-dwyane-wade,Dwyane Wade,Basketball,Heat 2008-09,basketball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-dirk-nowitzki,Dirk Nowitzki,Basketball,Mavericks 2010-11,basketball_jersey,41,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-allen-iverson,Allen Iverson,Basketball,76ers 2000-01,basketball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-charles-barkley,Charles Barkley,Basketball,Suns 1992-93,basketball_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kevin-garnett,Kevin Garnett,Basketball,Celtics 2007-08,basketball_jersey,5,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-david-robinson,David Robinson,Basketball,Spurs 1994-95,basketball_jersey,50,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-oscar-robertson,Oscar Robertson,Basketball,Royals 1963-64,basketball_jersey,14,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jerry-west,Jerry West,Basketball,Lakers 1969-70,basketball_jersey,44,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-julius-erving,Julius Erving,Basketball,76ers 1980-81,basketball_jersey,6,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kawhi-leonard,Kawhi Leonard,Basketball,Raptors 2018-19,basketball_jersey,2,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-james-harden,James Harden,Basketball,Rockets 2017-18,basketball_jersey,13,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-russell-westbrook,Russell Westbrook,Basketball,Thunder 2016-17,basketball_jersey,0,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-luka-don-i,Luka Dončić,Basketball,Mavericks 2023-24,basketball_jersey,77,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-chris-paul,Chris Paul,Basketball,Hornets 2007-08,basketball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-anthony-davis,Anthony Davis,Basketball,Pelicans 2017-18,basketball_jersey,23,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-lisa-leslie,Lisa Leslie,Basketball,Sparks 2001,basketball_jersey,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-diana-taurasi,Diana Taurasi,Basketball,Mercury 2009,basketball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-maya-moore,Maya Moore,Basketball,Lynx 2014,basketball_jersey,23,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-candace-parker,Candace Parker,Basketball,Sparks 2013,basketball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-a-ja-wilson,A'ja Wilson,Basketball,Aces 2023,basketball_jersey,22,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-tom-brady,Tom Brady,American Football,Patriots 2007,football_pads_jersey,12,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-patrick-mahomes,Patrick Mahomes,American Football,Chiefs 2022,football_pads_jersey,15,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jerry-rice,Jerry Rice,American Football,49ers 1995,football_pads_jersey,80,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jim-brown,Jim Brown,American Football,Browns 1963,football_pads_jersey,32,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-walter-payton,Walter Payton,American Football,Bears 1977,football_pads_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-barry-sanders,Barry Sanders,American Football,Lions 1997,football_pads_jersey,20,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-peyton-manning,Peyton Manning,American Football,Colts 2004,football_pads_jersey,18,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-joe-montana,Joe Montana,American Football,49ers 1989,football_pads_jersey,16,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-aaron-rodgers,Aaron Rodgers,American Football,Packers 2011,football_pads_jersey,12,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-dan-marino,Dan Marino,American Football,Dolphins 1984,football_pads_jersey,13,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-brett-favre,Brett Favre,American Football,Packers 1996,football_pads_jersey,4,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-randy-moss,Randy Moss,American Football,Vikings 2003,football_pads_jersey,84,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-calvin-johnson,Calvin Johnson,American Football,Lions 2012,football_pads_jersey,81,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-terrell-owens,Terrell Owens,American Football,Eagles 2004,football_pads_jersey,81,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-rob-gronkowski,Rob Gronkowski,American Football,Patriots 2011,football_pads_jersey,87,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-travis-kelce,Travis Kelce,American Football,Chiefs 2022,football_pads_jersey,87,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-tyreek-hill,Tyreek Hill,American Football,Dolphins 2023,football_pads_jersey,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-deion-sanders,Deion Sanders,American Football,Falcons 1992,football_pads_jersey,21,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-lawrence-taylor,Lawrence Taylor,American Football,Giants 1986,football_pads_jersey,56,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-reggie-white,Reggie White,American Football,Packers 1998,football_pads_jersey,92,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ray-lewis,Ray Lewis,American Football,Ravens 2000,football_pads_jersey,52,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ed-reed,Ed Reed,American Football,Ravens 2004,football_pads_jersey,20,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-troy-polamalu,Troy Polamalu,American Football,Steelers 2010,football_pads_jersey,43,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-j-j-watt,J.J. Watt,American Football,Texans 2014,football_pads_jersey,99,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-aaron-donald,Aaron Donald,American Football,Rams 2018,football_pads_jersey,99,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-derrick-henry,Derrick Henry,American Football,Titans 2020,football_pads_jersey,22,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-adrian-peterson,Adrian Peterson,American Football,Vikings 2012,football_pads_jersey,28,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-lamar-jackson,Lamar Jackson,American Football,Ravens 2019,football_pads_jersey,8,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-michael-vick,Michael Vick,American Football,Falcons 2004,football_pads_jersey,7,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-bo-jackson,Bo Jackson,American Football,Raiders 1990,football_pads_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-lionel-messi,Lionel Messi,Association Football,Barcelona 2011-12,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-cristiano-ronaldo,Cristiano Ronaldo,Association Football,Real Madrid 2013-14,soccer_kit,7,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-pel,Pelé,Association Football,Brazil 1970,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-diego-maradona,Diego Maradona,Association Football,Argentina 1986,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-zinedine-zidane,Zinedine Zidane,Association Football,France 1998,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ronaldo-naz-rio,Ronaldo Nazário,Association Football,Brazil 2002,soccer_kit,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ronaldinho,Ronaldinho,Association Football,Barcelona 2005-06,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kylian-mbapp,Kylian Mbappé,Association Football,France 2022,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-neymar,Neymar,Association Football,Brazil 2014,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-thierry-henry,Thierry Henry,Association Football,Arsenal 2003-04,soccer_kit,14,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-andr-s-iniesta,Andrés Iniesta,Association Football,Barcelona 2010-11,soccer_kit,8,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-xavi-hern-ndez,Xavi Hernández,Association Football,Barcelona 2010-11,soccer_kit,6,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-luka-modri,Luka Modrić,Association Football,Croatia 2018,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kevin-de-bruyne,Kevin De Bruyne,Association Football,Manchester City 2022-23,soccer_kit,17,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-erling-haaland,Erling Haaland,Association Football,Manchester City 2022-23,soccer_kit,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mohamed-salah,Mohamed Salah,Association Football,Liverpool 2017-18,soccer_kit,11,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-robert-lewandowski,Robert Lewandowski,Association Football,Bayern Munich 2019-20,soccer_kit,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-george-best,George Best,Association Football,Manchester United 1967-68,soccer_kit,7,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-johan-cruyff,Johan Cruyff,Association Football,Netherlands 1974,soccer_kit,14,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-franz-beckenbauer,Franz Beckenbauer,Association Football,West Germany 1974,soccer_kit,5,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-paolo-maldini,Paolo Maldini,Association Football,AC Milan 2002-03,soccer_kit,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-sergio-ramos,Sergio Ramos,Association Football,Real Madrid 2013-14,soccer_kit,4,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-virgil-van-dijk,Virgil van Dijk,Association Football,Liverpool 2018-19,soccer_kit,4,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-manuel-neuer,Manuel Neuer,Association Football,Germany 2014,soccer_kit,1,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-gianluigi-buffon,Gianluigi Buffon,Association Football,Italy 2006,soccer_kit,1,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-marta,Marta,Association Football,Brazil 2007,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-alex-morgan,Alex Morgan,Association Football,USA 2019,soccer_kit,13,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mia-hamm,Mia Hamm,Association Football,USA 1999,soccer_kit,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-alexia-putellas,Alexia Putellas,Association Football,Barcelona 2021-22,soccer_kit,11,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-aitana-bonmat,Aitana Bonmatí,Association Football,Spain 2023,soccer_kit,14,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-babe-ruth,Babe Ruth,Baseball,Yankees 1927,baseball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-willie-mays,Willie Mays,Baseball,Giants 1954,baseball_jersey,24,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-hank-aaron,Hank Aaron,Baseball,Braves 1957,baseball_jersey,44,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-barry-bonds,Barry Bonds,Baseball,Giants 2001,baseball_jersey,25,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ted-williams,Ted Williams,Baseball,Red Sox 1941,baseball_jersey,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jackie-robinson,Jackie Robinson,Baseball,Dodgers 1949,baseball_jersey,42,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mickey-mantle,Mickey Mantle,Baseball,Yankees 1956,baseball_jersey,7,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ken-griffey-jr,Ken Griffey Jr.,Baseball,Mariners 1997,baseball_jersey,24,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-derek-jeter,Derek Jeter,Baseball,Yankees 1999,baseball_jersey,2,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-alex-rodriguez,Alex Rodriguez,Baseball,Yankees 2007,baseball_jersey,13,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-shohei-ohtani,Shohei Ohtani,Baseball,Dodgers 2024,baseball_jersey,17,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mike-trout,Mike Trout,Baseball,Angels 2012,baseball_jersey,27,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-albert-pujols,Albert Pujols,Baseball,Cardinals 2009,baseball_jersey,5,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ichiro-suzuki,Ichiro Suzuki,Baseball,Mariners 2004,baseball_jersey,51,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-rickey-henderson,Rickey Henderson,Baseball,Athletics 1982,baseball_jersey,24,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-pedro-mart-nez,Pedro Martínez,Baseball,Red Sox 1999,baseball_jersey,45,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-randy-johnson,Randy Johnson,Baseball,Diamondbacks 2001,baseball_jersey,51,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-nolan-ryan,Nolan Ryan,Baseball,Rangers 1991,baseball_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-sandy-koufax,Sandy Koufax,Baseball,Dodgers 1965,baseball_jersey,32,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mariano-rivera,Mariano Rivera,Baseball,Yankees 2004,baseball_jersey,42,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-wayne-gretzky,Wayne Gretzky,Ice Hockey,Oilers 1983-84,hockey_jersey,99,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mario-lemieux,Mario Lemieux,Ice Hockey,Penguins 1988-89,hockey_jersey,66,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-sidney-crosby,Sidney Crosby,Ice Hockey,Penguins 2016-17,hockey_jersey,87,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-alex-ovechkin,Alex Ovechkin,Ice Hockey,Capitals 2007-08,hockey_jersey,8,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-connor-mcdavid,Connor McDavid,Ice Hockey,Oilers 2022-23,hockey_jersey,97,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-gordie-howe,Gordie Howe,Ice Hockey,Red Wings 1952-53,hockey_jersey,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-bobby-orr,Bobby Orr,Ice Hockey,Bruins 1969-70,hockey_jersey,4,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jarom-r-j-gr,Jaromír Jágr,Ice Hockey,Penguins 1998-99,hockey_jersey,68,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-patrick-kane,Patrick Kane,Ice Hockey,Blackhawks 2015-16,hockey_jersey,88,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jonathan-toews,Jonathan Toews,Ice Hockey,Blackhawks 2012-13,hockey_jersey,19,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-dominik-ha-ek,Dominik Hašek,Ice Hockey,Sabres 1997-98,hockey_jersey,39,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-martin-brodeur,Martin Brodeur,Ice Hockey,Devils 2002-03,hockey_jersey,30,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-nicklas-lidstr-m,Nicklas Lidström,Ice Hockey,Red Wings 2007-08,hockey_jersey,5,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-carey-price,Carey Price,Ice Hockey,Canadiens 2014-15,hockey_jersey,31,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-hilary-knight,Hilary Knight,Ice Hockey,USA 2018,hockey_jersey,21,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-muhammad-ali,Muhammad Ali,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mike-tyson,Mike Tyson,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-floyd-mayweather-jr,Floyd Mayweather Jr.,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-manny-pacquiao,Manny Pacquiao,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-sugar-ray-robinson,Sugar Ray Robinson,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-sugar-ray-leonard,Sugar Ray Leonard,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-joe-frazier,Joe Frazier,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-george-foreman,George Foreman,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-joe-louis,Joe Louis,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-rocky-marciano,Rocky Marciano,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-roberto-dur-n,Roberto Durán,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-canelo-lvarez,Canelo Álvarez,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-claressa-shields,Claressa Shields,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-katie-taylor,Katie Taylor,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-conor-mcgregor,Conor McGregor,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-khabib-nurmagomedov,Khabib Nurmagomedov,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jon-jones,Jon Jones,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-georges-st-pierre,Georges St-Pierre,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-anderson-silva,Anderson Silva,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-amanda-nunes,Amanda Nunes,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ronda-rousey,Ronda Rousey,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-valentina-shevchenko,Valentina Shevchenko,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-usain-bolt,Usain Bolt,Track & Field,Jamaica sprint singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-carl-lewis,Carl Lewis,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-florence-griffith-joyner,Florence Griffith Joyner,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-allyson-felix,Allyson Felix,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-shelly-ann-fraser-pryce,Shelly-Ann Fraser-Pryce,Track & Field,Jamaica sprint singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-elaine-thompson-herah,Elaine Thompson-Herah,Track & Field,Jamaica sprint singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-noah-lyles,Noah Lyles,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-michael-johnson,Michael Johnson,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-wayde-van-niekerk,Wayde van Niekerk,Track & Field,South Africa track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jesse-owens,Jesse Owens,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-eliud-kipchoge,Eliud Kipchoge,Track & Field,Kenya distance kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-haile-gebrselassie,Haile Gebrselassie,Track & Field,Ethiopia distance kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kenenisa-bekele,Kenenisa Bekele,Track & Field,Ethiopia distance kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mo-farah,Mo Farah,Track & Field,Great Britain distance kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-sydney-mclaughlin-levrone,Sydney McLaughlin-Levrone,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-armand-duplantis,Armand Duplantis,Track & Field,Sweden pole vault kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-yulimar-rojas,Yulimar Rojas,Track & Field,Venezuela triple jump kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jackie-joyner-kersee,Jackie Joyner-Kersee,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-michael-phelps,Michael Phelps,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-katie-ledecky,Katie Ledecky,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-caeleb-dressel,Caeleb Dressel,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mark-spitz,Mark Spitz,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ian-thorpe,Ian Thorpe,Swimming,Australia swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ryan-lochte,Ryan Lochte,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-adam-peaty,Adam Peaty,Swimming,Great Britain swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-sarah-sj-str-m,Sarah Sjöström,Swimming,Sweden swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-simone-manuel,Simone Manuel,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-missy-franklin,Missy Franklin,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kristin-otto,Kristin Otto,Swimming,East Germany swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-alexander-popov,Alexander Popov,Swimming,Russia swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-serena-williams,Serena Williams,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-venus-williams,Venus Williams,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-roger-federer,Roger Federer,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-rafael-nadal,Rafael Nadal,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-novak-djokovic,Novak Djokovic,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-carlos-alcaraz,Carlos Alcaraz,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jannik-sinner,Jannik Sinner,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-steffi-graf,Steffi Graf,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-martina-navratilova,Martina Navratilova,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-chris-evert,Chris Evert,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-billie-jean-king,Billie Jean King,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-pete-sampras,Pete Sampras,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-andre-agassi,Andre Agassi,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-bj-rn-borg,Björn Borg,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-naomi-osaka,Naomi Osaka,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-iga-wi-tek,Iga Świątek,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-simone-biles,Simone Biles,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-nadia-com-neci,Nadia Comăneci,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-suni-lee,Suni Lee,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-gabby-douglas,Gabby Douglas,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-aly-raisman,Aly Raisman,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kohei-uchimura,Kohei Uchimura,Gymnastics,Gymnastics singlet,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-daiki-hashimoto,Daiki Hashimoto,Gymnastics,Gymnastics singlet,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-rebeca-andrade,Rebeca Andrade,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-olga-korbut,Olga Korbut,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-larisa-latynina,Larisa Latynina,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-tiger-woods,Tiger Woods,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jack-nicklaus,Jack Nicklaus,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-arnold-palmer,Arnold Palmer,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-rory-mcilroy,Rory McIlroy,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-scottie-scheffler,Scottie Scheffler,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-phil-mickelson,Phil Mickelson,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-brooks-koepka,Brooks Koepka,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-nelly-korda,Nelly Korda,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-annika-s-renstam,Annika Sörenstam,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-lydia-ko,Lydia Ko,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-eddy-merckx,Eddy Merckx,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-lance-armstrong,Lance Armstrong,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-tadej-poga-ar,Tadej Pogačar,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jonas-vingegaard,Jonas Vingegaard,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-marianne-vos,Marianne Vos,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-chris-froome,Chris Froome,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-lewis-hamilton,Lewis Hamilton,Motorsport,Formula One racing suit,racing_suit,44,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-michael-schumacher,Michael Schumacher,Motorsport,Formula One racing suit,racing_suit,1,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ayrton-senna,Ayrton Senna,Motorsport,Formula One racing suit,racing_suit,12,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-max-verstappen,Max Verstappen,Motorsport,Formula One racing suit,racing_suit,1,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-fernando-alonso,Fernando Alonso,Motorsport,Formula One racing suit,racing_suit,14,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-dale-earnhardt,Dale Earnhardt,Motorsport,NASCAR racing suit,racing_suit,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-richard-petty,Richard Petty,Motorsport,NASCAR racing suit,racing_suit,43,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-lindsey-vonn,Lindsey Vonn,Snow Sports,Ski racing suit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mikaela-shiffrin,Mikaela Shiffrin,Snow Sports,Ski racing suit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-bode-miller,Bode Miller,Snow Sports,Ski racing suit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ingemar-stenmark,Ingemar Stenmark,Snow Sports,Ski racing suit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-shaun-white,Shaun White,Snow Sports,Snowboarding kit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-chloe-kim,Chloe Kim,Snow Sports,Snowboarding kit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-sachin-tendulkar,Sachin Tendulkar,Cricket,India cricket uniform,cricket_uniform,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-virat-kohli,Virat Kohli,Cricket,India cricket uniform,cricket_uniform,18,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ms-dhoni,MS Dhoni,Cricket,India cricket uniform,cricket_uniform,7,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-don-bradman,Don Bradman,Cricket,Australia cricket uniform,cricket_uniform,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-brian-lara,Brian Lara,Cricket,West Indies cricket uniform,cricket_uniform,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-shane-warne,Shane Warne,Cricket,Australia cricket uniform,cricket_uniform,23,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-ellyse-perry,Ellyse Perry,Cricket,Australia cricket uniform,cricket_uniform,8,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-aleksandr-karelin,Aleksandr Karelin,Other Sports,Wrestling singlet,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-jim-thorpe,Jim Thorpe,Other Sports,Multi-sport retro athletic kit,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-hakuho-sho,Hakuho Sho,Other Sports,Sumo mawashi,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-teddy-riner,Teddy Riner,Other Sports,Judo gi,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-mija-n-l-pez,Mijaín López,Other Sports,Wrestling singlet,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
-kelly-slater,Kelly Slater,Other Sports,Surfing wetsuit,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+dario-brackster,Dario Brackster,Basketball,Plainsmen 1995-96,basketball_jersey,23,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+cassius-veyner,Cassius Veyner,Basketball,Zephyrs 2015-16,basketball_jersey,23,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+odessa-sablemore,Odessa Sablemore,Basketball,Emberhawks 2007-08,basketball_jersey,24,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+xiomara-garmere,Xiomara Garmere,Basketball,Emberhawks 1999-00,basketball_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+santi-kelstead,Santi Kelstead,Basketball,Gryphons 2015-16,basketball_jersey,30,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+auden-yaring,Auden Yaring,Basketball,Emberhawks 1986-87,basketball_jersey,32,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+orrin-wesford,Orrin Wesford,Basketball,Glaciers 1985-86,basketball_jersey,33,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+hollis-wickcombe,Hollis Wickcombe,Basketball,Emberhawks 1979-80,basketball_jersey,33,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+esme-veyner,Esme Veyner,Basketball,Rangefinders 1966-67,basketball_jersey,13,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+evander-garstead,Evander Garstead,Basketball,Glaciers 1961-62,basketball_jersey,6,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+orrin-thornard,Orrin Thornard,Basketball,Sawtooths 2002-03,basketball_jersey,21,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ren-inglevale,Ren Inglevale,Basketball,Summit 2013-14,basketball_jersey,35,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+paloma-selman,Paloma Selman,Basketball,Inferno 1993-94,basketball_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+tomas-aberton,Tomas Aberton,Basketball,Eclipse 2019-20,basketball_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+lark-wesden-nikola-joki,Lark Wesden,Basketball,Watchmen 2022-23,basketball_jersey,15,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+marek-branthorpe,Marek Branthorpe,Basketball,Canyoneers 2008-09,basketball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+cassius-galeston,Cassius Galeston,Basketball,Leopards 2010-11,basketball_jersey,41,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+lorcan-kirkston,Lorcan Kirkston,Basketball,Rangefinders 2000-01,basketball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+adaeze-garlow,Adaeze Garlow,Basketball,Lumberjacks 1992-93,basketball_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+dax-jorett,Dax Jorett,Basketball,Glaciers 2007-08,basketball_jersey,5,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+osric-fenett,Osric Fenett,Basketball,Sawtooths 1994-95,basketball_jersey,50,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+selah-larfield,Selah Larfield,Basketball,Tarpons 1963-64,basketball_jersey,14,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+niall-jasvale,Niall Jasvale,Basketball,Emberhawks 1969-70,basketball_jersey,44,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+lennox-jorthorpe,Lennox Jorthorpe,Basketball,Rangefinders 1980-81,basketball_jersey,6,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+yannick-corrmere,Yannick Corrmere,Basketball,Talons 2018-19,basketball_jersey,2,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+paulo-ulmley,Paulo Ulmley,Basketball,Inferno 2017-18,basketball_jersey,13,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+oakley-norham,Oakley Norham,Basketball,Summit 2016-17,basketball_jersey,0,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+dorian-kelwin-luka-don-i,Dorian Kelwin,Basketball,Leopards 2023-24,basketball_jersey,77,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+isolde-uxmore,Isolde Uxmore,Basketball,Swifts 2007-08,basketball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+elodie-aberwick,Elodie Aberwick,Basketball,Drifters 2017-18,basketball_jersey,23,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+zeke-larster,Zeke Larster,Basketball,Voltage 2001,basketball_jersey,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+finnian-pellster,Finnian Pellster,Basketball,Grenadiers 2009,basketball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+nash-belton,Nash Belton,Basketball,Moose 2014,basketball_jersey,23,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+petra-lindby,Petra Lindby,Basketball,Voltage 2013,basketball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+bastian-hollinmore,Bastian Hollinmore,Basketball,Junebugs 2023,basketball_jersey,22,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jensen-corrstead,Jensen Corrstead,American Football,Egrets 2007,football_pads_jersey,12,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+evander-jasworth,Evander Jasworth,American Football,Sphinxes 2022,football_pads_jersey,15,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+amara-garholt,Amara Garholt,American Football,Excavators 1995,football_pads_jersey,80,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jory-quilllow,Jory Quilllow,American Football,Jackrabbits 1963,football_pads_jersey,32,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+sloane-veyhurst,Sloane Veyhurst,American Football,Pioneers 1977,football_pads_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+avalon-ellingworth,Avalon Ellingworth,American Football,Bowmen 1997,football_pads_jersey,20,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+dario-hartmere,Dario Hartmere,American Football,Windjammers 2004,football_pads_jersey,18,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jonah-pellwood,Jonah Pellwood,American Football,Excavators 1989,football_pads_jersey,16,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ardell-uxson,Ardell Uxson,American Football,Quicksilver 2011,football_pads_jersey,12,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+asher-draman,Asher Draman,American Football,Crossbows 1984,football_pads_jersey,13,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ezra-aberer,Ezra Aberer,American Football,Quicksilver 1996,football_pads_jersey,4,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+taro-treden,Taro Treden,American Football,Minotaurs 2003,football_pads_jersey,84,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+isolde-woldelow,Isolde Woldelow,American Football,Bowmen 2012,football_pads_jersey,81,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+amara-lomson,Amara Lomson,American Football,Vultures 2004,football_pads_jersey,81,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+asher-ellingmore,Asher Ellingmore,American Football,Egrets 2011,football_pads_jersey,87,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+bayo-quilllow,Bayo Quilllow,American Football,Sphinxes 2022,football_pads_jersey,87,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+merritt-branmont,Merritt Branmont,American Football,Crossbows 2023,football_pads_jersey,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ilan-taler,Ilan Taler,American Football,Scouts 1992,football_pads_jersey,21,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+paloma-kirkwell,Paloma Kirkwell,American Football,Crows 1986,football_pads_jersey,56,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+liora-pryham,Liora Pryham,American Football,Quicksilver 1998,football_pads_jersey,92,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+cormac-zellworth,Cormac Zellworth,American Football,Foxhounds 2000,football_pads_jersey,52,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jessa-thornett,Jessa Thornett,American Football,Foxhounds 2004,football_pads_jersey,20,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+nico-radby,Nico Radby,American Football,Warblers 2010,football_pads_jersey,43,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+cillian-fenster,Cillian Fenster,American Football,Surveyors 2014,football_pads_jersey,99,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jensen-rookson,Jensen Rookson,American Football,Corsairs 2018,football_pads_jersey,99,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+florian-dalow,Florian Dalow,American Football,Coyotes 2020,football_pads_jersey,22,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+obi-penmont,Obi Penmont,American Football,Minotaurs 2012,football_pads_jersey,28,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+thaddeus-zellby,Thaddeus Zellby,American Football,Foxhounds 2019,football_pads_jersey,8,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+farah-quenden,Farah Quenden,American Football,Scouts 2004,football_pads_jersey,7,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+hadley-stanner,Hadley Stanner,American Football,Banshees 1990,football_pads_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+kieran-lommont,Kieran Lommont,Association Football,Pinecliff Wanderers 2011-12,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+stellan-galegate,Stellan Galegate,Association Football,Redby Wanderers 2013-14,soccer_kit,7,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+linus-kelstead-pel,Linus Kelstead,Association Football,Brazil 1970,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+silas-quenline,Silas Quenline,Association Football,Argentina 1986,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+imara-jorham,Imara Jorham,Association Football,France 1998,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+hagen-jorby-ronaldo-naz-,Hagen Jorby,Association Football,Brazil 2002,soccer_kit,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+emeric-nevfield,Emeric Nevfield,Association Football,Pinecliff Wanderers 2005-06,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+rhett-fengate-kylian-mbapp,Rhett Fengate,Association Football,France 2022,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+greer-ivesing,Greer Ivesing,Association Football,Brazil 2014,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+emeka-jasford,Emeka Jasford,Association Football,Embervale Harriers 2003-04,soccer_kit,14,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+dalia-duncroft-andr-s-inies,Dalia Duncroft,Association Football,Pinecliff Wanderers 2010-11,soccer_kit,8,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+osric-eskgate-xavi-hern-nd,Osric Eskgate,Association Football,Pinecliff Wanderers 2010-11,soccer_kit,6,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ambrose-wickett-luka-modri,Ambrose Wickett,Association Football,Croatia 2018,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+kaia-hartsby,Kaia Hartsby,Association Football,Calbridge Wanderers 2022-23,soccer_kit,17,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+chidi-branworth,Chidi Branworth,Association Football,Calbridge Wanderers 2022-23,soccer_kit,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ilan-eskley,Ilan Eskley,Association Football,Clayhurst Athletic 2017-18,soccer_kit,11,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+nolan-dunstead,Nolan Dunstead,Association Football,Fallhurst Athletic 2019-20,soccer_kit,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+selah-jormont,Selah Jormont,Association Football,Clayhaven Athletic 1967-68,soccer_kit,7,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+chidi-branwood,Chidi Branwood,Association Football,Netherlands 1974,soccer_kit,14,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+emeric-cressmore,Emeric Cressmore,Association Football,West Germany 1974,soccer_kit,5,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+seren-fenwell,Seren Fenwell,Association Football,Westlake Rovers 2002-03,soccer_kit,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+chidi-dunline,Chidi Dunline,Association Football,Redby Wanderers 2013-14,soccer_kit,4,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jun-penson,Jun Penson,Association Football,Clayhurst Athletic 2018-19,soccer_kit,4,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+fenwick-sableston,Fenwick Sableston,Association Football,Germany 2014,soccer_kit,1,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+merritt-garvale,Merritt Garvale,Association Football,Italy 2006,soccer_kit,1,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+bayo-stansby,Bayo Stansby,Association Football,Brazil 2007,soccer_kit,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+avalon-oaking,Avalon Oaking,Association Football,USA 2019,soccer_kit,13,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+maren-hartsby,Maren Hartsby,Association Football,USA 1999,soccer_kit,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+isolde-quillley,Isolde Quillley,Association Football,Pinecliff Wanderers 2021-22,soccer_kit,11,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+joaquin-dalgate-aitana-bonma,Joaquin Dalgate,Association Football,Spain 2023,soccer_kit,14,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+cillian-aberfield,Cillian Aberfield,Baseball,Sentinels 1927,baseball_jersey,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+thaddeus-vancevale,Thaddeus Vancevale,Baseball,Crows 1954,baseball_jersey,24,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+anders-jorard,Anders Jorard,Baseball,Gales 1957,baseball_jersey,44,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+yara-rookholt,Yara Rookholt,Baseball,Crows 2001,baseball_jersey,25,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+cormac-sablevale,Cormac Sablevale,Baseball,Undertow 1941,baseball_jersey,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+marisol-lindbrook,Marisol Lindbrook,Baseball,Pathfinders 1949,baseball_jersey,42,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+idris-thorncroft,Idris Thorncroft,Baseball,Sentinels 1956,baseball_jersey,7,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+cedric-marley,Cedric Marley,Baseball,Nightjars 1997,baseball_jersey,24,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+yannick-morman,Yannick Morman,Baseball,Sentinels 1999,baseball_jersey,2,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+teodor-dracombe,Teodor Dracombe,Baseball,Sentinels 2007,baseball_jersey,13,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+alani-larworth,Alani Larworth,Baseball,Pathfinders 2024,baseball_jersey,17,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+calla-fenvale,Calla Fenvale,Baseball,Shrikes 2012,baseball_jersey,27,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+lyra-pellsby,Lyra Pellsby,Baseball,Cartographers 2009,baseball_jersey,5,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+leander-sablewood,Leander Sablewood,Baseball,Nightjars 2004,baseball_jersey,51,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+florian-freymere,Florian Freymere,Baseball,Foundry 1982,baseball_jersey,24,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+noa-sablener-pedro-mart-n,Noa Sablener,Baseball,Undertow 1999,baseball_jersey,45,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+davin-belwin,Davin Belwin,Baseball,Zebras 2001,baseball_jersey,51,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+haru-thornson,Haru Thornson,Baseball,Harpooners 1991,baseball_jersey,34,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+saoirse-galelow,Saoirse Galelow,Baseball,Pathfinders 1965,baseball_jersey,32,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ines-veywood,Ines Veywood,Baseball,Sentinels 2004,baseball_jersey,42,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+sawyer-corrfield,Sawyer Corrfield,Ice Hockey,Rapids 1983-84,hockey_jersey,99,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+holt-drawick,Holt Drawick,Ice Hockey,Ibexes 1988-89,hockey_jersey,66,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+keaton-harting,Keaton Harting,Ice Hockey,Ibexes 2016-17,hockey_jersey,87,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+paloma-marmore,Paloma Marmore,Ice Hockey,Skyhawks 2007-08,hockey_jersey,8,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+thaddeus-stangate,Thaddeus Stangate,Ice Hockey,Rapids 2022-23,hockey_jersey,97,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+kaia-freyner,Kaia Freyner,Ice Hockey,Voyagers 1952-53,hockey_jersey,9,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+rhett-brackett,Rhett Brackett,Ice Hockey,Cliffhangers 1969-70,hockey_jersey,4,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+dashiell-kessmere-jarom-r-j-gr,Dashiell Kessmere,Ice Hockey,Ibexes 1998-99,hockey_jersey,68,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+mateo-wickett,Mateo Wickett,Ice Hockey,Vanguard 2015-16,hockey_jersey,88,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+selah-thornstead,Selah Thornstead,Ice Hockey,Vanguard 2012-13,hockey_jersey,19,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+yara-jaswick-dominik-ha-e,Yara Jaswick,Ice Hockey,Copperheads 1997-98,hockey_jersey,39,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+beckett-veyfield,Beckett Veyfield,Ice Hockey,Lionfish 2002-03,hockey_jersey,30,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+cerys-jasbrook-nicklas-lids,Cerys Jasbrook,Ice Hockey,Voyagers 2007-08,hockey_jersey,5,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jory-quillman,Jory Quillman,Ice Hockey,Riveters 2014-15,hockey_jersey,31,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+emeka-faler,Emeka Faler,Ice Hockey,USA 2018,hockey_jersey,21,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+sloane-caling,Sloane Caling,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+tobiah-thorning,Tobiah Thorning,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+cormac-uxster,Cormac Uxster,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+emeka-selmore,Emeka Selmore,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+sawyer-treby,Sawyer Treby,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+reid-halline,Reid Halline,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+kasimir-jasfield,Kasimir Jasfield,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+declan-aberow,Declan Aberow,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+quillon-mabard,Quillon Mabard,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+dario-calston,Dario Calston,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+rafferty-ulmfield-roberto-dur-,Rafferty Ulmfield,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+thaddeus-ingleer-canelo-lvare,Thaddeus Ingleer,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+maren-tremore,Maren Tremore,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+stellan-pellhurst,Stellan Pellhurst,Boxing & MMA,Boxing trunks,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jonah-seldale,Jonah Seldale,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ezra-morner,Ezra Morner,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jory-hartcroft,Jory Hartcroft,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+keira-radmore,Keira Radmore,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jessa-eskdale,Jessa Eskdale,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+tomas-sablewood,Tomas Sablewood,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+esme-larthorpe,Esme Larthorpe,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+haru-norvale,Haru Norvale,Boxing & MMA,MMA shorts,combat_trunks,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+avalon-quenmere,Avalon Quenmere,Track & Field,Jamaica sprint singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+arlo-branbrook,Arlo Branbrook,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+una-dalford,Una Dalford,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+seren-fenridge,Seren Fenridge,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+talia-grimwell,Talia Grimwell,Track & Field,Jamaica sprint singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+cormac-galeridge,Cormac Galeridge,Track & Field,Jamaica sprint singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+orrin-belwell,Orrin Belwell,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jasper-corrcombe,Jasper Corrcombe,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+fenwick-vancemont,Fenwick Vancemont,Track & Field,South Africa track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+keaton-fenett,Keaton Fenett,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+evander-radline,Evander Radline,Track & Field,Kenya distance kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+stellan-lindridge,Stellan Lindridge,Track & Field,Ethiopia distance kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+dax-garbrook,Dax Garbrook,Track & Field,Ethiopia distance kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+lennox-oakstead,Lennox Oakstead,Track & Field,Great Britain distance kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ezra-kelwell,Ezra Kelwell,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+yara-dalby,Yara Dalby,Track & Field,Sweden pole vault kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+landry-lindby,Landry Lindby,Track & Field,Venezuela triple jump kit,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+selah-kirkton,Selah Kirkton,Track & Field,USA track singlet,track_singlet,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+elric-ingleden,Elric Ingleden,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+imara-kelcroft,Imara Kelcroft,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+lachlan-pellthorpe,Lachlan Pellthorpe,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+willa-morcroft,Willa Morcroft,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+noa-fenton,Noa Fenton,Swimming,Australia swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jasper-prysby,Jasper Prysby,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+brooks-freyden,Brooks Freyden,Swimming,Great Britain swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+quentin-kessholt-sarah-sj-str,Quentin Kessholt,Swimming,Sweden swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+linus-veycroft,Linus Veycroft,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ulric-ulmthorpe,Ulric Ulmthorpe,Swimming,USA swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+brennan-kirkvale,Brennan Kirkvale,Swimming,East Germany swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+leander-uxworth,Leander Uxworth,Swimming,Russia swim kit,swim_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+calla-inglemore,Calla Inglemore,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+thaddeus-quillwin,Thaddeus Quillwin,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+kofi-lomwood,Kofi Lomwood,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+rafferty-rosbrook,Rafferty Rosbrook,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+xiomara-prycroft,Xiomara Prycroft,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+fenwick-woldemere,Fenwick Woldemere,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+lorcan-rosworth,Lorcan Rosworth,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+farah-aberner,Farah Aberner,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ivo-halwood,Ivo Halwood,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+osric-draow,Osric Draow,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+rafferty-norton,Rafferty Norton,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+finnian-nevford,Finnian Nevford,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+kai-radton,Kai Radton,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+vesper-lomcombe-bj-rn-borg,Vesper Lomcombe,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+bram-vancecombe,Bram Vancecombe,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+declan-talline-iga-wi-tek,Declan Talline,Tennis,Tennis kit,tennis_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+bayo-hollinline,Bayo Hollinline,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+remy-ellingvale-nadia-com-ne,Remy Ellingvale,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+declan-ivesow,Declan Ivesow,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+lachlan-vancecombe,Lachlan Vancecombe,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+quillon-kirkcombe,Quillon Kirkcombe,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+kieran-pellard,Kieran Pellard,Gymnastics,Gymnastics singlet,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+juno-stanstead,Juno Stanstead,Gymnastics,Gymnastics singlet,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+bastian-laring,Bastian Laring,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+corbin-halson,Corbin Halson,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+wren-uxgate,Wren Uxgate,Gymnastics,Gymnastics leotard,gymnastics_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+marisol-veyham,Marisol Veyham,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+paloma-sablener,Paloma Sablener,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+eira-jasner,Eira Jasner,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ardell-grimworth,Ardell Grimworth,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+femi-cresshurst,Femi Cresshurst,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+beckett-dalgate,Beckett Dalgate,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+orrin-ivesston,Orrin Ivesston,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+anders-falard,Anders Falard,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+tamsin-hollinbrook-annika-s-ren,Tamsin Hollinbrook,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+anouk-sablemere,Anouk Sablemere,Golf,Golf polo,golf_polo,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+corbin-cressow,Corbin Cressow,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ines-oakwell,Ines Oakwell,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+magnus-cressow-tadej-poga-a,Magnus Cressow,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+santi-veyster,Santi Veyster,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+tamsin-thorncombe,Tamsin Thorncombe,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+teodor-radford,Teodor Radford,Cycling,Cycling jersey,cycling_jersey,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+talia-kirkvale,Talia Kirkvale,Motorsport,Open-wheel racing suit,racing_suit,44,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+teodor-dravale,Teodor Dravale,Motorsport,Open-wheel racing suit,racing_suit,1,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+paulo-calmere,Paulo Calmere,Motorsport,Open-wheel racing suit,racing_suit,12,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ivo-orldale,Ivo Orldale,Motorsport,Open-wheel racing suit,racing_suit,1,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+neve-oakholt,Neve Oakholt,Motorsport,Open-wheel racing suit,racing_suit,14,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+thaddeus-ingleford,Thaddeus Ingleford,Motorsport,Stock-car racing suit,racing_suit,3,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+declan-kessard,Declan Kessard,Motorsport,Stock-car racing suit,racing_suit,43,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ambrose-radline,Ambrose Radline,Snow Sports,Ski racing suit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+quinn-oakby,Quinn Oakby,Snow Sports,Ski racing suit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ren-galeton,Ren Galeton,Snow Sports,Ski racing suit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+linus-grimard,Linus Grimard,Snow Sports,Ski racing suit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+hollis-norstead,Hollis Norstead,Snow Sports,Snowboarding kit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+liora-treridge,Liora Treridge,Snow Sports,Snowboarding kit,winter_sport_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+willa-oakworth,Willa Oakworth,Cricket,India cricket uniform,cricket_uniform,10,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ilan-quillworth,Ilan Quillworth,Cricket,India cricket uniform,cricket_uniform,18,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+sloane-vancesby,Sloane Vancesby,Cricket,India cricket uniform,cricket_uniform,7,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+vaughn-lindmont,Vaughn Lindmont,Cricket,Australia cricket uniform,cricket_uniform,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+anouk-treman,Anouk Treman,Cricket,West Indies cricket uniform,cricket_uniform,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+ardell-larer,Ardell Larer,Cricket,Australia cricket uniform,cricket_uniform,23,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+landry-cressline,Landry Cressline,Cricket,Australia cricket uniform,cricket_uniform,8,jersey_or_race,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+hollis-jorridge,Hollis Jorridge,Other Sports,Wrestling singlet,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+paloma-taldale,Paloma Taldale,Other Sports,Multi-sport retro athletic kit,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+wade-fenwood,Wade Fenwood,Other Sports,Sumo mawashi,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jonah-mabwood,Jonah Mabwood,Other Sports,Judo gi,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+zadie-woldestead-mija-n-l-pez,Zadie Woldestead,Other Sports,Wrestling singlet,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING
+jonah-rookson,Jonah Rookson,Other Sports,Surfing wetsuit,specialty_kit,,none_or_event_specific,NEEDS_REVIEW,NOT_SCORED,NOT_ASSIGNED,PENDING

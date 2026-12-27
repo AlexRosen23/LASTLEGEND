@@ -40,11 +40,11 @@ console.log('V15: safely encoded/validated public challenge links and actions pa
  const linkFor=p=>'#/play?llchallenge='+api.encode(p);
 
  // A link with current team players is opened before their rosters have loaded.
- const early=page({hash:linkFor({v:1,s:7,a:'RUINS',m:'BALANCED',r:['a','active-nba-1']}),ids:['a'],rostersReady:false});
+ const early=page({hash:linkFor({v:1,s:7,a:'RUINS',m:'BALANCED',r:['a','active-hbl-1']}),ids:['a'],rostersReady:false});
  early.opts.selected=[];
  assert.doesNotMatch(early.els['size-status'].textContent,/invalid/i,'not refused while the rosters are loading');
- early.opts.profiles.set('active-nba-1',{});early.opts.rostersReady=true;early.fire('lastlegend:rosters');
- assert.deepEqual([...early.opts.selected],['a','active-nba-1'],'loaded once the rosters are in');
+ early.opts.profiles.set('active-hbl-1',{});early.opts.rostersReady=true;early.fire('lastlegend:rosters');
+ assert.deepEqual([...early.opts.selected],['a','active-hbl-1'],'loaded once the rosters are in');
  assert.equal(early.els.seed.value,'7');
 
  // A link that really is unusable says so where it can be seen.

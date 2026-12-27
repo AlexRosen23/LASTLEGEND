@@ -6,8 +6,8 @@ from pathlib import Path
 import json,sys,time,hashlib,statistics,collections,unittest,datetime
 from engine.simulation import Simulation,ROOT
 
-ROSTER_A=['lebron-james','michael-jordan','kobe-bryant','tom-brady','tyreek-hill','lionel-messi','usain-bolt','mike-tyson','muhammad-ali','michael-phelps','serena-williams','simone-biles']
-ROSTER_B=['tyrese-haliburton','aaron-judge','lebron-james','michael-jordan','tom-brady','mike-tyson','usain-bolt','kobe-bryant','simone-biles','michael-phelps','serena-williams','muhammad-ali']
+ROSTER_A=['cassius-veyner','dario-brackster','odessa-sablemore','jensen-corrstead','merritt-branmont','kieran-lommont','avalon-quenmere','tobiah-thorning','sloane-caling','elric-ingleden','calla-inglemore','bayo-hollinline']
+ROSTER_B=['jarrah-thornline','tomas-jorford','cassius-veyner','dario-brackster','jensen-corrstead','tobiah-thorning','avalon-quenmere','odessa-sablemore','bayo-hollinline','elric-ingleden','calla-inglemore','sloane-caling']
 
 def main():
     root=ROOT
@@ -27,7 +27,7 @@ def main():
                     bad+=1;continue
                 count+=1;winners[r['winner']]+=1;ticks.append(r['ticks']);events.append(r['event_count']);hazards+=sum(e['type']=='ZONE_EXPOSURE' for e in r['events']);fights+=sum(e['type'] in ('SKIRMISH','FINALE_ENGAGEMENT') for e in r['events'])
             combos.append({'arena':arena,'mode':mode,'matches':25,'completed':sum(winners.values()),'failed':bad,'different_winners':len(winners), 'mean_ticks':round(statistics.mean(ticks),1) if ticks else None,'mean_events':round(statistics.mean(events),1) if events else None,'hazard_events':hazards,'fight_events':fights,'winner_counts':dict(winners.most_common())})
-    summary['smoke_batch']={'requested':300,'completed':count,'failed':sum(c['failed'] for c in combos),'elapsed_seconds':round(time.monotonic()-t0,2),'cohorts':'Alternating original 12 vs requested Haliburton/Judge lineup','max_ticks_for_smoke':110,'arena_mode_cells':combos,'warning':'This is a correctness/replayability smoke run, not statistical balance validation. Production gate >=1,000 per cell for several rosters.'}
+    summary['smoke_batch']={'requested':300,'completed':count,'failed':sum(c['failed'] for c in combos),'elapsed_seconds':round(time.monotonic()-t0,2),'cohorts':'Alternating original 12 vs requested Thornline/Jorford lineup','max_ticks_for_smoke':110,'arena_mode_cells':combos,'warning':'This is a correctness/replayability smoke run, not statistical balance validation. Production gate >=1,000 per cell for several rosters.'}
     summary['data']={'profiles':len(json.loads((root/'data'/'athletes_252.json').read_text())['athletes']),'signature_perks':len(json.loads((root/'data'/'signature_perks_252.json').read_text())['perks']),'verified_appearance_numbers':2,'ratings_independently_verified':0}
     summary['pass']=results.wasSuccessful() and summary['smoke_batch']['failed']==0 and count==300
     (root/'reports'/'validation_summary.json').write_text(json.dumps(summary,indent=2)+'\n')

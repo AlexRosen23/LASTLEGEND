@@ -12,13 +12,13 @@ vm.runInNewContext(script,ctx,{filename:'battle-vision-v19.js'});
 const layout=window.LastLegendBattleVision.layoutLabels;
 assert.equal(typeof layout,'function');
 const examples=[
- {id:'lebron',name:'LeBron James',x:250,y:170,priority:20},
- {id:'biles',name:'Simone Biles',x:266,y:170,priority:50},
- {id:'tyson',name:'Mike Tyson',x:251,y:185,priority:100},
- {id:'serena',name:'Serena Williams',x:280,y:180,priority:40},
- {id:'phelps',name:'Michael Phelps',x:285,y:197,priority:10},
- {id:'messi',name:'Lionel Messi',x:210,y:190,priority:20},
- {id:'jordan',name:'Michael Jordan',x:255,y:135,priority:65}
+ {id:'lebron',name:'Cassius Veyner',x:250,y:170,priority:20},
+ {id:'biles',name:'Bayo Hollinline',x:266,y:170,priority:50},
+ {id:'tyson',name:'Tobiah Thorning',x:251,y:185,priority:100},
+ {id:'serena',name:'Calla Inglemore',x:280,y:180,priority:40},
+ {id:'phelps',name:'Elric Ingleden',x:285,y:197,priority:10},
+ {id:'messi',name:'Kieran Lommont',x:210,y:190,priority:20},
+ {id:'jordan',name:'Dario Brackster',x:255,y:135,priority:65}
 ];
 for(const bounds of [[0,0,620,390],[150,100,350,220]]){
  const labels=layout(examples,bounds,8);
@@ -37,7 +37,7 @@ for(const bounds of [[0,0,620,390],[150,100,350,220]]){
  }
  assert.equal(JSON.stringify(labels),JSON.stringify(layout(examples,bounds,8)),'determinism');
 }
-assert(window.LastLegendBattleVision.abbr('Mike Tyson')==='Tyson');
-assert(window.LastLegendBattleVision.abbr('LeBron James — Lakers 2013')==='James');
+assert(window.LastLegendBattleVision.abbr('Tobiah Thorning')==='Thorning');
+assert(window.LastLegendBattleVision.abbr('Cassius Veyner — Emberhawks 2013')==='Veyner');
 assert(window.LastLegendBattleVision.abbr('Supercalifragilisticexpialidocious').length<=15);
 console.log('V19 BATTLE VISION PASS: collision free labels, adaptive camera bounds, priority and reduced motion');

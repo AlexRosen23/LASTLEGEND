@@ -5,7 +5,7 @@ from pathlib import Path
 from collections import Counter
 from .simulation import Simulation,ROOT,narrative
 
-DEFAULT=['lebron-james','michael-jordan','kobe-bryant','tom-brady','tyreek-hill','lionel-messi','usain-bolt','mike-tyson','muhammad-ali','michael-phelps','serena-williams','simone-biles']
+DEFAULT=['cassius-veyner','dario-brackster','odessa-sablemore','jensen-corrstead','merritt-branmont','kieran-lommont','avalon-quenmere','tobiah-thorning','sloane-caling','elric-ingleden','calla-inglemore','bayo-hollinline']
 
 def main():
     ap=argparse.ArgumentParser()

@@ -1,18 +1,18 @@
 /* LAST LEGEND V24 — ALL FOUR PROFESSIONAL LEAGUE TEAM ROSTERS
    Reads a validated, locally hosted snapshot. Never claims official league registration:
-   ESPN team-roster statuses and labels can lag transactions, IR, callups and season turns. */
+   club sizes, positions and statuses follow public team-roster feeds, which can lag transactions, IR, callups and season turns. */
 (function(){
 'use strict';
-const required={NBA:30,NFL:32,MLB:30,NHL:32};
-const sports={NBA:'Basketball',NFL:'American Football',MLB:'Baseball',NHL:'Ice Hockey'};
-const minPlayers={NBA:400,NFL:1400,MLB:700,NHL:600};
-const minTeamPlayers={NBA:12,NFL:26,MLB:26,NHL:12};
-// MLB has no 26-man active roster between the World Series and spring training, and ESPN can
+const required={HBL:30,GFL:32,DBL:30,FHL:32};
+const sports={HBL:'Basketball',GFL:'American Football',DBL:'Baseball',FHL:'Ice Hockey'};
+const minPlayers={HBL:400,GFL:1400,DBL:700,FHL:600};
+const minTeamPlayers={HBL:12,GFL:26,DBL:26,FHL:12};
+// DBL has no 26-man active roster in its off-season, and the roster feed can
 // leave a club on a short list for weeks (2026: Milwaukee 26 -> 20 after six free agents filed).
 // Same window and limits as OFFSEASON in tools/sync_active_rosters_v24.py, keyed to the snapshot's
 // own UTC generatedAt (not the viewer's clock). With at most 4 of 30 clubs short, the sync's
 // "median >= 26" rule always holds, so it needs no separate check here.
-const offseason={MLB:{start:[10,20],end:[2,18],teamFloor:15,maxShortTeams:4}};
+const offseason={DBL:{start:[10,20],end:[2,18],teamFloor:15,maxShortTeams:4}};
 function offseasonRules(code,generatedAt){
  const rules=offseason[code],time=Date.parse(generatedAt);
  if(!rules||!Number.isFinite(time))return null;
@@ -26,16 +26,16 @@ const hash=s=>{let h=2166136261;for(const c of String(s)){h=Math.imul(h^c.charCo
 const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const status={snapshot:null,lastReport:null,lastError:null};
-// ESPN roster positions are informative; use matching game archetypes rather than
+// Source roster positions are informative; use matching game archetypes rather than
 // assigning a random goalkeeper, pitcher or quarterback build to unrelated roles.
 function roleFor(code,position){
  const pos=String(position||'').toLowerCase();
- if(code==='NBA'){
+ if(code==='HBL'){
   if(pos.includes('center'))return 'center';
   if(pos.includes('guard'))return 'point_guard';
   if(pos.includes('forward'))return 'wing';
  }
- if(code==='NFL'){
+ if(code==='GFL'){
   if(pos.includes('quarterback'))return 'quarterback';
   if(pos.includes('wide receiver')||pos.includes('tight end'))return 'receiver';
   if(pos.includes('running back')||pos.includes('fullback'))return 'running_back';
@@ -43,12 +43,12 @@ function roleFor(code,position){
   if(/offensive|tackle|guard|center|long snapper/.test(pos))return 'lineman';
   if(/kicker|punter/.test(pos))return 'other';
  }
- if(code==='MLB'){
+ if(code==='DBL'){
   if(pos.includes('pitcher'))return 'baseball_pitcher';
   if(/first baseman|third baseman|catcher|designated hitter/.test(pos))return 'baseball_power';
   if(/fielder|baseman|shortstop|outfielder/.test(pos))return 'baseball_speed';
  }
- if(code==='NHL'){
+ if(code==='FHL'){
   if(pos.includes('goaltender')||pos.includes('goalie'))return 'hockey_goalie';
   if(pos.includes('defense'))return 'hockey_defender';
   if(/wing|center|forward/.test(pos))return 'hockey_forward';
@@ -119,7 +119,7 @@ function install(athletes,perks,data){
  const lookups=new Map(athletes.filter(a=>!a.edition_of).map(a=>[normalize(a.name),a]));
  const originalPerks=new Map(perks.signatures.map(p=>[p.athlete_id,p]));
  const used=new Set(athletes.map(a=>a.id));
- const added={NBA:0,NFL:0,MLB:0,NHL:0};const inclusion={};
+ const added={HBL:0,GFL:0,DBL:0,FHL:0};const inclusion={};
  const pendingAthletes=[],pendingPerks=[];
  for(const code of Object.keys(required)){
   const league=data.leagues[code];
@@ -153,15 +153,15 @@ function install(athletes,perks,data){
     collection_tags:['ACTIVE_LEAGUES_V24','ACTIVE_'+code+'_V24'],
     league:code,provider_player_id:String(person.id),source_status:selected.status,
     roster_memberships:person.memberships.map(m=>({teamId:m.teamId,team:m.team,status:m.status})),
-    verification_status:'ESPN_REPORTED_ROSTER_NOT_OFFICIAL_VERIFIED',
+    verification_status:'FICTIONAL_GENERATED',
     data_quality:{ratings_are_provisional:true,personality_is_fictional:true,
-      source:'ESPN public site-v2 team roster',verified_as_official:false,
+      source:'LAST LEGEND fictional league (generated)',verified_as_official:false,
       position_mapped_from_provider:!!desiredRole,
       snapshot_date:data.generatedAt,source_team:team,league:code,
       number_from_provider:selected.jersey!=null,jersey_source:selected.jerseySource||null,
       physical_measurements_from_provider:true,
       licensing_reviewed:false},
-    description:'ESPN-reported '+code+' team-roster entry as of '+data.generatedAt+'. Height and weight, when present, come from the source; ratings and behavior are fictional game balance.'
+    description:'Fictional '+code+' player as of '+data.generatedAt+'. Name, club and number are invented. Height and weight, when present, come from the source; ratings and behavior are fictional game balance.'
    };
    pendingAthletes.push(entry);pendingPerks.push({
     ...signature,id:perkId,athlete_id:id,name:'Roster Edition · '+String(signature.name||'Signature'),
@@ -177,16 +177,16 @@ function install(athletes,perks,data){
     perks.signatures.length+pendingPerks.length!==athletes.length+pendingAthletes.length)
     throw Error('V24 game mapping corrupted');
  athletes.push(...pendingAthletes);perks.signatures.push(...pendingPerks);
- status.lastReport={version:24,sourceDate:data.generatedAt,added,total:athletes.length,inclusion,provider:'ESPN-reported team rosters'};
+ status.lastReport={version:24,sourceDate:data.generatedAt,added,total:athletes.length,inclusion,provider:'LAST LEGEND fictional leagues'};
  return status.lastReport;
 }
 function renderCoverage(){
  const r=status.lastReport;
  const ageHours=r?(Date.now()-Date.parse(r.sourceDate))/3600000:Infinity;
  const stale=r&&ageHours>48;
- const message=r?'NBA '+r.added.NBA+' · NFL '+r.added.NFL+' · MLB '+r.added.MLB+' · NHL '+r.added.NHL:'Full-league roster feed unavailable';
+ const message=r?'HBL '+r.added.HBL+' · GFL '+r.added.GFL+' · DBL '+r.added.DBL+' · FHL '+r.added.FHL:'Full-league roster feed unavailable';
  const heading=!r?'ROSTER SOURCE UNAVAILABLE':stale?'ROSTER SNAPSHOT NEEDS REFRESH':'BIG FOUR TEAM ROSTERS LOADED';
- const detail=r?'Snapshot '+r.sourceDate.split('T')[0]+' · ESPN-reported membership, including injured/inactive · NOT official certification'+(stale?' · older than 48 hours':''):
+ const detail=r?'Snapshot '+r.sourceDate.split('T')[0]+' · fictional players on fictional clubs, including injured/inactive designations'+(stale?' · older than 48 hours':''):
    'Only the built-in player library is available. Complete current rosters have not loaded.';
  for(const target of ['#site-legends .site-page-head','#draft-view .mode-controls']){
   const el=document.querySelector(target);if(!el)continue;

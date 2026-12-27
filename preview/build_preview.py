@@ -5,7 +5,7 @@ from pathlib import Path
 import json,html
 ROOT=Path(__file__).resolve().parents[1]
 ATHLETES={a['id']:a for a in json.loads((ROOT/'data'/'athletes_252.json').read_text())['athletes']}
-GAME=json.loads((ROOT/'examples'/'haliburton_judge_match.json').read_text())
+GAME=json.loads((ROOT/'examples'/'thornline_jorford_match.json').read_text())
 KITS={'Basketball':('#EFC153','#F8E9C0'),'Baseball':('#A4D4EF','#E8F3F9'),'American Football':('#B5A4E8','#D9CBF2'),'Association Football':('#B4E7B9','#D4F5D5'), 'Boxing & MMA':('#DF8B85','#F4D2C7')}
 
 def stick(x,name,number,outfit,color,bg):
@@ -29,12 +29,12 @@ def stick(x,name,number,outfit,color,bg):
   <text x="{x}" y="251" font-size="13" font-weight="700" fill="#F5F7FC" text-anchor="middle">{short}</text>
   </g>'''
 
-items=[ATHLETES[i] for i in ['tyrese-haliburton','aaron-judge','mike-tyson']]
+items=[ATHLETES[i] for i in ['jarrah-thornline','tomas-jorford','tobiah-thorning']]
 parts=[]
 for i,a in enumerate(items):
     color=KITS.get(a['sport'],('#DBAEEC','#F2DEFA'))[0]
     parts.append(stick(132+228*i,a['display_name'],a['appearance']['display_number'],a['appearance']['outfit_type'],color,''))
-svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-label="Last Legend stick-figure encounter showing Haliburton, Judge and Tyson">
+svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-label="Last Legend stick-figure encounter showing Thornline, Jorford and Thorning">
 <rect width="720" height="310" rx="18" fill="#1B2E27"/><path d="M0 195 Q190 155 365 192 T720 190" stroke="#294F3D" stroke-width="56" fill="none"/>
 <text x="27" y="34" font-size="15" font-weight="800" fill="#EBF5EE">LAST LEGEND / ENCOUNTER SPRITES</text>{''.join(parts)}
 <text x="360" y="293" font-size="11" text-anchor="middle" fill="#A8C6B5">Illustrative unbranded kits · sourced #0 and #99 · boxing has no invented jersey number</text></svg>'''
@@ -61,8 +61,8 @@ page=r'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="
 <section class="encounter"><div class="label">Interaction scene / Sport-accurate outfit types / only verified numbers</div><div id="figures" class="figures"></div><div id="story" class="story"></div><div id="reason" class="note"></div></section>
 </main><aside class="feed"><div class="label">Committed event timeline</div><div id="feed"></div></aside></div>
 <footer>OFFLINE REPLAY PROTOTYPE · Recorded outcomes are fixed; the headless simulator runs separately. Ratings and most uniform numbers remain provisional. No team logos or licensed imagery.</footer>
-<script id="replay-data" type="application/json">__DATA__</script><script>
-const G=JSON.parse(document.getElementById('replay-data').textContent);let cursor=0,timer=null;
+<script>
+const G=__DATA__;let cursor=0,timer=null;
 const $=(id)=>document.getElementById(id);$('seed').textContent=G.seed;$('arena').textContent=G.arena;$('seek').max=G.events.length-1;
 const sportColor={Basketball:'#EAC56B',Baseball:'#A6CAE8','American Football':'#BEA2E9','Boxing & MMA':'#ECA18C','Track & Field':'#D7D8D0','Association Football':'#9CDE9B',Swimming:'#86C7EB',Gymnastics:'#E1A3CB',Tennis:'#C1DE93'};
 const ESC=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
