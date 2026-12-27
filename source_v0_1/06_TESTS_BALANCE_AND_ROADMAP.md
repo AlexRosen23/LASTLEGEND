@@ -14,11 +14,11 @@
 - Navigation routes maintain reachable path; collapse closes logical zones, not invisible forced death.
 
 ## Scenario integration tests
-1. Quenmere outruns a slower pursuit on open tiles more often than on waterlogged forest; may still be caught.
-2. Thorning has a credible close-combat advantage over an untrained opponent, but can lose due to fatigue, distance or group dynamics.
-3. Ingleden has genuine water advantage; on land his water signature doesn't activate.
-4. Corrstead can gain value by observing; should not outstrike trained fighters by a "high IQ" magic boost.
-5. Cassius coordinating willing allies beats his isolated coordination performance; no automatic guaranteed win.
+1. Bolt outruns a slower pursuit on open tiles more often than on waterlogged forest; may still be caught.
+2. Tyson has a credible close-combat advantage over an untrained opponent, but can lose due to fatigue, distance or group dynamics.
+3. Phelps has genuine water advantage; on land his water signature doesn't activate.
+4. Brady can gain value by observing; should not outstrike trained fighters by a "high IQ" magic boost.
+5. LeBron coordinating willing allies beats his isolated coordination performance; no automatic guaranteed win.
 6. Jordan/Mamba clutch only in documented late-stage or adverse checks; no universal win bias.
 7. An alliance affects communication, supplies, relationship and possible future choices; cannot form between unseen distant actors.
 8. Simultaneous 3-way cache approach displays all actors and correctly logs winner/transfer.

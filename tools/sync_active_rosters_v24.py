@@ -1,9 +1,6 @@
 #!/usr/bin/env python3
-"""Build the fictional league snapshot the site loads (data/active_rosters_v24.json).
-
-Reads ESPN's public team-roster feeds for club sizes, positions, statuses, heights and weights, then hands the
-capture to tools/fictional_cast.py, which replaces every person, club, abbreviation, jersey number and league
-name with a generated fictional one. Only the fictional snapshot is written; real names never leave this process.
+"""Capture ESPN-reported ACTIVE TEAM ROSTER membership for every NBA/NFL/MLB/NHL franchise.
+Not an assertion of official league registration, daily game eligibility or licensing.
 Fail closed if a team is missing or the feed is anomalously small; never publish partial data.
 Usage: python tools/sync_active_rosters_v24.py --output data/active_rosters_v24.json
 """
@@ -228,7 +225,7 @@ def capture(now:str,delay:float):
                 # with all team entries for source reconciliation.
                 record=athletes.setdefault(person_id,{"id":person_id,"name":item["name"],"memberships":[]})
                 record["memberships"].append({k:v for k,v in item.items() if k not in ("id","name")})
-            print(f"{code:3}  {i+1:2}/{expected} team {team_id:>5} {len(unique):3}",flush=True)
+            print(f"{code:3}  {i+1:2}/{expected} {team.get('displayName'):32} {len(unique):3}",flush=True)
             time.sleep(delay)
         offseason=is_offseason(code,dt.date.fromisoformat(now[:10]),ESPN_OFFSEASON_TYPE if season_types=={ESPN_OFFSEASON_TYPE} else None)
         failures,notices=roster_size_failures(code,sizes,offseason)
@@ -255,17 +252,11 @@ def main():
     parser.add_argument("--delay",type=float,default=.4)
     args=parser.parse_args()
     now=dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00","Z")
-    captured=capture(now,max(0,args.delay))
-    assert all(captured["leagues"][x]["teamCount"]==e[2] for x,e in LEAGUES.items())
-    import sys;sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
-    import fictional_cast
-    real=[p["name"] for lg in captured["leagues"].values() for p in lg["players"]]
-    real+=[t["name"] for lg in captured["leagues"].values() for t in lg["teams"]]
-    result=fictional_cast.fictionalize_snapshot(captured,fictional_cast.Cast.load(forbidden=real))
-    del captured,real
+    result=capture(now,max(0,args.delay))
     file=pathlib.Path(args.output);file.parent.mkdir(parents=True,exist_ok=True)
     serialized=json.dumps(result,separators=(",",":"),ensure_ascii=False)
+    assert all(result["leagues"][x]["teamCount"]==e[2] for x,e in LEAGUES.items())
     assert len(serialized)>100_000
     tmp=file.with_suffix(file.suffix+".tmp");tmp.write_text(serialized,encoding="utf-8");tmp.replace(file)
-    print("SUCCESS (fictional):",{k:(v["teamCount"],v["playerCount"]) for k,v in result["leagues"].items()},"bytes",len(serialized))
+    print("SUCCESS:",{k:(v["teamCount"],v["playerCount"]) for k,v in result["leagues"].items()},"bytes",len(serialized))
 if __name__=="__main__":main()

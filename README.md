@@ -8,8 +8,8 @@ out on a 2D map with commentary and a champion screen. It is a static site with 
 
 ## What it does
 
-- **Draft a battle.** Choose 2 to 100 contestants from a built-in library of 1,664 entries (plus current HBL, GFL,
-  DBL and FHL team rosters) and pick one of 4 seeded arenas and 3 randomness modes.
+- **Draft a battle.** Choose 2 to 100 contestants from a built-in library of 1,664 entries (plus current NBA, NFL,
+  MLB and NHL team rosters) and pick one of 4 seeded arenas and 3 randomness modes.
 - **Deterministic simulation.** Fights, alliances, supply runs and a shrinking storm are decided by a seeded
   simulation, so the same seed and lineup always give the same match and exactly one champion.
 - **Replay with a story.** The finished match is replayed with camera modes, live leaderboards and captions
@@ -28,16 +28,16 @@ replays recorded frames, so presentation can never change a result. Everything r
 
 **[Play LAST LEGEND](https://alexrosen23.github.io/LASTLEGEND/)** (GitHub Pages)
 
-> **All characters are fictional.** Every athlete, mascot, club and league in LAST LEGEND is invented: names
-> are generated deterministically by [`tools/fictional_cast.py`](tools/fictional_cast.py), and looks, clubs,
-> leagues and jersey numbers are generated too. Any resemblance to real people, teams or leagues is
-> coincidental. The project is not affiliated with any league, team, school or athlete.
+> **Not affiliated with or endorsed by any league, team or player. Names and stats are used for reference.** The roster uses real athletes' names, but every rating, personality trait, ability and
+> encounter is game design, not a claim about a real person. The game uses no athlete photos or likenesses and
+> no team or league logos or marks: every look is generated, and team mascots and film or TV characters have
+> invented names. LAST LEGEND is free, with no ads or sales tied to any athlete.
 
 ## At a glance
 
 | | |
 |---|---|
-| **Status** | Working and public. The game (draft, simulation, replay, website pages, local-only extras) is live on GitHub Pages, including the current HBL/GFL/DBL/FHL team rosters (restored on 2026-11-10 by [#28](https://github.com/AlexRosen23/LASTLEGEND/pull/28) after six days of failing to load). Merging to `main` does not update the live site; game files are copied to `gh-pages` separately. Accounts, global leaderboards and multiplayer are not built. |
+| **Status** | Working and public. The game (draft, simulation, replay, website pages, local-only extras) is live on GitHub Pages, including the current NBA/NFL/MLB/NHL team rosters (restored on 2026-11-10 by [#28](https://github.com/AlexRosen23/LASTLEGEND/pull/28) after six days of failing to load). Merging to `main` does not update the live site; game files are copied to `gh-pages` separately. Accounts, global leaderboards and multiplayer are not built. |
 | **Stack** | Vanilla JavaScript, HTML, CSS and SVG (one static page plus 29 feature modules); Python 3.12 for the reference engine, roster tooling and browser tests (Playwright); Node 22+ for the feature tests; GitHub Actions and GitHub Pages |
 | **Run it** | Open the [live site](https://alexrosen23.github.io/LASTLEGEND/), or `./scripts/serve` in the repo root and open http://127.0.0.1:8000 |
 | **Verified** | 2026-11-09 against `main` at `8b4641c`; live site and roster fix re-checked 2026-11-10 against `main` at `d501d53`, whose game files (`index.html`, `identity-lab.html`, `ui/`, `data/roster_v4.json`) are byte-identical to the deployed `gh-pages` branch (`650ec6c`). |
@@ -58,8 +58,8 @@ A game that pretends to answer it has to be careful about three things at once:
 - **The story has to match what happened.** A match with dozens of eliminations needs commentary, and commentary
   is where a game invents things: a knockout nobody threw, a betrayal that wasn't recorded, a jersey number that
   person never wore.
-- **Its cast is fictional.** Since v31 every athlete, club and league is generated, so the game makes no claim about
-  any real person; it still has to be honest about which numbers are game estimates.
+- **It uses real names.** That makes honesty about the data part of the design: which facts are sourced, which
+  are game estimates, and what to show when a fact is not known.
 
 ### Why the obvious approaches fall short
 
@@ -119,9 +119,9 @@ tests listed were run on `main` at `8b4641c`.
 | Seeded challenge links, 16-match analysis, tournaments (4–64), UTC daily match, replay bookmarks and JSON export, local character creator, captions, display settings | Working, device-local only | `tests/test_challenges_v15.cjs`, `tests/test_analytics_v16.cjs`, `tests/test_future_v30.cjs`, `tests/test_browser_future_v30.py`. Nothing is shared between devices. |
 | Optional rivalry AI (opponents remember encounters) | Working, off by default | `tests/test_future_v30.cjs` ("AI opt-in") |
 | Character Identity Lab (roster inspection page) | Working | [`identity-lab.html`](identity-lab.html); `tests/test_v6.cjs`. Live check 2026-11-10: "1203 of 1203 competitors", `data/roster_v4.json` 200, no console errors. |
-| Daily capture of all 124 HBL/GFL/DBL/FHL team rosters from ESPN's public feed | Working | `roster-sync-v24.yml` scheduled run on 2026-11-09 succeeded and published a snapshot to `gh-pages` (5,056 players: HBL 522, GFL 2,567, DBL 1,113, FHL 854). |
-| Current team rosters playable in the game | Working (was broken 2026-11-04 to 11-10) | Live check 2026-11-10: "Big Four team rosters loaded", HBL 522, GFL 2,567, DBL 1,113, FHL 854 from the 2026-11-09 snapshot; 6,720 draftable entries; a 12-contestant match ran to one champion; no console errors, every request 200. Fixed by [#28](https://github.com/AlexRosen23/LASTLEGEND/pull/28) (browser validator now uses the sync's DBL off-season rule). |
-| Python reference engine and CLI (12 contestants, 252-athlete dataset) | Working | `python -m engine.cli --seed 42` (winner `tobiah-thorning`, 792 events, 224 ticks); `tests/test_simulation.py` 15/15 |
+| Daily capture of all 124 NBA/NFL/MLB/NHL team rosters from ESPN's public feed | Working | `roster-sync-v24.yml` scheduled run on 2026-11-09 succeeded and published a snapshot to `gh-pages` (5,056 players: NBA 522, NFL 2,567, MLB 1,113, NHL 854). |
+| Current team rosters playable in the game | Working (was broken 2026-11-04 to 11-10) | Live check 2026-11-10: "Big Four team rosters loaded", NBA 522, NFL 2,567, MLB 1,113, NHL 854 from the 2026-11-09 snapshot; 6,720 draftable entries; a 12-contestant match ran to one champion; no console errors, every request 200. Fixed by [#28](https://github.com/AlexRosen23/LASTLEGEND/pull/28) (browser validator now uses the sync's MLB off-season rule). |
+| Python reference engine and CLI (12 contestants, 252-athlete dataset) | Working | `python -m engine.cli --seed 42` (winner `mike-tyson`, 792 events, 224 ticks); `tests/test_simulation.py` 15/15 |
 | Package validation: unit tests plus a 300-match smoke batch | Working | `python validate_package.py`: `"pass": true`, 31 of 31 unit tests, 300 of 300 matches completed in 9.8 s |
 | Ratings, tendencies and abilities checked against real performance | Not built | All are game estimates by design ([docs/VALIDATION_AND_LIMITS.md](docs/VALIDATION_AND_LIMITS.md)) |
 | Statistical balance validation (≥1,000 seeds per arena and mode) | Not built | Only smoke batches exist |
@@ -165,7 +165,7 @@ python validate_package.py                                     # unit tests + 30
 for f in tests/*.cjs; do node "$f" || echo "FAIL $f"; done      # the Node feature tests
 ```
 
-Expected: the CLI prints the winner, placements, event count and a state hash (seed 42: `tobiah-thorning`, 792
+Expected: the CLI prints the winner, placements, event count and a state hash (seed 42: `mike-tyson`, 792
 events, state hash starting `c4915208`). `validate_package.py` prints `"pass": true` and rewrites
 `reports/validation_summary.json` with the new run.
 
@@ -238,10 +238,8 @@ balance and regression tool, not the game.
 ### The roster feed
 
 [`tools/sync_active_rosters_v24.py`](tools/sync_active_rosters_v24.py) reads all 124 team rosters from ESPN's
-public site API, checks team counts, league minimums and per-team floors (with an DBL off-season rule), then
-passes the capture through [`tools/fictional_cast.py`](tools/fictional_cast.py) and writes one JSON file of
-fictional players on fictional clubs. Club sizes, positions, statuses, heights and weights follow the feed; every
-name, club, abbreviation, jersey number and league name is generated, and real names are never written. The workflow re-checks it, archives it as a build artifact, and commits it to `gh-pages` only if
+public site API, checks team counts, league minimums and per-team floors (with an MLB off-season rule), and writes
+one JSON file. The workflow re-checks it, archives it as a build artifact, and commits it to `gh-pages` only if
 it changed. In the browser, `validate()` checks the schema, every team's declared count against its listed
 players, duplicates and per-team floors, then installs generated game profiles for every player in one step, or
 none at all. Snapshots older than 48 hours get a stale warning.
@@ -269,7 +267,7 @@ small PRs. PRs #1–#21 carry no tool attribution; [#22](https://github.com/Alex
 | V18–V22 | Illustrated arenas and broadcast UI, collision-safe name labels, arena-specific encounter staging, tactical survival policy, terrain-aware routing | [#11](https://github.com/AlexRosen23/LASTLEGEND/pull/11)–[#15](https://github.com/AlexRosen23/LASTLEGEND/pull/15) |
 | V23–V26 rosters | 442 more sports entries; all 124 Big Four team rosters with a daily fail-closed sync; per-team reconciliation and atomic install; sourced heights, weights and jersey numbers | [#16](https://github.com/AlexRosen23/LASTLEGEND/pull/16)–[#19](https://github.com/AlexRosen23/LASTLEGEND/pull/19) |
 | V18–V30 extras and integration | Tournaments, daily match, replay bookmarks, rivalry AI, local creator, data export, captions, display settings; merged into `main` without losing the later roster and replay fixes | [#10](https://github.com/AlexRosen23/LASTLEGEND/pull/10), [#20](https://github.com/AlexRosen23/LASTLEGEND/pull/20), [#21](https://github.com/AlexRosen23/LASTLEGEND/pull/21) |
-| Maintenance | Remove a stale test; season-aware DBL guard in the sync; a scoped gitleaks allowlist; README; `validate_package.py` from a clean checkout | [#22](https://github.com/AlexRosen23/LASTLEGEND/pull/22)–[#26](https://github.com/AlexRosen23/LASTLEGEND/pull/26) |
+| Maintenance | Remove a stale test; season-aware MLB guard in the sync; a scoped gitleaks allowlist; README; `validate_package.py` from a clean checkout | [#22](https://github.com/AlexRosen23/LASTLEGEND/pull/22)–[#26](https://github.com/AlexRosen23/LASTLEGEND/pull/26) |
 
 The game is published by committing files to `gh-pages` separately from `main` (59 owner commits there, the
 game deploys all on 2026-10-23), plus a bot commit from the roster workflow whenever the snapshot changes.
@@ -293,9 +291,9 @@ by what, and the owner's manual deploy step.
   relative to V8 for the same seed, and the release notes say so.
 - **Presentation can't touch outcomes.** Features from V6 on were written as "no simulation, combat, scoring
   or roster changes" where possible, so the large visual changes could ship without re-balancing.
-- **A fictional league built on a real roster shape.** ESPN's public feed gives every club's size, positions,
-  heights and weights in one format. The game keeps that shape and replaces every identity with a generated one
-  (v31), so the leagues feel complete without using anyone's name.
+- **ESPN's public feed, labelled as such.** It lists every team in one consistent format, but it is a provider's
+  view, not the leagues' own records. The docs and the site call it "ESPN-reported" and say it is not official
+  league registration.
 - **Device-local extras, no backend.** Challenges, tournaments, history and the creator use the URL and
   `localStorage`. The roadmap rules out global leaderboards or accounts until there is real storage, moderation
   and abuse protection.
@@ -304,12 +302,12 @@ by what, and the owner's manual deploy step.
 
 | Problem | What happened | Fix |
 |---|---|---|
-| DBL off-season broke the roster sync | `roster-sync-v24` failed every day from 2026-10-30: Milwaukee listed 20 players after the World Series, below the flat floor of 26. The data was real; DBL has no 26-man roster in the off-season. | An off-season rule for DBL: at least 15 per club, at most 4 short clubs, league median still ≥ 26, and a `NOTICE` line per short club ([#23](https://github.com/AlexRosen23/LASTLEGEND/pull/23)). Only the Python side was changed, which caused the bug below. |
-| The browser rejects the snapshot the sync now accepts | From 2026-11-04 every published snapshot had Milwaukee at 20. `ui/active-rosters-v24.js` still required 26 per DBL club, so the whole feed failed closed on the live site for six days. The unit test used a synthetic in-season fixture, so it didn't catch this. | The browser validator got the same off-season rule ([#28](https://github.com/AlexRosen23/LASTLEGEND/pull/28)), deployed to `gh-pages` on 2026-11-10. The roster workflow now also runs every new snapshot through the browser's own validator before publishing (`tools/check_roster_snapshot_v24.cjs`). |
+| MLB off-season broke the roster sync | `roster-sync-v24` failed every day from 2026-10-30: Milwaukee listed 20 players after the World Series, below the flat floor of 26. The data was real; MLB has no 26-man roster in the off-season. | An off-season rule for MLB: at least 15 per club, at most 4 short clubs, league median still ≥ 26, and a `NOTICE` line per short club ([#23](https://github.com/AlexRosen23/LASTLEGEND/pull/23)). Only the Python side was changed, which caused the bug below. |
+| The browser rejects the snapshot the sync now accepts | From 2026-11-04 every published snapshot had Milwaukee at 20. `ui/active-rosters-v24.js` still required 26 per MLB club, so the whole feed failed closed on the live site for six days. The unit test used a synthetic in-season fixture, so it didn't catch this. | The browser validator got the same off-season rule ([#28](https://github.com/AlexRosen23/LASTLEGEND/pull/28)), deployed to `gh-pages` on 2026-11-10. The roster workflow now also runs every new snapshot through the browser's own validator before publishing (`tools/check_roster_snapshot_v24.cjs`). |
 | Replay captions behind the players | Group-clash titles and action text rendered under player sprites. | Moved the overlay and captions up the stacking order, with Chromium checks of the effective `z-index` on desktop and phone ([#20](https://github.com/AlexRosen23/LASTLEGEND/pull/20)). |
 | Integrating two lines of work | The V18–V30 review batch ([#10](https://github.com/AlexRosen23/LASTLEGEND/pull/10)) was built in parallel with the V18–V26 releases and had older copies of shared files. | A merge commit that kept the newer `index.html`, spectator, profile and test fixtures, hardened the optional roster import, and kept both parents ([#21](https://github.com/AlexRosen23/LASTLEGEND/pull/21)). Tests were updated for the 12 added career editions. |
 | Stale tests | `tests/test_v3_rules.cjs` read a file that didn't exist and checked a V3 page shape. Later, three scratch scripts made `validate_package.py` fail on a fresh clone, and Playwright wasn't declared. | Removed them; added `requirements-dev.txt` ([#22](https://github.com/AlexRosen23/LASTLEGEND/pull/22), [#26](https://github.com/AlexRosen23/LASTLEGEND/pull/26)). |
-| A racehorse tripped the secret scanner | gitleaks read the athlete id after `'midnight-lantern'` as an API key. | A `.gitleaks.toml` allowlist scoped to one rule, one file and one exact id; a copy with a real-looking key is still caught ([#24](https://github.com/AlexRosen23/LASTLEGEND/pull/24)). |
+| A racehorse tripped the secret scanner | gitleaks read the athlete id after `'secretariat'` as an API key. | A `.gitleaks.toml` allowlist scoped to one rule, one file and one exact id; a copy with a real-looking key is still caught ([#24](https://github.com/AlexRosen23/LASTLEGEND/pull/24)). |
 | Count drift in docs | V4 was first documented as 1,178 entries; the real count was 1,203. | Corrected in `ebce93a` and `55822dc`. The page counters then drifted too (1,203 / 1,645 / 1,652 while 1,664 were loaded): each was written once while the library was still growing. They now refresh whenever entries are added (`refreshCatalogCounts()` in `ui/spectator-v7.js`, `tests/test_catalog_counts.cjs`). |
 | An alternate website build | A second V8 website draft failed its browser test. | Closed in favour of the tested one ([#5](https://github.com/AlexRosen23/LASTLEGEND/pull/5)). |
 
@@ -335,7 +333,7 @@ matches in each of 12 arena × mode cells with two fixed 12-athlete lineups. It 
 replayability, not balance: its own output says a balance claim needs at least 1,000 seeds per cell.
 
 **Roster snapshot, 2026-11-09.** `data/active_rosters_v24.json` on `gh-pages`, generated 21:27 UTC by the
-scheduled workflow: 124 teams, 5,056 players (HBL 522 on 30 teams, GFL 2,567 on 32, DBL 1,113 on 30, FHL 854
+scheduled workflow: 124 teams, 5,056 players (NBA 522 on 30 teams, NFL 2,567 on 32, MLB 1,113 on 30, NHL 854
 on 32). The October capture recorded in
 [docs/ROSTER_V25_COVERAGE_AND_LIMITS.md](docs/ROSTER_V25_COVERAGE_AND_LIMITS.md) had 5,043.
 
@@ -356,20 +354,23 @@ different winners. It is a game-model output from a small sample, not a predicti
 - **The page is heavy.** `index.html` is 1.58 MB with the roster inlined, plus 29 scripts and 16 stylesheets.
 - **Captions are template text** and occasionally read awkwardly (one seen on 2026-11-09: "By the beside a
   river"). They stay tied to recorded events.
-- **Jersey numbers are generated.** Since v31 every number shown is generated per player; the dated real-team
-  jersey evidence file was retired.
+- **Hand-verified jersey overrides expire.** The 34 entries in `data/verified_jersey_v26.json` were last checked
+  against the teams' official roster pages on 2026-11-16 (the original 7 all confirmed, plus 27 practice-squad and
+  active NFL players ESPN listed without a number on the Falcons, Bengals, Dolphins, Jets and Seahawks pages). The
+  limit is 30 days, so from 2026-12-17 the sync stops applying them until they are re-checked. An override only
+  fills a number ESPN's team roster leaves blank, and only when ESPN's name and team match the entry exactly.
 - **Three browser tests are flaky under load** (see Testing and CI).
-- **Rights.** Names, clubs, leagues and mascots are fictional (v31). Club colour palettes are still loosely based on
-  real ones; review them before any commercial use ([docs/VALIDATION_AND_LIMITS.md](docs/VALIDATION_AND_LIMITS.md)).
-- **Git history still has the old real-name data.** v31 changed the current files and the live site, not past
-  commits.
+- **Rights.** Names, team colours and mascot depictions are provisional. They would need a rights review before
+  any commercial use ([docs/VALIDATION_AND_LIMITS.md](docs/VALIDATION_AND_LIMITS.md)).
 - **Everything social is local.** Challenges, tournaments, history and created characters live on one device.
 
 ### Next steps, highest value first
 
-1. Run the planned balance study: at least 1,000 seeds per arena and mode across several lineups, with
+1. Re-check the 34 hand-verified jersey numbers against the teams' official roster pages before 2026-12-17, or
+   accept that ESPN's own numbers (or none) are shown after that.
+2. Run the planned balance study: at least 1,000 seeds per arena and mode across several lineups, with
    confidence intervals ([docs/VALIDATION_AND_LIMITS.md](docs/VALIDATION_AND_LIMITS.md)).
-2. Move the inlined roster into a lazily loaded JSON file to cut the first load.
+3. Move the inlined roster into a lazily loaded JSON file to cut the first load.
 
 ## Repository map
 

@@ -1,4 +1,4 @@
-name: Sync complete HBL GFL DBL FHL team rosters
+name: Sync complete NBA NFL MLB NHL team rosters
 on:
   workflow_dispatch:
   schedule:
@@ -40,8 +40,8 @@ jobs:
           python - <<'PY'
           import json
           d=json.load(open('data/active_rosters_v24.json'))
-          counts={'HBL':30,'GFL':32,'DBL':30,'FHL':32}
-          minimums={'HBL':400,'GFL':1400,'DBL':700,'FHL':600}
+          counts={'NBA':30,'NFL':32,'MLB':30,'NHL':32}
+          minimums={'NBA':400,'NFL':1400,'MLB':700,'NHL':600}
           for league,n in counts.items():
               source=d['leagues'][league]
               assert source['teamCount']==n

@@ -67,13 +67,13 @@ Narrative is not allowed to introduce facts. `SceneEvent` schema:
 ```
 {
   "event_id": "e-00134", "tick": 33, "type": "CHASE",
-  "participant_ids": ["avalon-quenmere", "odessa-sablemore"],
+  "participant_ids": ["usain-bolt", "kobe-bryant"],
   "location": {"tile_x": 12, "tile_y": 6, "biome": "ruins"},
-  "intents": [{"actor":"avalon-quenmere","action":"FLEE"},{"actor":"odessa-sablemore","action":"PURSUE"}],
+  "intents": [{"actor":"usain-bolt","action":"FLEE"},{"actor":"kobe-bryant","action":"PURSUE"}],
   "resolution": {"check":"SPRINT_ESCAPE","a_score":72,"b_score":58,
-    "probability_a":0.7311,"seed_draw":0.61,"winner":"avalon-quenmere"},
-  "effects": [{"actor":"avalon-quenmere","stamina_delta":-12},
-              {"actor":"odessa-sablemore","stamina_delta":-7}],
+    "probability_a":0.7311,"seed_draw":0.61,"winner":"usain-bolt"},
+  "effects": [{"actor":"usain-bolt","stamina_delta":-12},
+              {"actor":"kobe-bryant","stamina_delta":-7}],
   "narration_key":"CHASE_ESCAPED", "severity":"major"
 }
 ```

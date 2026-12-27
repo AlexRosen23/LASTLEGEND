@@ -8,7 +8,7 @@
 1. V8.0 — Build 500 distinctive character-aware encounter types.
 2. V8.1 — Update the seeded simulator to prioritize survival within the shrinking storm.
 3. V8.2 — Complete public launch QA and content/accessibility controls (the Pages URL is already publicly accessible).
-4. V9.0 — Add every current FHL, GFL, HBL and DBL roster player using rights-compliant, dated source data.
+4. V9.0 — Add every current NHL, NFL, NBA and MLB roster player using rights-compliant, dated source data.
 
 ## 500 encounter types
 Exactly 500 unique scenario definitions, each with a stable ID, category, requirements, allowed bodies/roles, sport/equipment constraints, location/biome rules, story beats, animation cues, intensity, and compatibility with existing committed simulation outcomes. A different sentence with identical interaction must not count as a unique type.
@@ -29,7 +29,7 @@ Modify the simulation (not just presentation) to evaluate current and next zone 
 GitHub Pages is public already; complete real desktop/mobile browser testing, stable performance, clear mature-content labels and defaults, onboarding, robust controls, privacy-minded feedback, and permission/licensing review before aggressively promoting the release. No invented official endorsements or unlicensed team imagery.
 
 ## All-player Big Four roster expansion
-Import every current active FHL, GFL, HBL and DBL roster player with source URL, league, team, canonical athlete ID, roster-status scope, retrieval date and edition. Handle trades, two-way/injury lists, alternate names, diacritics, multi-sport IDs and historical character variants without silent merges. Use appropriate official/licensed sources and validate data rights. Keep the existing 1,203 historical/crossover characters. Index, paginate and virtualize the much larger catalog instead of rendering thousands of cards at once. CI must validate dated roster snapshots, duplicate/conflicting IDs, 2–100 match determinism and browser performance.
+Import every current active NHL, NFL, NBA and MLB roster player with source URL, league, team, canonical athlete ID, roster-status scope, retrieval date and edition. Handle trades, two-way/injury lists, alternate names, diacritics, multi-sport IDs and historical character variants without silent merges. Use appropriate official/licensed sources and validate data rights. Keep the existing 1,203 historical/crossover characters. Index, paginate and virtualize the much larger catalog instead of rendering thousands of cards at once. CI must validate dated roster snapshots, duplicate/conflicting IDs, 2–100 match determinism and browser performance.
 
 ## Boundaries
 - No new replay system in the current V7 feature delivery.

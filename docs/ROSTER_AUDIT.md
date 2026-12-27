@@ -23,8 +23,8 @@
 
 ## New requested athletes
 
-- **Jarrah Thornline** — Basketball, Frostmouth Boatmen (2024–25 appearance edition), #0 (HBL official), archetype `point_guard`, designer signature *The Passing Lane* (group coordination). Strong provisional tactical awareness and coordination; not a claim about a future situation.
-- **Tomas Jorford** — Baseball, Redmere Sentinels (2022 appearance edition), #99 (DBL official), archetype `baseball_power`, designer signature *The Towering Read* (contested supply). Strong provisional game power, not a physical strength measurement.
+- **Tyrese Haliburton** — Basketball, Indiana Pacers (2024–25 appearance edition), #0 (NBA official), archetype `point_guard`, designer signature *The Passing Lane* (group coordination). Strong provisional tactical awareness and coordination; not a claim about a future situation.
+- **Aaron Judge** — Baseball, New York Yankees (2022 appearance edition), #99 (MLB official), archetype `baseball_power`, designer signature *The Towering Read* (contested supply). Strong provisional game power, not a physical strength measurement.
 
 ## How additions affect match mechanics
 
@@ -32,10 +32,10 @@ Draft pool = 250 original + 2 requested = 252. Per-match competitors = 12 unchan
 
 ## Sources for verified numbers
 
-- Thornline: (source link removed in v31)
-- Thornline: (source link removed in v31)
-- Jorford: (source link removed in v31)
-- Jorford: (source link removed in v31)
+- Haliburton: https://www.nba.com/player/1630169/tyrese-haliburton
+- Haliburton: https://www.nba.com/pacers/roster
+- Judge: https://www.mlb.com/player/aaron-judge-592450
+- Judge: https://www.usabaseball.com/player/aaron-judge
 
 ## Review procedure
 

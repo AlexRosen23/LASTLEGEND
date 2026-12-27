@@ -45,31 +45,31 @@ def run():
                 page.reload(wait_until="domcontentloaded")
                 page.wait_for_function("LastLegendWebsite.shell.route==='legends'",timeout=30000)
                 page.locator('#site-legend-sport').select_option("Basketball")
-                page.locator('#site-legend-team').select_option("Belholm Rangefinders")
-                page.locator("#site-legend-search").fill("Cassius")
-                assert page.locator('[data-site-profile="cassius-veyner-sixers-2026"]').count()==1
-                page.locator('[data-site-profile="cassius-veyner-sixers-2026"] .v11-show-stats').click()
+                page.locator('#site-legend-team').select_option("Philadelphia 76ers")
+                page.locator("#site-legend-search").fill("LeBron")
+                assert page.locator('[data-site-profile="lebron-james-sixers-2026"]').count()==1
+                page.locator('[data-site-profile="lebron-james-sixers-2026"] .v11-show-stats').click()
                 assert page.locator("#site-profile-dialog").evaluate("(el)=>el.open")
-                assert "Cassius Veyner" in page.locator("#site-profile-body").inner_text()
+                assert "LeBron James" in page.locator("#site-profile-body").inner_text()
                 assert "FICTIONAL" in page.locator("#site-profile-body").inner_text().upper()
                 assert page.locator("#site-profile-body .v11-stat-group .v11-stat").count()==20
                 assert page.locator("#site-profile-body .v11-behavior .v11-stat").count()==5
                 assert page.locator("#site-profile-body .v11-ability").count()>=3
                 assert "SIGNATURE & ABILITIES" in page.locator("#site-profile-body").inner_text()
-                assert page.locator('[data-site-profile="cassius-veyner-sixers-2026"] .v11-show-stats').count()==1
-                assert page.locator('[data-site-profile="cassius-veyner-sixers-2026"] [data-site-draft]').count()==1
-                page.locator('#site-profile-body [data-site-draft="cassius-veyner-sixers-2026"]').click()
+                assert page.locator('[data-site-profile="lebron-james-sixers-2026"] .v11-show-stats').count()==1
+                assert page.locator('[data-site-profile="lebron-james-sixers-2026"] [data-site-draft]').count()==1
+                page.locator('#site-profile-body [data-site-draft="lebron-james-sixers-2026"]').click()
                 page.wait_for_function("LastLegendWebsite.shell.route==='play'",timeout=20000)
                 assert page.locator("#draft-view").is_visible()
-                assert page.evaluate("opts.selected.length===1 && opts.selected[0]==='cassius-veyner-sixers-2026'")
+                assert page.evaluate("opts.selected.length===1 && opts.selected[0]==='lebron-james-sixers-2026'")
                 # Draft card and selected slot both open the same full dossier.
-                page.locator('#search').fill('Cassius Veyner')
-                page.locator('[data-athlete="cassius-veyner-sixers-2026"] [data-profile-open]').click()
+                page.locator('#search').fill('LeBron James')
+                page.locator('[data-athlete="lebron-james-sixers-2026"] [data-profile-open]').click()
                 assert page.locator("#site-profile-dialog").evaluate("(e)=>e.open")
                 assert page.locator('#site-profile-body .v11-stat-group .v11-stat').count()==20
                 assert 'ALREADY DRAFTED' in page.locator('#site-profile-body').inner_text()
                 page.locator("#site-profile-close").click()
-                page.locator('[data-slot-profile="cassius-veyner-sixers-2026"]').click()
+                page.locator('[data-slot-profile="lebron-james-sixers-2026"]').click()
                 assert page.locator("#site-profile-dialog").evaluate("(e)=>e.open")
                 assert page.locator('#site-profile-body .v11-ability').count()>=3
                 page.locator("#site-profile-close").click()
@@ -77,7 +77,7 @@ def run():
                 assert page.evaluate('document.documentElement.scrollWidth - window.innerWidth')<=2
                 # Draft, simulate and navigate with quit confirmation. Reuse V7 controls.
                 page.locator("#demo").click()
-                assert page.evaluate("opts.selected.length===12 && opts.selected[0]==='cassius-veyner-sixers-2026'")
+                assert page.evaluate("opts.selected.length===12 && opts.selected[0]==='lebron-james-sixers-2026'")
                 assert page.locator("#v15-share").is_visible()
                 assert page.locator("#v16-run").is_visible()
                 # V15: create a portable URL, visit it, and verify the restored draft.
@@ -85,7 +85,7 @@ def run():
                 assert "llchallenge=" in challenge
                 page.goto(challenge,wait_until="domcontentloaded",timeout=60000)
                 page.wait_for_function("LastLegendWebsite.shell.route==='play' && opts.selected.length===12",timeout=60000)
-                assert page.evaluate("opts.selected[0]==='cassius-veyner-sixers-2026'")
+                assert page.evaluate("opts.selected[0]==='lebron-james-sixers-2026'")
                 assert not page.locator("#random-map").is_checked()
                 # V16: sampled match outcomes are generated on demand.
                 page.locator("#v16-run").click()

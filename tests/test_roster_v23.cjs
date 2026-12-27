@@ -31,7 +31,7 @@ for(const a of additions){
  assert(a.kind==null||a.kind==='athlete','human athlete, not accidental animal/mascot');
 }
 for(const sport of Object.keys(first.bySport))assert(first.bySport[sport]>=10,sport+' reasonable coverage');
-for(const name of ['Dorian Trestead','Mateo Calston','Dashiell Selham','Talia Fenholt','Leander Ingleham','Cassius Penby','Freya Oakworth','Sloane Halard','Remy Dunston']){
+for(const name of ['Yao Ming','Sue Bird','Josh Allen','David Beckham','Juan Soto','Oleksandr Usyk','Andy Murray','Nathan MacKinnon','Léon Marchand']){
  const record=additions.find(x=>x.name===name);
  if(record)assert(sig.has(record.id),name+' playable signature');
 }

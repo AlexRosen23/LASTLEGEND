@@ -12,193 +12,193 @@ existing_by_name={a['name'].casefold():a for a in athletes}
 records=[]; collections={}; conflicts=[]; reviews=[]
 
 SOURCES={
- 'bears':'',
- 'iu':'',
- 'college':'',
- 'gfl':'',
- 'hbl':'',
- 'dbl':'',
- 'fhl':'',
+ 'bears':'https://www.chicagobears.com/photos/100-best-chicago-bears-of-the-last-century-100th-birthday',
+ 'iu':'https://collegefootballplayoff.com/sports/2026/1/27/NCG-recap',
+ 'college':'https://www.profootballnetwork.com/cfb/complete-list-of-college-football-mascots/',
+ 'nfl':'https://en.wikipedia.org/wiki/List_of_NFL_mascots',
+ 'nba':'https://en.wikipedia.org/wiki/List_of_NBA_mascots',
+ 'mlb':'https://en.wikipedia.org/wiki/List_of_Major_League_Baseball_mascots',
+ 'nhl':'https://en.wikipedia.org/wiki/List_of_NHL_mascots',
  'user':'User-requested fantasy entries; identity and IP checks are pending'
 }
 
-Pioneers="""Sloane Veyhurst|Emeric Draden|Roarke Lomholt|Leander Uxmore|Marek Talholt|Jonah Calwin|Quillon Iveswin|Easton Nevden|Kaia Radston|Avalon Eskmont|Maren Mabby|Cerys Ulmmore|Hagen Esker|Zane Bracker|Ezra Veyline|Cassius Thornholt|Thaddeus Jasfield|Teodor Zellwin|Soren Ellinging|Ivo Galelow|Juno Dunsby|Kestrel Halby|Asher Calfield|Kasimir Draholt|Emmett Calner|Dalia Vanceett|Haru Jorridge|Keira Jasbrook|Ren Stanley|Wilder Mabcroft|Rhea Galelow|Silas Nevholt|Teodor Dalmont|Noa Jordale|Soren Wickett|Lucan Pryston|Teodor Wicklow|Kasimir Drasby|Emeric Aberman|Una Calett|Elric Kelfield|Esme Brackhurst|Tamsin Fenvale|Anouk Uxholt|Joaquin Ellingstead|Bayo Ellingvale|Obi Standen|Nolan Freysby|Brennan Yardale|Oakley Pryard|Talia Oakholt|Hadley Thornholt|Brennan Yarmore|Amara Branman|Yannick Brackwood|Ezra Larwell|Anders Kessfield|Lark Kelman|Linus Selden|Landry Belsby|Nolan Pryline|Thea Hollinwood|Tobiah Grimstead|Liora Kirklow|Petra Morwin|Cillian Eskgate|Avalon Yarstead|Zane Morworth|Niall Jorard|Bram Stanman|Santi Inglemere|Xiomara Thornden|Nolan Talsby|Cerys Radwood|Paulo Branley|Magnus Fenner|Graham Thornbrook|Paloma Drasby|Eamon Aberman|Nico Orlcroft|Wilder Pellwood|Freya Lindholt|Ilan Uxwick|Emeka Calmere|Nolan Fenline|Vaughn Quenline|Santi Radholt|Cedric Corrgate|Rowan Cressgate|Easton Aberline|Malcolm Quenden|Malcolm Nevner|Yara Orldale|Dorian Cresshurst|Eira Fenholt|Gideon Calstead|Asher Draston|Rafferty Zellman|Bayo Selston|Eamon Thornton""".split('|')
-assert len(Pioneers)==100,len(Pioneers)
-# The starters and reserves are taken from the championship match official list; Hollis Larline was on 2025 depth chart.
-IU_STARTERS="""Lark Jasstead|Esme Jorridge|Gideon Westhorpe|Aldric Stanlow|Kai Bracking|Jun Lindline|Finnian Zellgate|Brielle Rosster|Emmett Dalett|Wren Inglewood|Liora Pellgate|Mateo Vancewick|Rowan Yarholt|Matthias Kirkman|Maren Radwick|Paulo Penton|Brielle Prydale|Ezra Ashcroft|Farah Aberston|Selah Radley|Lyra Pryden|Pascal Weston""".split('|')
-IU_RESERVES="""Noa Vancegate|Rafferty Jaswood|Thea Eskard|Jasper Radwin|Yara Dunster|Arlo Oakby|Lark Eskston|Quentin Jorgate|Kellan Garlow|Easton Hartmont|Lyra Kessby|Emeric Dunwood|Wilder Morcombe|Ines Wickcombe|Yuki Nevholt|Liora Trecroft|Lark Marhurst|Zeke Lindwick|Ambrose Selgate|Nico Halston|Talia Ellingard|Marek Calwell|Petra Aberster|Willa Woldester|Silas Falett|Cedric Aberlow""".split('|')
-IU_EXTRA="""Hollis Larline|Eamon Rookley|Una Aberwin|Landry Lindline|Ugo Garholt|Roarke Rosdale|Marisol Kirkwood|Noa Vancegate|Vesper Wickson|Emeric Dunwood|Emeka Dunley""".split('|')
+Bears="""Walter Payton|Dick Butkus|Bronko Nagurski|Sid Luckman|Gale Sayers|Mike Ditka|Bill George|Clyde Bulldog Turner|Doug Atkins|Danny Fortmann|Dan Hampton|Richard Dent|Jimbo Covert|Brian Urlacher|Mike Singletary|Bill Hewitt|Stan Jones|Jay Hilgenberg|Steve McMichael|Devin Hester|Joe Stydahar|George Connor|George McAfee|Joe Fortunato|Ed Sprinkle|Ed Healey|Olin Kreutz|Lance Briggs|Rick Casares|Gary Fencik|Charles Tillman|Paddy Driscoll|George Trafton|Matt Forte|George Musso|Red Grange|George Halas|Link Lyman|Harlon Hill|Ken Kavanaugh|Neal Anderson|Richie Petitbon|Wilber Marshall|Johnny Morris|Otis Wilson|Doug Buffone|Dave Duerson|Fred Williams|Ray Bray|Mark Bortz|Keith Van Horne|Joe Kopcha|Jim McMahon|Ed Brown|Johnny Lujack|Roosevelt Taylor|Jim Osborne|Wally Chambers|Julius Peppers|Khalil Mack|Willie Galimore|Robbie Gould|Mike Brown|James Williams|Dick Gordon|Mike Hartenstine|Ed O'Bradovich|Dick Barwegen|Bill Wade|Matt Suhey|Kevin Butler|Mark Carrier|Tommie Harris|Kyle Long|Akiem Hicks|J.C. Caroline|Bennie McRae|Donnell Woolford|Dennis McKinnon|Alshon Jeffery|Brandon Marshall|George Blanda|Willie Gault|Tom Thayer|Jay Cutler|Allan Ellis|Luke Johnsos|Joey Sternaman|Mike Pyle|Beattie Feathers|Bob Wetoska|Bill Osmanski|Herm Lee|Jim Dooley|Larry Morris|Eddie Jackson|Bobby Joe Green|Trace Armstrong|Doug Plank|Patrick Mannelly""".split('|')
+assert len(Bears)==100,len(Bears)
+# The starters and reserves are taken from the championship match official list; Andrew Turvy was on 2025 depth chart.
+IU_STARTERS="""Roman Hemby|Elijah Sarratt|Fernando Mendoza|Omar Cooper Jr.|Riley Nowakowski|Drew Evans|Carter Smith|Kahlil Benson|Bray Lynch|Pat Coogan|Charlie Becker|Amare Ferrell|Rolijah Hardy|Jamari Sharpe|Aiden Fisher|Isaiah Jones|D'Angelo Ponds|Mikail Kamara|Louis Moore|Dominique Ratcliff|Tyrique Tucker|Mario Landino""".split('|')
+IU_RESERVES="""Hosea Wheeler|Jonathan Brady|Ryland Gandy|Devan Boykin|Kaiden Turner|Nicolas Radicic|Daniel Ndukwe|Solomon Vanhorse|Holden Staes|Byron Baldwin Jr.|Jaylen Bell|Anthony Chung|Garrett Reese|Jeff Utzinger|Brendan Franke|Clay Conner|Quentin Clark|Mitch McCarthy|Mark Langston|James Bomba|E.J. Williams Jr.|Adedamola Ajani|Zen Michalski|Kaelon Black|J'mari Monnette|Quinn Warren""".split('|')
+IU_EXTRA="""Andrew Turvy|Alberto Mendoza|Lee Beebe Jr.|Davion Chandler|LeBron Bond|Stephen Daley|Kellan Wyatt|Hosea Wheeler|Andrew Depaepe|Anthony Chung|Tobi Osunsanmi""".split('|')
 
 # College list: verified school+mascot pairings; exactly 100 distinct programs.
 COLLEGE_RAW="""
-Yodel the Shark~Marshstead Gondoliers
-Honk the Wombat~Wolfvale Excavators
-Yodel the Toad~Greenview Steelheads
-Gizmo the Narwhal~Halbrook Sparrowhawks
-Flint the Moose~Crestview Sirens
-Bolt the Sloth~Portside Tundra
-Jinx the Gator~Stormshire Sandpipers
-Whirl the Crow~Kingsholm Sparrowhawks
-Yodel the Stag~Silverhaven Plainsmen
-Juniper the Narwhal~Fairridge Sparrowhawks
-Waffle the Puffin~Branwell Rattlers
-Honk the Raccoon~Harborridge Drakes
-Gizmo the Crow~Halwick Dynamos
-Mango the Dragon~Marshbridge Caribou
-Gizmo the Comet~Marshwood Vultures
-Biscuit the Robot~Glenbrook Skyliners
-Waffle the Narwhal~Stormland Sirens
-Ziggy the Bison~Silverview Arrows
-Zap the Otter~Rockdale Basilisks
-Cobble the Dragon~Halbridge Cinders
-Ferrymen Bird~Greenwick Cartographers
-Moxie the Hawk~Greenhaven Highlanders
-Gusto the Badger~Lakewick Herons
-Waffle the Comet~Embershire Waveriders
-Jinx the Ram~Granitevale Nighthawks
-Rumble the Wombat~Eastside Shipwrights
-Lumen the Goat~Frostmere Ferrymen
-Otto the Blacksmiths~Hollowpoint Blacksmiths
-Moxie the Toad~Granitebrook Zephyrs
-Gizmo the Goat~Graniteshire Meteors
-Juniper the Toad~Highmere Tempest
-Fizz the Fox~Graniteview Weavers
-Kip the Raccoon~Portshire Vipers
-Nugget the Shark~Lanhurst Pioneers
-Cobble the Toad~Wolfholm Tortoises
-Nugget the Ferret~Westton Oarsmen
-Flint the Robot~Glengate Firebirds
-Tumble the Crow~Lakeholm Tumbleweeds
-Doodle the Wombat~Stonefield Wasps
-Tumble the Comet~Calpoint Weavers
-Bramble the Dragon~Millside Magpies
-Juniper the Moose~Clayby Hammerheads
-Sprocket the Bison~Belvale Marauders
-Echo the Goat~Wolffield Keelbacks
-Tumble the Shark~Frostby Falconers
-Biscuit the Hawk~Stormbrook Breakers
-Sizzle the Badger~Frostmouth Smokejumpers
-Sizzle the Robot~Stormmarsh Bristlecones
-Gusto the Shark~Elmcliff Mastodons
-Cobble the Goat~Rockwell Rovers
-Echo the Otter~Millstead Squalls
-Gizmo the Raccoon~Northburgh Mesas
-Rumble the Shark~Saltmouth Lamplighters
-Tumble the Comet~Sunbridge Weavers
-Whirl the Llama~Dunlake Pumas
-Ziggy the Puffin~Millmouth Frostbacks
-Dizzy the Pelican~Ashton Blizzards
-Bramble the Pelican~Crestford Stingrays
-Tumble the Bison~Lanmoor Stags
-Gusto the Fox~Kingsvale Cliffhangers
-Bramble the Narwhal~Crestby Flintlocks
-Yodel the Gator~Cedarland Bison
-Lumen the Hawk~Coldholm Narwhals
-Fizz the Ferret~Kingsford Nighthawks
-Kip the Badger~Amberwick Yetis
-Jinx the Gator~Dunmont Sparrowhawks
-Yodel the Otter~Eastlake Ospreys
-Cobble the Bison~Willowmont Direwolves
-Wolfhounds~Lanburgh Ironclads
-Bramble the Dragon~Highburgh Orcas
-Ziggy the Ram~Fernshire Gargoyles
-Lumen the Shark~Eastmouth Trawlers
-Honk the Hawk~Granitemouth Stonecutters
-Dizzy the Shark~Fairland Trailblazers
-Zap the Stag~Saltbridge Pioneers
-Kip the Yak~Westbridge Quarrymen
-Moxie the Panda~Wolfwood Bison
-Thimble the Ferret~Milllake Iceberg
-Charlie Ferrymen~Cedarwood Cartographers
-Juniper the Stag~Fernmont Scouts
-Bramble the Raccoon~Claywood Plainsmen
-Mango the Crow~Saltby Tidewaters
-Tumble the Shark~Calton Vultures
-Pebble the Stag~Rockside Moonrakers
-Tumble the Shark~Wolfridge Mavens
-Hopper the Walrus~Amberhaven Bison
-Moxie the Raccoon~Hollowfield Cobras
-Pebble the Moose~Stonemoor Inferno
-Juniper the Otter~Embermarsh Scorpions
-Jinx the Ferret~Pinebrook Thunderbirds
-Honk the Panda~Millbrook Javelins
-Mango the Hawk~Halland Sirens
-Quirk the Moose~Fernhaven Direwolves
-Biscuit the Pelican~Harbormouth Stallions
-Cinder the Otter~Eastholm Vanguards
-Quirk the Wombat~Greenburgh Brigands
-Fizz the Narwhal~Stormwell Sirens
-Tumble the Goat~Goldridge Orcas
-Honk the Badger~Marshton Monarchs
-Gizmo the Robot~Kingswell Direwolves
+Yodel the Shark~Army Black Knights
+Honk the Wombat~Charlotte 49ers
+Yodel the Toad~East Carolina Pirates
+Gizmo the Narwhal~Florida Atlantic Owls
+Flint the Moose~Memphis Tigers
+Bolt the Sloth~Navy Midshipmen
+Jinx the Gator~North Texas Mean Green
+Whirl the Crow~Rice Owls
+Yodel the Stag~South Florida Bulls
+Juniper the Narwhal~Temple Owls
+Waffle the Puffin~Tulane Green Wave
+Honk the Raccoon~Tulsa Golden Hurricane
+Gizmo the Crow~UAB Blazers
+Mango the Dragon~UTSA Roadrunners
+Gizmo the Comet~Boston College Eagles
+Biscuit the Robot~California Golden Bears
+Waffle the Narwhal~Clemson Tigers
+Ziggy the Bison~Duke Blue Devils
+Zap the Otter~Florida State Seminoles
+Cobble the Dragon~Georgia Tech Yellow Jackets
+Knuckles the Puffin~Louisville Cardinals
+Moxie the Hawk~Miami Hurricanes
+Gusto the Badger~NC State Wolfpack
+Waffle the Comet~North Carolina Tar Heels
+Jinx the Ram~Pittsburgh Panthers
+Rumble the Wombat~SMU Mustangs
+Lumen the Goat~Stanford Cardinal
+Bolt the Shark~Syracuse Orange
+Moxie the Toad~Virginia Cavaliers
+Gizmo the Goat~Virginia Tech Hokies
+Juniper the Toad~Wake Forest Demon Deacons
+Fizz the Fox~Arizona Wildcats
+Kip the Raccoon~Arizona State Sun Devils
+Nugget the Shark~Baylor Bears
+Cobble the Toad~Cincinnati Bearcats
+Nugget the Ferret~Colorado Buffaloes
+Flint the Robot~Houston Cougars
+Tumble the Crow~Iowa State Cyclones
+Doodle the Wombat~Kansas Jayhawks
+Tumble the Comet~Kansas State Wildcats
+Bramble the Dragon~Oklahoma State Cowboys
+Juniper the Moose~TCU Horned Frogs
+Sprocket the Bison~Texas Tech Red Raiders
+Echo the Goat~UCF Knights
+Tumble the Shark~Utah Utes
+Biscuit the Hawk~West Virginia Mountaineers
+Sizzle the Badger~Indiana Hoosiers
+Sizzle the Robot~Iowa Hawkeyes
+Gusto the Shark~Maryland Terrapins
+Cobble the Goat~Michigan Wolverines
+Echo the Otter~Michigan State Spartans
+Gizmo the Raccoon~Minnesota Gophers
+Rumble the Shark~Nebraska Cornhuskers
+Tumble the Comet~Northwestern Wildcats
+Whirl the Llama~Ohio State Buckeyes
+Ziggy the Puffin~Oregon Ducks
+Dizzy the Pelican~Penn State Nittany Lions
+Bramble the Pelican~Purdue Boilermakers
+Tumble the Bison~Rutgers Scarlet Knights
+Gusto the Fox~UCLA Bruins
+Bramble the Narwhal~USC Trojans
+Yodel the Gator~Washington Huskies
+Lumen the Hawk~Wisconsin Badgers
+Fizz the Ferret~FIU Panthers
+Kip the Badger~Jacksonville State Gamecocks
+Jinx the Gator~Kennesaw State Owls
+Yodel the Otter~Liberty Flames
+Cobble the Bison~Louisiana Tech Bulldogs
+Flint the Raccoon~Middle Tennessee Blue Raiders
+Bramble the Dragon~New Mexico State Aggies
+Ziggy the Ram~Sam Houston Bearkats
+Lumen the Shark~UTEP Miners
+Honk the Hawk~WKU Hilltoppers
+Dizzy the Shark~Delaware Blue Hens
+Zap the Stag~Missouri State Bears
+Kip the Yak~Notre Dame Fighting Irish
+Moxie the Panda~UConn Huskies
+Thimble the Ferret~Akron Zips
+Flint the Wombat~Ball State Cardinals
+Juniper the Stag~Bowling Green Falcons
+Bramble the Raccoon~Buffalo Bulls
+Mango the Crow~Central Michigan Chippewas
+Tumble the Shark~Eastern Michigan Eagles
+Pebble the Stag~Kent State Golden Flashes
+Tumble the Shark~Miami (OH) RedHawks
+Hopper the Walrus~Northern Illinois Huskies
+Moxie the Raccoon~Ohio Bobcats
+Pebble the Moose~Toledo Rockets
+Juniper the Otter~Western Michigan Broncos
+Jinx the Ferret~UMass Minutemen
+Honk the Panda~Alabama Crimson Tide
+Mango the Hawk~Auburn Tigers
+Quirk the Moose~Georgia Bulldogs
+Biscuit the Pelican~Texas Longhorns
+Cinder the Otter~Oklahoma Sooners
+Quirk the Wombat~Tennessee Volunteers
+Fizz the Narwhal~LSU Tigers
+Tumble the Goat~Texas A&M Aggies
+Honk the Badger~Florida Gators
+Gizmo the Robot~Mississippi State Bulldogs
 """.strip().splitlines()
 assert len(COLLEGE_RAW)==100,len(COLLEGE_RAW)
 
 # Each current mascot is represented by its named identity and team. We do not invent characters for teams without official mascots.
 PRO_RAW={
-'GFL':"""Waffle the Fox~Graniteview Cartographers|Juniper the Stag~Crestbrook Scouts|Zest the Yak~Claylake Foxhounds|Tumble the Otter~Claylake Foxhounds|Rascal the Puffin~Claylake Foxhounds|Rascal the Otter~Claywood Northwinds|Bolt the Bison~Goldvale Nighthawks|Gusto the Hawk~Elmstead Pioneers|Mango the Fox~Wolfholm Beacons|Pebble the Owl~Ironmarsh Jackrabbits|Cinder the Ferret~Ironmarsh Jackrabbits|Dizzy the Owl~Stormhaven Magpies|Waffle the Ferret~Saltwood Scorpions|Summit~Saltwood Scorpions|Kip the Fox~Oaklake Bowmen|Sprocket the Shark~Glengate Surveyors|Mango the Robot~Graniteby Windjammers|Pebble the Crow~Belford Woodsmen|Biscuit the Narwhal~Redford Sphinxes|Rascal the Hawk~Stormdale Banshees|Waffle the Crow~Dunmere Corsairs|Ziggy the Badger~Greenhaven Crossbows|Flint the Bison~Northburgh Minotaurs|Bramble the Ferret~Lakestead Egrets|Whirl the Robot~Dunby Outriders|Zap the Llama~Dunby Outriders|Tumble the Shark~Belholm Vultures|Cobble the Fox~Granitevale Warblers|Dizzy the Puffin~Havenholm Excavators|Bramble the Shark~Sunwood Salamanders|Waffle the Pelican~Sunwood Salamanders|Waffle the Bison~Sunwood Salamanders|Whirl the Toad~Willowgate Kingfishers|Nugget the Ram~Greenburgh Coyotes|Knuckles the Crow~Cedarland Kites|Hopper the Yak~Belholm Vultures""",
-'HBL':"""Ziggy the Walrus~Crestbrook Coachmen|Gusto the Sloth~Marshfield Glaciers|Bramble the Badger~Wolfvale Swifts|Rascal the Narwhal~Wolfvale Swifts|Zest the Owl~Elmstead Plainsmen|Knuckles the Bison~Elmstead Plainsmen|Lumen the Yak~Elmstead Plainsmen|Tumble the Sloth~Ironmarsh Zephyrs|Biscuit the Puffin~Ironmarsh Zephyrs|Scoot the Owl~Stormhaven Leopards|Loopy the Panda~Stormhaven Leopards|Pebble the Narwhal~Saltwood Watchmen|Zap the Bison~Oaklake Jackals|Noodle the Fox~Glengate Inferno|Hopper the Shark~Frostmouth Boatmen|Scoot the Otter~Frostmouth Boatmen|Honk the Comet~Dunmere Typhoons|Honk the Yak~Crestview Wildfire|Knuckles the Hawk~Greenhaven Canyoneers|Biscuit the Bison~Harborbrook Eclipse|Gusto the Toad~Northburgh Halberds|Zest the Moose~Dunby Drifters|Fizz the Goat~Hollowvale Summit|Stuff the Snowhawks Dragon~Glenmont Snowhawks|Pebble the Yak~Belholm Rangefinders|Noodle the Robot~Fernmouth Lumberjacks|Scoot the Pelican~Millburgh Hornbills|Hopper the Sloth~Branmarsh Redwoods|Noodle the Pelican~Millmont Sawtooths|Juniper the Bison~Belridge Talons|Longbows Bear~Frostby Longbows|Sizzle the Narwhal~Cedarland Wranglers|Lumen the Toad~Elmstead Plainsmen|Doodle the Narwhal~Elmstead Plainsmen|Noodle the Walrus~Elmstead Plainsmen|Bolt the Stag~Oaklake Jackals|Nugget the Owl~Glengate Inferno|Noodle the Moose~Harborbrook Eclipse|Waffle the Shark~Frostby Longbows|Whirl the Hawk~Millburgh Hornbills|Gizmo the Otter~Cedarland Wranglers""",
-'DBL':"""Cinder the Comet~Graniteview Zebras|Rascal the Sloth~Graniteview Zebras|Ziggy the Otter~Crestbrook Gales|Kip the Otter~Claylake Foresters|Zap the Crow~Marshfield Undertow|Dizzy the Bison~Marshfield Undertow|Pip the Ferret~Elmstead Steamers|Juniper the Llama~Elmstead Hailstones|Biscuit the Panda~Ironmarsh Hawkmoths|Bolt the Toad~Westton Ironbacks|Thimble the Crow~Oaklake Sirens|Quirk the Puffin~Glengate Kestrels|Cobble the Shark~Redford Tarpons|Quirk the Raccoon~Greenhaven Lancers|Cinder the Toad~Harborbrook Phoenixes|Pip the Stag~Harborbrook Phoenixes|Noodle the Bison~Northburgh Tinkers|Cobble the Moose~Redmere Archers|Echo the Hawk~Redmere Archers|Yodel the Robot~Foundry|Hopper the Ram~Belholm Fireflies|Quirk the Hawk~Granitevale Steelheads|Juniper the Comet~Granitevale Steelheads|Sizzle the Fox~Westwell Caracals|Cobble the Badger~Havenholm Crows|Yodel the Comet~Sunwood Nightjars|Knuckles the Ferret~Westridge Cartographers|Gizmo the Moose~Willowgate Quakes|Harpooners Captain~Harbormouth Harpooners|Ziggy the Stag~Belridge Millers|Doodle the Robot~Cedarland Jaguarundis|Thimble the Walrus~Cedarland Jaguarundis|Moxie the Llama~Wolfholm Sledgehammers|Yodel the Pelican~Wolfholm Sledgehammers|Pebble the Llama~Harborbrook Phoenixes|Gusto the Ferret~Willowgate Quakes|Tumble the Ferret~Wolfholm Sledgehammers|Cobble the Wombat~Belridge Millers|Rascal the Comet~Wolfholm Sledgehammers|Sprocket the Panda~Belholm Fireflies|Hopper the Ferret~Belholm Fireflies|Echo the Panda~Westridge Cartographers|Scoot the Comet~Sunwood Nightjars|Sprocket the Ferret~Willowgate Quakes|Biscuit the Sloth~Redmere Archers""",
-'FHL':"""Fizz the Moose~Branmoor Frostbacks|Mango the Raccoon~Marshfield Cliffhangers|Thimble the Moose~Claywood Copperheads|Quirk the Otter~Ashburgh Ospreys|Loopy the Owl~Goldvale Highlanders|Sizzle the Goat~Elmstead Vanguard|Dizzy the Llama~Westton Otters|Sprocket the Ferret~Halford Condors|Sizzle the Yak~Stormhaven Cormorants|Rumble the Pelican~Oaklake Voyagers|Echo the Badger~Hollowview Rapids|Loopy the Wombat~Marshton Nighthawks|Scoot the Sloth~Marshton Nighthawks|Mango the Shark~Dunmere Redwoods|Tumble the Gator~Northburgh Dragons|Bolt the Moose~Kingsfield Riveters|Zest the Ferret~Glenlake Embers|Rumble the Dragon~Hollowland Lionfish|Lumen the Otter~Redmere Juggernauts|Sizzle the Owl~Millcliff Stormcrows|Moxie the Robot~Belholm Sequoias|Pip the Narwhal~Granitevale Ibexes|Ziggy the Llama~Dunbridge Mammoths|Sizzle the Pelican~Sunwood Wardens|Flint the Hawk~Westridge Kodiaks|Yodel the Panda~Willowgate Wolfhounds|Whirl the Dragon~Belridge Wyverns|Tumble the Moose~Frostby Peregrines|Flint the Panda~Lanmarsh Redcaps|Zest the Hawk~Westmoor Ridgebacks|Fizz the Toad~Cedarland Skyhawks|Pip the Moose~Portwell Asteroids|Noodle the Ferret~Goldvale Highlanders|Dizzy the Goat~Westton Otters|Lumen the Pelican~Kingsfield Riveters|Zap the Ferret~Portwell Asteroids"""
+'NFL':"""Honk the Hawk~Arizona Cardinals|Juniper the Stag~Atlanta Falcons|Zest the Yak~Baltimore Ravens|Tumble the Otter~Baltimore Ravens|Rascal the Puffin~Baltimore Ravens|Rascal the Otter~Buffalo Bills|Bolt the Bison~Carolina Panthers|Gusto the Hawk~Chicago Bears|Mango the Fox~Cincinnati Bengals|Pebble the Owl~Cleveland Browns|Cinder the Ferret~Cleveland Browns|Dizzy the Owl~Dallas Cowboys|Waffle the Ferret~Denver Broncos|Rascal the Wombat~Denver Broncos|Kip the Fox~Detroit Lions|Sprocket the Shark~Houston Texans|Mango the Robot~Indianapolis Colts|Pebble the Crow~Jacksonville Jaguars|Biscuit the Narwhal~Kansas City Chiefs|Rascal the Hawk~Las Vegas Raiders|Waffle the Crow~Los Angeles Rams|Ziggy the Badger~Miami Dolphins|Flint the Bison~Minnesota Vikings|Bramble the Ferret~New England Patriots|Whirl the Robot~New Orleans Saints|Zap the Llama~New Orleans Saints|Tumble the Shark~Philadelphia Eagles|Cobble the Fox~Pittsburgh Steelers|Dizzy the Puffin~San Francisco 49ers|Bramble the Shark~Seattle Seahawks|Waffle the Pelican~Seattle Seahawks|Waffle the Bison~Seattle Seahawks|Whirl the Toad~Tampa Bay Buccaneers|Nugget the Ram~Tennessee Titans|Knuckles the Crow~Washington Commanders|Hopper the Yak~Philadelphia Eagles""",
+'NBA':"""Loopy the Yak~Atlanta Hawks|Gusto the Sloth~Boston Celtics|Bramble the Badger~Charlotte Hornets|Rascal the Narwhal~Charlotte Hornets|Zest the Owl~Chicago Bulls|Knuckles the Bison~Chicago Bulls|Lumen the Yak~Chicago Bulls|Tumble the Sloth~Cleveland Cavaliers|Biscuit the Puffin~Cleveland Cavaliers|Scoot the Owl~Dallas Mavericks|Loopy the Panda~Dallas Mavericks|Pebble the Narwhal~Denver Nuggets|Zap the Bison~Detroit Pistons|Noodle the Fox~Houston Rockets|Hopper the Shark~Indiana Pacers|Scoot the Otter~Indiana Pacers|Honk the Comet~Los Angeles Clippers|Honk the Yak~Memphis Grizzlies|Knuckles the Hawk~Miami Heat|Biscuit the Bison~Milwaukee Bucks|Gusto the Toad~Minnesota Timberwolves|Zest the Moose~New Orleans Pelicans|Fizz the Goat~Oklahoma City Thunder|Gusto the Stag~Orlando Magic|Pebble the Yak~Philadelphia 76ers|Noodle the Robot~Phoenix Suns|Scoot the Pelican~Portland Trail Blazers|Hopper the Sloth~Sacramento Kings|Noodle the Pelican~San Antonio Spurs|Juniper the Bison~Toronto Raptors|Bramble the Robot~Utah Jazz|Sizzle the Narwhal~Washington Wizards|Lumen the Toad~Chicago Bulls|Doodle the Narwhal~Chicago Bulls|Noodle the Walrus~Chicago Bulls|Bolt the Stag~Detroit Pistons|Nugget the Owl~Houston Rockets|Noodle the Moose~Milwaukee Bucks|Waffle the Shark~Utah Jazz|Whirl the Hawk~Portland Trail Blazers|Gizmo the Otter~Washington Wizards""",
+'MLB':"""Kip the Moose~Arizona Diamondbacks|Rascal the Sloth~Arizona Diamondbacks|Ziggy the Otter~Atlanta Braves|Kip the Otter~Baltimore Orioles|Zap the Crow~Boston Red Sox|Dizzy the Bison~Boston Red Sox|Pip the Ferret~Chicago Cubs|Juniper the Llama~Chicago White Sox|Biscuit the Panda~Cleveland Guardians|Bolt the Toad~Colorado Rockies|Thimble the Crow~Detroit Tigers|Quirk the Puffin~Houston Astros|Cobble the Shark~Kansas City Royals|Quirk the Raccoon~Miami Marlins|Cinder the Toad~Milwaukee Brewers|Pip the Stag~Milwaukee Brewers|Noodle the Bison~Minnesota Twins|Cobble the Moose~New York Mets|Echo the Hawk~New York Mets|Yodel the Robot~Athletics|Hopper the Ram~Philadelphia Phillies|Quirk the Hawk~Pittsburgh Pirates|Juniper the Comet~Pittsburgh Pirates|Sizzle the Fox~San Diego Padres|Cobble the Badger~San Francisco Giants|Yodel the Comet~Seattle Mariners|Knuckles the Ferret~St. Louis Cardinals|Gizmo the Moose~Tampa Bay Rays|Knuckles the Owl~Texas Rangers|Ziggy the Stag~Toronto Blue Jays|Doodle the Robot~Washington Nationals|Thimble the Walrus~Washington Nationals|Moxie the Llama~Cincinnati Reds|Yodel the Pelican~Cincinnati Reds|Pebble the Llama~Milwaukee Brewers|Gusto the Ferret~Tampa Bay Rays|Tumble the Ferret~Cincinnati Reds|Cobble the Wombat~Toronto Blue Jays|Rascal the Comet~Cincinnati Reds|Sprocket the Panda~Philadelphia Phillies|Hopper the Ferret~Philadelphia Phillies|Echo the Panda~St. Louis Cardinals|Scoot the Comet~Seattle Mariners|Sprocket the Ferret~Tampa Bay Rays|Biscuit the Sloth~New York Mets""",
+'NHL':"""Whirl the Fox~Anaheim Ducks|Mango the Raccoon~Boston Bruins|Thimble the Moose~Buffalo Sabres|Quirk the Otter~Calgary Flames|Loopy the Owl~Carolina Hurricanes|Sizzle the Goat~Chicago Blackhawks|Dizzy the Llama~Colorado Avalanche|Sprocket the Ferret~Columbus Blue Jackets|Sizzle the Yak~Dallas Stars|Rumble the Pelican~Detroit Red Wings|Echo the Badger~Edmonton Oilers|Loopy the Wombat~Florida Panthers|Scoot the Sloth~Florida Panthers|Mango the Shark~Los Angeles Kings|Tumble the Gator~Minnesota Wild|Bolt the Moose~Montreal Canadiens|Zest the Ferret~Nashville Predators|Rumble the Dragon~New Jersey Devils|Lumen the Otter~New York Islanders|Sizzle the Owl~Ottawa Senators|Moxie the Robot~Philadelphia Flyers|Pip the Narwhal~Pittsburgh Penguins|Ziggy the Llama~San Jose Sharks|Sizzle the Pelican~Seattle Kraken|Flint the Hawk~St. Louis Blues|Yodel the Panda~Tampa Bay Lightning|Whirl the Dragon~Toronto Maple Leafs|Tumble the Moose~Utah Mammoth|Flint the Panda~Vancouver Canucks|Zest the Hawk~Vegas Golden Knights|Fizz the Toad~Washington Capitals|Pip the Moose~Winnipeg Jets|Noodle the Ferret~Carolina Hurricanes|Dizzy the Goat~Colorado Avalanche|Lumen the Pelican~Montreal Canadiens|Zap the Ferret~Winnipeg Jets"""
 }
 # Special requests. Format: name, category, role, identity type, optional character grouping.
 SPECIAL="""
-Femi Selsby~athlete~running_back~human
-Farah Quenden~athlete~quarterback~human
-Corbin Falley~athlete~quarterback~human
-Hollis Nevow~athlete~quarterback~human
-Jensen Wesworth~athlete~running_back~human
-Midnight Lantern~animal~racehorse~horse
-Kai Aberstead~athlete~jockey~human
-Shadow Harbor~animal~racehorse~horse
-Sawyer Ashlow~athlete~jockey~human
-Aldric Morard~athlete~kicker~human
-Keaton Dalwell~athlete~guard~human
-Xander Sablesby~athlete~guard~human
-Ugo Radson~coach~coach~human
-Soren Rookmore~athlete~wing~human
+Ray Rice~athlete~running_back~human
+Michael Vick~athlete~quarterback~human
+Ben Roethlisberger~athlete~quarterback~human
+Andrew Luck~athlete~quarterback~human
+O.J. Simpson~athlete~running_back~human
+Secretariat~animal~racehorse~horse
+Ron Turcotte~athlete~jockey~human
+American Pharoah~animal~racehorse~horse
+Victor Espinoza~athlete~jockey~human
+Bailey Grupe~athlete~kicker~human
+T.J. McConnell~athlete~guard~human
+Lance Stephenson~athlete~guard~human
+Bobby Knight~coach~coach~human
+Ron Artest~athlete~wing~human
 Saoirse Morstead~fictional~quarterback~human
-Landry Jorwood~athlete~forward~human
+Brian Scalabrine~athlete~forward~human
 Quillon Hollinman~fictional~racecar~vehicle
-Nico Cressster~athlete~strongman~human
+Eddie Hall~athlete~strongman~human
 Hopper the Otter~animal~orca~aquatic
 Evander Norster~fictional~racecar~vehicle
 Una Grimstead~fictional~mall_cop~human
 Seren Kirkton~fictional~linebacker~human
 Dario Faldale~fictional~quarterback~human
 Lyra Ingleridge~fictional~baseball_pitcher~human
-Jonah Ulmwin~unverified~unknown~human
+Carson Walton~unverified~unknown~human
 Cerys Wickholt~fictional~football_player~human
 Magnus Tresby~fictional~baseball_pitcher~human
 Rhea Quillett~fictional~race_driver~human
 Reid Wickby~fictional~basketball_player~human
-Asher Radwood~athlete~guard~human
+Jaden Newman~athlete~guard~human
 Florian Hollinster~fictional~linebacker~human
 Arlo Stanmore~fictional~quarterback~human
-Remy Veyline~athlete~competitive_eater~human
-Jonah Uxwick~unverified~unknown~human
-Neve Radmore~athlete~lineman~human
-Matthias Lomhurst~athlete~quarterback~human
-Avalon Dunfield~athlete~quarterback~human
-Quillon Hollinwell~athlete~running_back~human
-Brennan Galebrook~athlete~running_back~human
-Cillian Talby~athlete~quarterback~human
-Roarke Morard~athlete~forward~human
-Dario Dalman~athlete~quarterback~human
-Orrin Cressmere~athlete~quarterback~human
-Farah Freybrook~athlete~quarterback~human
-Wade Lindwell~athlete~linebacker~human
-Avalon Trewin~athlete~receiver~human
-Soren Talow~athlete~lineman~human
-Kasimir Jorby~athlete~linebacker~human
-Rowan Nevmere~athlete~receiver~human
-Esme Calfield~athlete~receiver~human
-Reid Stanhurst~athlete~tight_end~human
-Keira Veyston~athlete~quarterback~human
-Wilder Nevby~athlete~quarterback~human
-Marek Kirklow~athlete~lineman~human
-Dax Dalvale~athlete~quarterback~human
-Linus Inglegate~athlete~track~human
+Joey Chestnut~athlete~competitive_eater~human
+Rudy Gillespie~unverified~unknown~human
+Mike Katic~athlete~lineman~human
+Peyton Ramsey~athlete~quarterback~human
+Zander Diamont~athlete~quarterback~human
+Jordan Howard~athlete~running_back~human
+Tevin Coleman~athlete~running_back~human
+Nate Sudfeld~athlete~quarterback~human
+Dennis Rodman~athlete~forward~human
+Jack Tuttle~athlete~quarterback~human
+Connor Bazelak~athlete~quarterback~human
+Brendan Sorsby~athlete~quarterback~human
+Micah McFadden~athlete~linebacker~human
+Antwaan Randle El~athlete~receiver~human
+Dan Feeney~athlete~lineman~human
+Tegray Scales~athlete~linebacker~human
+Whop Philyor~athlete~receiver~human
+Ty Fryfogle~athlete~receiver~human
+Peyton Hendershot~athlete~tight_end~human
+Boomer Esiason (Prime)~athlete~quarterback~human
+Boomer Esiason (Current)~athlete~quarterback~human
+Damien Woody~athlete~lineman~human
+Anthony Richardson~athlete~quarterback~human
+Amari Skolnik~athlete~track~human
 Brooks Ellingmore~fictional~actor~human
 Mateo Quenline~fictional~actor~human
 Landry Norden~fictional~actor~human
@@ -215,32 +215,32 @@ Keira Quening~fictional~superhero~human
 Ren Weshurst~fictional~superhero~human
 Santi Eskwood~fictional~antihero~human
 Brooks Yarlow~fictional~super_speedster~human
-Quillon Galemont~athlete~soccer_midfielder~human
-Tomas Corrson (Tennis)~athlete~tennis~human
-Auden Rookmont~athlete~tennis~human
-Reid Lomett~athlete~tennis~human
-Nico Corrcombe~athlete~tennis~human
-Leona Cressmere~athlete~tennis~human
-Tamsin Branmore~athlete~tennis~human
-Elodie Freyford~athlete~tennis~human
-Cassius Larster~athlete~tennis~human
-Zadie Harter~athlete~tennis~human
-Quillon Yardale~athlete~tennis~human
-Niall Brackley~athlete~tennis~human
-Lachlan Pryard~athlete~tennis~human
-Zane Pellett~athlete~tennis~human
-Brooks Orlridge~athlete~tennis~human
-Wade Brackstead~athlete~tennis~human
-Marisol Uxhurst~athlete~tennis~human
-Jessa Nevman~athlete~tennis~human
-Elric Garridge~athlete~tennis~human
-Lennox Inglemont~athlete~tennis~human
-Ikaika Sablestead~athlete~tennis~human
-Ardell Ingleden~athlete~tennis~human
+Dominik Szoboszlai~athlete~soccer_midfielder~human
+Dustin Brown (Tennis)~athlete~tennis~human
+Learner Tien~athlete~tennis~human
+Rafael Jódar~athlete~tennis~human
+Emma Raducanu~athlete~tennis~human
+Jakub Menšík~athlete~tennis~human
+Jiří Lehečka~athlete~tennis~human
+Paula Badosa~athlete~tennis~human
+Taylor Fritz~athlete~tennis~human
+Tommy Paul~athlete~tennis~human
+Ben Shelton~athlete~tennis~human
+Alex Eala~athlete~tennis~human
+Iva Jovic~athlete~tennis~human
+Daniil Medvedev~athlete~tennis~human
+Emilio Nava~athlete~tennis~human
+Alex Michelsen~athlete~tennis~human
+Dominic Thiem~athlete~tennis~human
+Gaël Monfils~athlete~tennis~human
+Karen Khachanov~athlete~tennis~human
+Nishesh Basavareddy~athlete~tennis~human
+Amanda Anisimova~athlete~tennis~human
+John McEnroe~athlete~tennis~human
 """.strip().splitlines()
 
 # Name reconciliation: avoid 2 profiles for a real athlete due to accent or spelling difference.
-ALIASES={'Easton Nevden':'bulldog-turner','Mateo Vancewick':'amari-ferrell','Ezra Ashcroft':'mikal-kamara','Matthias Kirkman':'jamari-sharp','Zane Pellett':'zane-pellett','Tomas Corrson (Tennis)':'tomas-corrson-tennis','Keaton Dalwell':'tj-mcconnell','Jensen Wesworth':'oj-simpson','Soren Rookmore':'metta-world-peace'}
+ALIASES={'Clyde Bulldog Turner':'bulldog-turner','Amare Ferrell':'amari-ferrell','Mikail Kamara':'mikal-kamara','Jamari Sharpe':'jamari-sharp','Daniil Medvedev':'daniil-medvedev','Dustin Brown (Tennis)':'dustin-brown-tennis','T.J. McConnell':'tj-mcconnell','O.J. Simpson':'oj-simpson','Ron Artest':'metta-world-peace'}
 def norm(s):return ''.join(c for c in unicodedata.normalize('NFKD',s).casefold() if c.isalnum())
 norm_by_name={norm(a['name']):a for a in athletes}
 def slug(s):return re.sub(r'-+','-',re.sub('[^a-z0-9]+','-',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower())).strip('-')
@@ -293,19 +293,19 @@ def add(name,sport,role,kind='athlete',tags=(),source='user',team=None,render=No
     if needs_review:reviews.append({'name':name,'reason':'Unverified identity or spelling; user-supplied label retained; not identified as a specific real person.'})
     return id
 
-for rank,name in enumerate(Pioneers,1):add(name,'American Football','football_legend','athlete',['PIONEERS_TOP_100'],'bears',team='Elmstead Pioneers',needs_review=False)
-for name in IU_STARTERS:add(name,'American Football','college_football','athlete',['IU_2025_CHAMPIONS','IU_STARTERS'],'iu',team='Frostmouth Smokejumpers 2025')
-for name in IU_RESERVES:add(name,'American Football','college_football','athlete',['IU_2025_CHAMPIONS','IU_RESERVES'],'iu',team='Frostmouth Smokejumpers 2025')
+for rank,name in enumerate(Bears,1):add(name,'American Football','football_legend','athlete',['BEARS_TOP_100'],'bears',team='Chicago Bears',needs_review=False)
+for name in IU_STARTERS:add(name,'American Football','college_football','athlete',['IU_2025_CHAMPIONS','IU_STARTERS'],'iu',team='Indiana Hoosiers 2025')
+for name in IU_RESERVES:add(name,'American Football','college_football','athlete',['IU_2025_CHAMPIONS','IU_RESERVES'],'iu',team='Indiana Hoosiers 2025')
 for name in IU_EXTRA:
  if name in IU_STARTERS or name in IU_RESERVES:continue
- add(name,'American Football','college_football','athlete',['IU_2025_CHAMPIONS','IU_ADDITIONAL'],'iu' if name=='Hollis Larline' else 'user',team='Frostmouth Smokejumpers 2025',needs_review=name!='Hollis Larline')
+ add(name,'American Football','college_football','athlete',['IU_2025_CHAMPIONS','IU_ADDITIONAL'],'iu' if name=='Andrew Turvy' else 'user',team='Indiana Hoosiers 2025',needs_review=name!='Andrew Turvy')
 for line in SPECIAL:
  name,kind,role,render=line.split('~')
- variant='dax-dalvale' if name=='Dax Dalvale with Weed' else None
- if name in ('Keira Veyston','Wilder Nevby'):variant='boomer-esiason'
+ variant='anthony-richardson' if name=='Anthony Richardson with Weed' else None
+ if name in ('Boomer Esiason (Prime)','Boomer Esiason (Current)'):variant='boomer-esiason'
  sport= 'Tennis' if role=='tennis' else 'Track & Field' if role=='track' else 'Motorsport' if role in ('racecar','race_driver') else 'Association Football' if role=='soccer_midfielder' else 'Basketball' if role in ('guard','forward','wing') else 'Other Sports' if kind in ('animal','fictional','unverified','coach') else 'American Football' if role not in ('strongman','competitive_eater') else 'Other Sports'
- if name=='Tomas Corrson (Tennis)':name='Tomas Corrson'
- add(name,sport,role,kind,['FRIENDS_REQUESTS'],source='user',render=render,variant=variant,needs_review=kind=='unverified' or name=='Linus Inglegate')
+ if name=='Dustin Brown (Tennis)':name='Dustin Brown'
+ add(name,sport,role,kind,['FRIENDS_REQUESTS'],source='user',render=render,variant=variant,needs_review=kind=='unverified' or name=='Amari Skolnik')
 # Independently rated eras, but no ungrounded physical disadvantage implies anything factual about the athlete today.
 for suffix in ('prime','current'):
     a=by_id['boomer-esiason-'+suffix]
@@ -313,37 +313,37 @@ for suffix in ('prime','current'):
         for k in ['acceleration','top_speed','endurance']:a['ratings'][k]=min(96,a['ratings'][k]+8)
     else:
         for k in ['tactical_iq','leadership','composure']:a['ratings'][k]=min(96,a['ratings'][k]+9)
-# Hopper the Otter competes with a fictional movable water tank as separate game equipment, not an actual animal welfare claim.
+# Shamu competes with a fictional movable water tank as separate game equipment, not an actual animal welfare claim.
 by_id['hopper-the-otter']['required_equipment']=['fictional_portable_tank']
 by_id['hopper-the-otter']['tank_portable']=True
-# Dax Dalvale alternate skin is NOT a separate athlete slot and carries no special gameplay perk.
-ar_id='dax-dalvale';
-if ar_id in by_id:by_id[ar_id]['skins']=[{'id':'default','label':'Default'},{'id':'alt-green','label':'Dax Dalvale with Weed','description':'Fictional humorous costume only; identical abilities and ratings.'}]
+# Anthony Richardson alternate skin is NOT a separate athlete slot and carries no special gameplay perk.
+ar_id='anthony-richardson';
+if ar_id in by_id:by_id[ar_id]['skins']=[{'id':'default','label':'Default'},{'id':'alt-green','label':'Anthony Richardson with Weed','description':'Fictional humorous costume only; identical abilities and ratings.'}]
 # Avoid giving the horses and jockeys any advantage unless they are separate draft picks.
 for team_mascot in COLLEGE_RAW:
  mascot,team=team_mascot.split('~',1)
- add(mascot,'College Mascot','mascot','mascot',['COLLEGE_MASCOTS'],source='college' if mascot!='Sizzle the Badger' else '',team=team,render='mascot',forced_id='mascot-college-'+slug(team)+'-'+slug(mascot))
+ add(mascot,'College Mascot','mascot','mascot',['COLLEGE_MASCOTS'],source='college' if mascot!='Sizzle the Badger' else 'https://iuhoosiers.com/news/2026/8/31/iu-announces-series-of-new-experiences-stadium-enhancements-for-the-2026-hoosier-football-season',team=team,render='mascot',forced_id='mascot-college-'+slug(team)+'-'+slug(mascot))
 for league,raw in PRO_RAW.items():
  for entry in raw.split('|'):
   mascot,team=entry.split('~',1)
   add(mascot,league+' Mascot','mascot','mascot',['PRO_MASCOTS',league+'_MASCOTS'],league.lower(),team=team,render='mascot',forced_id='mascot-'+league.lower()+'-'+slug(team)+'-'+slug(mascot))
 # Distinct variants even when real-world identity is shared. Add only if not already known as a variant.
-if 'keira-veyston' not in by_id:raise ValueError('Missing prime')
-if 'wilder-nevby' not in by_id:raise ValueError('Missing current')
+if 'boomer-esiason-prime' not in by_id:raise ValueError('Missing prime')
+if 'boomer-esiason-current' not in by_id:raise ValueError('Missing current')
 # Integrity
 assert len(set(a['id'] for a in athletes))==len(athletes)
 assert len(perks['signatures'])==len(athletes)
 assert set(a['id'] for a in athletes)==set(p['athlete_id'] for p in perks['signatures'])
 assert set(a['id'] for a in athletes).issuperset(source_ids)
 assert len([a for a in athletes if 'COLLEGE_MASCOTS' in a.get('collection_tags',[])])==100
-assert len([a for a in athletes if 'PIONEERS_TOP_100' in a.get('collection_tags',[])])==100
-for tag in ['PIONEERS_TOP_100','IU_2025_CHAMPIONS','FRIENDS_REQUESTS','COLLEGE_MASCOTS','PRO_MASCOTS']:
+assert len([a for a in athletes if 'BEARS_TOP_100' in a.get('collection_tags',[])])==100
+for tag in ['BEARS_TOP_100','IU_2025_CHAMPIONS','FRIENDS_REQUESTS','COLLEGE_MASCOTS','PRO_MASCOTS']:
  collections[tag]=sum(tag in a.get('collection_tags',[]) for a in athletes)
 for tag in ['NFL_MASCOTS','NBA_MASCOTS','MLB_MASCOTS','NHL_MASCOTS']:collections[tag]=sum(tag in a.get('collection_tags',[]) for a in athletes)
 
 (ROOT/'roster_v4.json').write_text(json.dumps(athletes,ensure_ascii=False,separators=(',',':')))
 (ROOT/'perks_v4.json').write_text(json.dumps(perks,ensure_ascii=False,separators=(',',':')))
-manifest={'version':'v4.0-underlying-game','total_unique':len(athletes),'original_athletes':len(source_ids),'added':len(athletes)-len(source_ids),'collections':collections,'source_links':SOURCES,'review_needed':reviews,'no_official_mascot_programs':{'GFL':['Lakevale Quicksilver','Dunmere Paladins','Redmere Crows','Redmere Asteroids'],'HBL':['Elmmarsh Palominos','Brooklake Gryphons','Dunmere Emberhawks','Redmere Huntsmen'],'DBL':['Dunmere Shrikes','Dunmere Pathfinders','Redmere Sentinels'],'FHL':['Redmere Harpooners']},'selection_policy':'All 100 Pioneers in one collection; existing players never duplicated. College 100 unique schools. Historical teams and variants share identity via tags. Ratings fictional and standardized.'}
+manifest={'version':'v4.0-underlying-game','total_unique':len(athletes),'original_athletes':len(source_ids),'added':len(athletes)-len(source_ids),'collections':collections,'source_links':SOURCES,'review_needed':reviews,'no_official_mascot_programs':{'NFL':['Green Bay Packers','Los Angeles Chargers','New York Giants','New York Jets'],'NBA':['Brooklyn Nets','Golden State Warriors','Los Angeles Lakers','New York Knicks'],'MLB':['Los Angeles Angels','Los Angeles Dodgers','New York Yankees'],'NHL':['New York Rangers']},'selection_policy':'All 100 Bears in one collection; existing players never duplicated. College 100 unique schools. Historical teams and variants share identity via tags. Ratings fictional and standardized.'}
 (ROOT/'manifest_v4.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False))
 with (ROOT/'catalog_v4.csv').open('w',newline='') as f:
  w=csv.writer(f);w.writerow(['id','name','category','role','team','collections','identity_review']);

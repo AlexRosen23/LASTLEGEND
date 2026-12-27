@@ -7,9 +7,9 @@ const ctx=vm.createContext({console,Math,Date,crypto:{getRandomValues:a=>(a[0]=2
 vm.runInContext(code,ctx); const get=x=>vm.runInContext(x,ctx);
 const opts=get('opts'),Sim=get('Simulation'),look=get('appearanceFor'),figure=get('figureSVG'),leaders=get('leaderBoardMarkup');
 opts.athletes=athletes;opts.profiles=new Map(athletes.map(a=>[a.id,a]));opts.perks=perks;
-const lebron=opts.profiles.get('cassius-veyner'),trey=opts.profiles.get('elric-dalcombe');
+const lebron=opts.profiles.get('lebron-james'),trey=opts.profiles.get('trey-mcbride');
 assert(lebron&&trey);
-// v31: no curated real-person looks; every look comes from the fictional id.
+// No hand-tuned looks of real people: every look is generated from the id.
 assert.equal(look(lebron).number,lebron.number);assert(!('source' in look(lebron)));assert.deepEqual(look(lebron),look(lebron));
 assert.equal(look(trey).number,trey.number);assert(look(trey).primary);assert(look(trey).helmet);
 assert(figure(lebron,{large:true}).includes('<svg'));

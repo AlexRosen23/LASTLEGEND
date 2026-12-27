@@ -9,7 +9,7 @@ const kindOf=a=>a.render_type||((a.kind==='mascot')?'mascot':(a.kind==='animal'?
 const modelOf=a=>{
  const kind=kindOf(a),text=[a.name,a.team,a.era].filter(Boolean).join(' ').toLowerCase();
  if(kind!=='mascot')return kind;
- if(a.mascot_model)return a.mascot_model; // v31: fictional mascots keep their original body plan
+ if(a.mascot_model)return a.mascot_model; // mascots have fictional names but keep their original body plan
  if(/owl|eagle|bird|hawk|raven|falcon|duck|rooster|cardinal|parrot|jay|pelican|penguin|buzzard|wildcat bird/.test(text))return 'bird';
  if(/bull|ram|goat|bison|buffalo|longhorn|ox|horn|minotaur/.test(text))return 'horned';
  if(/bear|bruin|panda|grizzly/.test(text))return 'bear';

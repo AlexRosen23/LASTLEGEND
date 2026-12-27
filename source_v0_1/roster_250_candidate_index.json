@@ -1,9 +1,9 @@
 [
   {
-    "id": "dario-brackster",
-    "display_name": "Dario Brackster",
+    "id": "michael-jordan",
+    "display_name": "Michael Jordan",
     "sport": "Basketball",
-    "draft_uniform_context": "Plainsmen 1995-96",
+    "draft_uniform_context": "Bulls 1995-96",
     "uniform_type": "basketball_jersey",
     "jersey_number": "23",
     "number_type": "jersey_or_race",
@@ -13,10 +13,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "cassius-veyner",
-    "display_name": "Cassius Veyner",
+    "id": "lebron-james",
+    "display_name": "LeBron James",
     "sport": "Basketball",
-    "draft_uniform_context": "Zephyrs 2015-16",
+    "draft_uniform_context": "Cavaliers 2015-16",
     "uniform_type": "basketball_jersey",
     "jersey_number": "23",
     "number_type": "jersey_or_race",
@@ -26,10 +26,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "odessa-sablemore",
-    "display_name": "Odessa Sablemore",
+    "id": "kobe-bryant",
+    "display_name": "Kobe Bryant",
     "sport": "Basketball",
-    "draft_uniform_context": "Emberhawks 2007-08",
+    "draft_uniform_context": "Lakers 2007-08",
     "uniform_type": "basketball_jersey",
     "jersey_number": "24",
     "number_type": "jersey_or_race",
@@ -39,10 +39,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "xiomara-garmere",
-    "display_name": "Xiomara Garmere",
+    "id": "shaquille-o-neal",
+    "display_name": "Shaquille O'Neal",
     "sport": "Basketball",
-    "draft_uniform_context": "Emberhawks 1999-00",
+    "draft_uniform_context": "Lakers 1999-00",
     "uniform_type": "basketball_jersey",
     "jersey_number": "34",
     "number_type": "jersey_or_race",
@@ -52,10 +52,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "santi-kelstead",
-    "display_name": "Santi Kelstead",
+    "id": "stephen-curry",
+    "display_name": "Stephen Curry",
     "sport": "Basketball",
-    "draft_uniform_context": "Gryphons 2015-16",
+    "draft_uniform_context": "Warriors 2015-16",
     "uniform_type": "basketball_jersey",
     "jersey_number": "30",
     "number_type": "jersey_or_race",
@@ -65,10 +65,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "auden-yaring",
-    "display_name": "Auden Yaring",
+    "id": "magic-johnson",
+    "display_name": "Magic Johnson",
     "sport": "Basketball",
-    "draft_uniform_context": "Emberhawks 1986-87",
+    "draft_uniform_context": "Lakers 1986-87",
     "uniform_type": "basketball_jersey",
     "jersey_number": "32",
     "number_type": "jersey_or_race",
@@ -78,10 +78,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "orrin-wesford",
-    "display_name": "Orrin Wesford",
+    "id": "larry-bird",
+    "display_name": "Larry Bird",
     "sport": "Basketball",
-    "draft_uniform_context": "Glaciers 1985-86",
+    "draft_uniform_context": "Celtics 1985-86",
     "uniform_type": "basketball_jersey",
     "jersey_number": "33",
     "number_type": "jersey_or_race",
@@ -91,10 +91,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "hollis-wickcombe",
-    "display_name": "Hollis Wickcombe",
+    "id": "kareem-abdul-jabbar",
+    "display_name": "Kareem Abdul-Jabbar",
     "sport": "Basketball",
-    "draft_uniform_context": "Emberhawks 1979-80",
+    "draft_uniform_context": "Lakers 1979-80",
     "uniform_type": "basketball_jersey",
     "jersey_number": "33",
     "number_type": "jersey_or_race",
@@ -104,10 +104,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "esme-veyner",
-    "display_name": "Esme Veyner",
+    "id": "wilt-chamberlain",
+    "display_name": "Wilt Chamberlain",
     "sport": "Basketball",
-    "draft_uniform_context": "Rangefinders 1966-67",
+    "draft_uniform_context": "76ers 1966-67",
     "uniform_type": "basketball_jersey",
     "jersey_number": "13",
     "number_type": "jersey_or_race",
@@ -117,10 +117,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "evander-garstead",
-    "display_name": "Evander Garstead",
+    "id": "bill-russell",
+    "display_name": "Bill Russell",
     "sport": "Basketball",
-    "draft_uniform_context": "Glaciers 1961-62",
+    "draft_uniform_context": "Celtics 1961-62",
     "uniform_type": "basketball_jersey",
     "jersey_number": "6",
     "number_type": "jersey_or_race",
@@ -130,10 +130,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "orrin-thornard",
-    "display_name": "Orrin Thornard",
+    "id": "tim-duncan",
+    "display_name": "Tim Duncan",
     "sport": "Basketball",
-    "draft_uniform_context": "Sawtooths 2002-03",
+    "draft_uniform_context": "Spurs 2002-03",
     "uniform_type": "basketball_jersey",
     "jersey_number": "21",
     "number_type": "jersey_or_race",
@@ -143,10 +143,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ren-inglevale",
-    "display_name": "Ren Inglevale",
+    "id": "kevin-durant",
+    "display_name": "Kevin Durant",
     "sport": "Basketball",
-    "draft_uniform_context": "Summit 2013-14",
+    "draft_uniform_context": "Thunder 2013-14",
     "uniform_type": "basketball_jersey",
     "jersey_number": "35",
     "number_type": "jersey_or_race",
@@ -156,10 +156,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "paloma-selman",
-    "display_name": "Paloma Selman",
+    "id": "hakeem-olajuwon",
+    "display_name": "Hakeem Olajuwon",
     "sport": "Basketball",
-    "draft_uniform_context": "Inferno 1993-94",
+    "draft_uniform_context": "Rockets 1993-94",
     "uniform_type": "basketball_jersey",
     "jersey_number": "34",
     "number_type": "jersey_or_race",
@@ -169,10 +169,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "tomas-aberton",
-    "display_name": "Tomas Aberton",
+    "id": "giannis-antetokounmpo",
+    "display_name": "Giannis Antetokounmpo",
     "sport": "Basketball",
-    "draft_uniform_context": "Eclipse 2019-20",
+    "draft_uniform_context": "Bucks 2019-20",
     "uniform_type": "basketball_jersey",
     "jersey_number": "34",
     "number_type": "jersey_or_race",
@@ -182,10 +182,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "lark-wesden-nikola-joki",
-    "display_name": "Lark Wesden",
+    "id": "nikola-joki",
+    "display_name": "Nikola Jokić",
     "sport": "Basketball",
-    "draft_uniform_context": "Watchmen 2022-23",
+    "draft_uniform_context": "Nuggets 2022-23",
     "uniform_type": "basketball_jersey",
     "jersey_number": "15",
     "number_type": "jersey_or_race",
@@ -195,10 +195,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "marek-branthorpe",
-    "display_name": "Marek Branthorpe",
+    "id": "dwyane-wade",
+    "display_name": "Dwyane Wade",
     "sport": "Basketball",
-    "draft_uniform_context": "Canyoneers 2008-09",
+    "draft_uniform_context": "Heat 2008-09",
     "uniform_type": "basketball_jersey",
     "jersey_number": "3",
     "number_type": "jersey_or_race",
@@ -208,10 +208,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "cassius-galeston",
-    "display_name": "Cassius Galeston",
+    "id": "dirk-nowitzki",
+    "display_name": "Dirk Nowitzki",
     "sport": "Basketball",
-    "draft_uniform_context": "Leopards 2010-11",
+    "draft_uniform_context": "Mavericks 2010-11",
     "uniform_type": "basketball_jersey",
     "jersey_number": "41",
     "number_type": "jersey_or_race",
@@ -221,10 +221,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "lorcan-kirkston",
-    "display_name": "Lorcan Kirkston",
+    "id": "allen-iverson",
+    "display_name": "Allen Iverson",
     "sport": "Basketball",
-    "draft_uniform_context": "Rangefinders 2000-01",
+    "draft_uniform_context": "76ers 2000-01",
     "uniform_type": "basketball_jersey",
     "jersey_number": "3",
     "number_type": "jersey_or_race",
@@ -234,10 +234,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "adaeze-garlow",
-    "display_name": "Adaeze Garlow",
+    "id": "charles-barkley",
+    "display_name": "Charles Barkley",
     "sport": "Basketball",
-    "draft_uniform_context": "Lumberjacks 1992-93",
+    "draft_uniform_context": "Suns 1992-93",
     "uniform_type": "basketball_jersey",
     "jersey_number": "34",
     "number_type": "jersey_or_race",
@@ -247,10 +247,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "dax-jorett",
-    "display_name": "Dax Jorett",
+    "id": "kevin-garnett",
+    "display_name": "Kevin Garnett",
     "sport": "Basketball",
-    "draft_uniform_context": "Glaciers 2007-08",
+    "draft_uniform_context": "Celtics 2007-08",
     "uniform_type": "basketball_jersey",
     "jersey_number": "5",
     "number_type": "jersey_or_race",
@@ -260,10 +260,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "osric-fenett",
-    "display_name": "Osric Fenett",
+    "id": "david-robinson",
+    "display_name": "David Robinson",
     "sport": "Basketball",
-    "draft_uniform_context": "Sawtooths 1994-95",
+    "draft_uniform_context": "Spurs 1994-95",
     "uniform_type": "basketball_jersey",
     "jersey_number": "50",
     "number_type": "jersey_or_race",
@@ -273,10 +273,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "selah-larfield",
-    "display_name": "Selah Larfield",
+    "id": "oscar-robertson",
+    "display_name": "Oscar Robertson",
     "sport": "Basketball",
-    "draft_uniform_context": "Tarpons 1963-64",
+    "draft_uniform_context": "Royals 1963-64",
     "uniform_type": "basketball_jersey",
     "jersey_number": "14",
     "number_type": "jersey_or_race",
@@ -286,10 +286,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "niall-jasvale",
-    "display_name": "Niall Jasvale",
+    "id": "jerry-west",
+    "display_name": "Jerry West",
     "sport": "Basketball",
-    "draft_uniform_context": "Emberhawks 1969-70",
+    "draft_uniform_context": "Lakers 1969-70",
     "uniform_type": "basketball_jersey",
     "jersey_number": "44",
     "number_type": "jersey_or_race",
@@ -299,10 +299,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "lennox-jorthorpe",
-    "display_name": "Lennox Jorthorpe",
+    "id": "julius-erving",
+    "display_name": "Julius Erving",
     "sport": "Basketball",
-    "draft_uniform_context": "Rangefinders 1980-81",
+    "draft_uniform_context": "76ers 1980-81",
     "uniform_type": "basketball_jersey",
     "jersey_number": "6",
     "number_type": "jersey_or_race",
@@ -312,10 +312,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "yannick-corrmere",
-    "display_name": "Yannick Corrmere",
+    "id": "kawhi-leonard",
+    "display_name": "Kawhi Leonard",
     "sport": "Basketball",
-    "draft_uniform_context": "Talons 2018-19",
+    "draft_uniform_context": "Raptors 2018-19",
     "uniform_type": "basketball_jersey",
     "jersey_number": "2",
     "number_type": "jersey_or_race",
@@ -325,10 +325,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "paulo-ulmley",
-    "display_name": "Paulo Ulmley",
+    "id": "james-harden",
+    "display_name": "James Harden",
     "sport": "Basketball",
-    "draft_uniform_context": "Inferno 2017-18",
+    "draft_uniform_context": "Rockets 2017-18",
     "uniform_type": "basketball_jersey",
     "jersey_number": "13",
     "number_type": "jersey_or_race",
@@ -338,10 +338,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "oakley-norham",
-    "display_name": "Oakley Norham",
+    "id": "russell-westbrook",
+    "display_name": "Russell Westbrook",
     "sport": "Basketball",
-    "draft_uniform_context": "Summit 2016-17",
+    "draft_uniform_context": "Thunder 2016-17",
     "uniform_type": "basketball_jersey",
     "jersey_number": "0",
     "number_type": "jersey_or_race",
@@ -351,10 +351,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "dorian-kelwin-luka-don-i",
-    "display_name": "Dorian Kelwin",
+    "id": "luka-don-i",
+    "display_name": "Luka Dončić",
     "sport": "Basketball",
-    "draft_uniform_context": "Leopards 2023-24",
+    "draft_uniform_context": "Mavericks 2023-24",
     "uniform_type": "basketball_jersey",
     "jersey_number": "77",
     "number_type": "jersey_or_race",
@@ -364,10 +364,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "isolde-uxmore",
-    "display_name": "Isolde Uxmore",
+    "id": "chris-paul",
+    "display_name": "Chris Paul",
     "sport": "Basketball",
-    "draft_uniform_context": "Swifts 2007-08",
+    "draft_uniform_context": "Hornets 2007-08",
     "uniform_type": "basketball_jersey",
     "jersey_number": "3",
     "number_type": "jersey_or_race",
@@ -377,10 +377,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "elodie-aberwick",
-    "display_name": "Elodie Aberwick",
+    "id": "anthony-davis",
+    "display_name": "Anthony Davis",
     "sport": "Basketball",
-    "draft_uniform_context": "Drifters 2017-18",
+    "draft_uniform_context": "Pelicans 2017-18",
     "uniform_type": "basketball_jersey",
     "jersey_number": "23",
     "number_type": "jersey_or_race",
@@ -390,10 +390,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "zeke-larster",
-    "display_name": "Zeke Larster",
+    "id": "lisa-leslie",
+    "display_name": "Lisa Leslie",
     "sport": "Basketball",
-    "draft_uniform_context": "Voltage 2001",
+    "draft_uniform_context": "Sparks 2001",
     "uniform_type": "basketball_jersey",
     "jersey_number": "9",
     "number_type": "jersey_or_race",
@@ -403,10 +403,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "finnian-pellster",
-    "display_name": "Finnian Pellster",
+    "id": "diana-taurasi",
+    "display_name": "Diana Taurasi",
     "sport": "Basketball",
-    "draft_uniform_context": "Grenadiers 2009",
+    "draft_uniform_context": "Mercury 2009",
     "uniform_type": "basketball_jersey",
     "jersey_number": "3",
     "number_type": "jersey_or_race",
@@ -416,10 +416,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "nash-belton",
-    "display_name": "Nash Belton",
+    "id": "maya-moore",
+    "display_name": "Maya Moore",
     "sport": "Basketball",
-    "draft_uniform_context": "Moose 2014",
+    "draft_uniform_context": "Lynx 2014",
     "uniform_type": "basketball_jersey",
     "jersey_number": "23",
     "number_type": "jersey_or_race",
@@ -429,10 +429,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "petra-lindby",
-    "display_name": "Petra Lindby",
+    "id": "candace-parker",
+    "display_name": "Candace Parker",
     "sport": "Basketball",
-    "draft_uniform_context": "Voltage 2013",
+    "draft_uniform_context": "Sparks 2013",
     "uniform_type": "basketball_jersey",
     "jersey_number": "3",
     "number_type": "jersey_or_race",
@@ -442,10 +442,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "bastian-hollinmore",
-    "display_name": "Bastian Hollinmore",
+    "id": "a-ja-wilson",
+    "display_name": "A'ja Wilson",
     "sport": "Basketball",
-    "draft_uniform_context": "Junebugs 2023",
+    "draft_uniform_context": "Aces 2023",
     "uniform_type": "basketball_jersey",
     "jersey_number": "22",
     "number_type": "jersey_or_race",
@@ -455,10 +455,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jensen-corrstead",
-    "display_name": "Jensen Corrstead",
+    "id": "tom-brady",
+    "display_name": "Tom Brady",
     "sport": "American Football",
-    "draft_uniform_context": "Egrets 2007",
+    "draft_uniform_context": "Patriots 2007",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "12",
     "number_type": "jersey_or_race",
@@ -468,10 +468,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "evander-jasworth",
-    "display_name": "Evander Jasworth",
+    "id": "patrick-mahomes",
+    "display_name": "Patrick Mahomes",
     "sport": "American Football",
-    "draft_uniform_context": "Sphinxes 2022",
+    "draft_uniform_context": "Chiefs 2022",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "15",
     "number_type": "jersey_or_race",
@@ -481,10 +481,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "amara-garholt",
-    "display_name": "Amara Garholt",
+    "id": "jerry-rice",
+    "display_name": "Jerry Rice",
     "sport": "American Football",
-    "draft_uniform_context": "Excavators 1995",
+    "draft_uniform_context": "49ers 1995",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "80",
     "number_type": "jersey_or_race",
@@ -494,10 +494,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jory-quilllow",
-    "display_name": "Jory Quilllow",
+    "id": "jim-brown",
+    "display_name": "Jim Brown",
     "sport": "American Football",
-    "draft_uniform_context": "Jackrabbits 1963",
+    "draft_uniform_context": "Browns 1963",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "32",
     "number_type": "jersey_or_race",
@@ -507,10 +507,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "sloane-veyhurst",
-    "display_name": "Sloane Veyhurst",
+    "id": "walter-payton",
+    "display_name": "Walter Payton",
     "sport": "American Football",
-    "draft_uniform_context": "Pioneers 1977",
+    "draft_uniform_context": "Bears 1977",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "34",
     "number_type": "jersey_or_race",
@@ -520,10 +520,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "avalon-ellingworth",
-    "display_name": "Avalon Ellingworth",
+    "id": "barry-sanders",
+    "display_name": "Barry Sanders",
     "sport": "American Football",
-    "draft_uniform_context": "Bowmen 1997",
+    "draft_uniform_context": "Lions 1997",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "20",
     "number_type": "jersey_or_race",
@@ -533,10 +533,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "dario-hartmere",
-    "display_name": "Dario Hartmere",
+    "id": "peyton-manning",
+    "display_name": "Peyton Manning",
     "sport": "American Football",
-    "draft_uniform_context": "Windjammers 2004",
+    "draft_uniform_context": "Colts 2004",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "18",
     "number_type": "jersey_or_race",
@@ -546,10 +546,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jonah-pellwood",
-    "display_name": "Jonah Pellwood",
+    "id": "joe-montana",
+    "display_name": "Joe Montana",
     "sport": "American Football",
-    "draft_uniform_context": "Excavators 1989",
+    "draft_uniform_context": "49ers 1989",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "16",
     "number_type": "jersey_or_race",
@@ -559,10 +559,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ardell-uxson",
-    "display_name": "Ardell Uxson",
+    "id": "aaron-rodgers",
+    "display_name": "Aaron Rodgers",
     "sport": "American Football",
-    "draft_uniform_context": "Quicksilver 2011",
+    "draft_uniform_context": "Packers 2011",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "12",
     "number_type": "jersey_or_race",
@@ -572,10 +572,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "asher-draman",
-    "display_name": "Asher Draman",
+    "id": "dan-marino",
+    "display_name": "Dan Marino",
     "sport": "American Football",
-    "draft_uniform_context": "Crossbows 1984",
+    "draft_uniform_context": "Dolphins 1984",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "13",
     "number_type": "jersey_or_race",
@@ -585,10 +585,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ezra-aberer",
-    "display_name": "Ezra Aberer",
+    "id": "brett-favre",
+    "display_name": "Brett Favre",
     "sport": "American Football",
-    "draft_uniform_context": "Quicksilver 1996",
+    "draft_uniform_context": "Packers 1996",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "4",
     "number_type": "jersey_or_race",
@@ -598,10 +598,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "taro-treden",
-    "display_name": "Taro Treden",
+    "id": "randy-moss",
+    "display_name": "Randy Moss",
     "sport": "American Football",
-    "draft_uniform_context": "Minotaurs 2003",
+    "draft_uniform_context": "Vikings 2003",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "84",
     "number_type": "jersey_or_race",
@@ -611,10 +611,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "isolde-woldelow",
-    "display_name": "Isolde Woldelow",
+    "id": "calvin-johnson",
+    "display_name": "Calvin Johnson",
     "sport": "American Football",
-    "draft_uniform_context": "Bowmen 2012",
+    "draft_uniform_context": "Lions 2012",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "81",
     "number_type": "jersey_or_race",
@@ -624,10 +624,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "amara-lomson",
-    "display_name": "Amara Lomson",
+    "id": "terrell-owens",
+    "display_name": "Terrell Owens",
     "sport": "American Football",
-    "draft_uniform_context": "Vultures 2004",
+    "draft_uniform_context": "Eagles 2004",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "81",
     "number_type": "jersey_or_race",
@@ -637,10 +637,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "asher-ellingmore",
-    "display_name": "Asher Ellingmore",
+    "id": "rob-gronkowski",
+    "display_name": "Rob Gronkowski",
     "sport": "American Football",
-    "draft_uniform_context": "Egrets 2011",
+    "draft_uniform_context": "Patriots 2011",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "87",
     "number_type": "jersey_or_race",
@@ -650,10 +650,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "bayo-quilllow",
-    "display_name": "Bayo Quilllow",
+    "id": "travis-kelce",
+    "display_name": "Travis Kelce",
     "sport": "American Football",
-    "draft_uniform_context": "Sphinxes 2022",
+    "draft_uniform_context": "Chiefs 2022",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "87",
     "number_type": "jersey_or_race",
@@ -663,10 +663,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "merritt-branmont",
-    "display_name": "Merritt Branmont",
+    "id": "tyreek-hill",
+    "display_name": "Tyreek Hill",
     "sport": "American Football",
-    "draft_uniform_context": "Crossbows 2023",
+    "draft_uniform_context": "Dolphins 2023",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "10",
     "number_type": "jersey_or_race",
@@ -676,10 +676,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ilan-taler",
-    "display_name": "Ilan Taler",
+    "id": "deion-sanders",
+    "display_name": "Deion Sanders",
     "sport": "American Football",
-    "draft_uniform_context": "Scouts 1992",
+    "draft_uniform_context": "Falcons 1992",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "21",
     "number_type": "jersey_or_race",
@@ -689,10 +689,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "paloma-kirkwell",
-    "display_name": "Paloma Kirkwell",
+    "id": "lawrence-taylor",
+    "display_name": "Lawrence Taylor",
     "sport": "American Football",
-    "draft_uniform_context": "Crows 1986",
+    "draft_uniform_context": "Giants 1986",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "56",
     "number_type": "jersey_or_race",
@@ -702,10 +702,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "liora-pryham",
-    "display_name": "Liora Pryham",
+    "id": "reggie-white",
+    "display_name": "Reggie White",
     "sport": "American Football",
-    "draft_uniform_context": "Quicksilver 1998",
+    "draft_uniform_context": "Packers 1998",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "92",
     "number_type": "jersey_or_race",
@@ -715,10 +715,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "cormac-zellworth",
-    "display_name": "Cormac Zellworth",
+    "id": "ray-lewis",
+    "display_name": "Ray Lewis",
     "sport": "American Football",
-    "draft_uniform_context": "Foxhounds 2000",
+    "draft_uniform_context": "Ravens 2000",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "52",
     "number_type": "jersey_or_race",
@@ -728,10 +728,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jessa-thornett",
-    "display_name": "Jessa Thornett",
+    "id": "ed-reed",
+    "display_name": "Ed Reed",
     "sport": "American Football",
-    "draft_uniform_context": "Foxhounds 2004",
+    "draft_uniform_context": "Ravens 2004",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "20",
     "number_type": "jersey_or_race",
@@ -741,10 +741,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "nico-radby",
-    "display_name": "Nico Radby",
+    "id": "troy-polamalu",
+    "display_name": "Troy Polamalu",
     "sport": "American Football",
-    "draft_uniform_context": "Warblers 2010",
+    "draft_uniform_context": "Steelers 2010",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "43",
     "number_type": "jersey_or_race",
@@ -754,10 +754,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "cillian-fenster",
-    "display_name": "Cillian Fenster",
+    "id": "j-j-watt",
+    "display_name": "J.J. Watt",
     "sport": "American Football",
-    "draft_uniform_context": "Surveyors 2014",
+    "draft_uniform_context": "Texans 2014",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "99",
     "number_type": "jersey_or_race",
@@ -767,10 +767,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jensen-rookson",
-    "display_name": "Jensen Rookson",
+    "id": "aaron-donald",
+    "display_name": "Aaron Donald",
     "sport": "American Football",
-    "draft_uniform_context": "Corsairs 2018",
+    "draft_uniform_context": "Rams 2018",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "99",
     "number_type": "jersey_or_race",
@@ -780,10 +780,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "florian-dalow",
-    "display_name": "Florian Dalow",
+    "id": "derrick-henry",
+    "display_name": "Derrick Henry",
     "sport": "American Football",
-    "draft_uniform_context": "Coyotes 2020",
+    "draft_uniform_context": "Titans 2020",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "22",
     "number_type": "jersey_or_race",
@@ -793,10 +793,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "obi-penmont",
-    "display_name": "Obi Penmont",
+    "id": "adrian-peterson",
+    "display_name": "Adrian Peterson",
     "sport": "American Football",
-    "draft_uniform_context": "Minotaurs 2012",
+    "draft_uniform_context": "Vikings 2012",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "28",
     "number_type": "jersey_or_race",
@@ -806,10 +806,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "thaddeus-zellby",
-    "display_name": "Thaddeus Zellby",
+    "id": "lamar-jackson",
+    "display_name": "Lamar Jackson",
     "sport": "American Football",
-    "draft_uniform_context": "Foxhounds 2019",
+    "draft_uniform_context": "Ravens 2019",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "8",
     "number_type": "jersey_or_race",
@@ -819,10 +819,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "farah-quenden",
-    "display_name": "Farah Quenden",
+    "id": "michael-vick",
+    "display_name": "Michael Vick",
     "sport": "American Football",
-    "draft_uniform_context": "Scouts 2004",
+    "draft_uniform_context": "Falcons 2004",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "7",
     "number_type": "jersey_or_race",
@@ -832,10 +832,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "hadley-stanner",
-    "display_name": "Hadley Stanner",
+    "id": "bo-jackson",
+    "display_name": "Bo Jackson",
     "sport": "American Football",
-    "draft_uniform_context": "Banshees 1990",
+    "draft_uniform_context": "Raiders 1990",
     "uniform_type": "football_pads_jersey",
     "jersey_number": "34",
     "number_type": "jersey_or_race",
@@ -845,10 +845,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "kieran-lommont",
-    "display_name": "Kieran Lommont",
+    "id": "lionel-messi",
+    "display_name": "Lionel Messi",
     "sport": "Association Football",
-    "draft_uniform_context": "Pinecliff Wanderers 2011-12",
+    "draft_uniform_context": "Barcelona 2011-12",
     "uniform_type": "soccer_kit",
     "jersey_number": "10",
     "number_type": "jersey_or_race",
@@ -858,10 +858,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "stellan-galegate",
-    "display_name": "Stellan Galegate",
+    "id": "cristiano-ronaldo",
+    "display_name": "Cristiano Ronaldo",
     "sport": "Association Football",
-    "draft_uniform_context": "Redby Wanderers 2013-14",
+    "draft_uniform_context": "Real Madrid 2013-14",
     "uniform_type": "soccer_kit",
     "jersey_number": "7",
     "number_type": "jersey_or_race",
@@ -871,8 +871,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "linus-kelstead-pel",
-    "display_name": "Linus Kelstead",
+    "id": "pel",
+    "display_name": "Pelé",
     "sport": "Association Football",
     "draft_uniform_context": "Brazil 1970",
     "uniform_type": "soccer_kit",
@@ -884,8 +884,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "silas-quenline",
-    "display_name": "Silas Quenline",
+    "id": "diego-maradona",
+    "display_name": "Diego Maradona",
     "sport": "Association Football",
     "draft_uniform_context": "Argentina 1986",
     "uniform_type": "soccer_kit",
@@ -897,8 +897,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "imara-jorham",
-    "display_name": "Imara Jorham",
+    "id": "zinedine-zidane",
+    "display_name": "Zinedine Zidane",
     "sport": "Association Football",
     "draft_uniform_context": "France 1998",
     "uniform_type": "soccer_kit",
@@ -910,8 +910,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "hagen-jorby-ronaldo-naz-",
-    "display_name": "Hagen Jorby",
+    "id": "ronaldo-naz-rio",
+    "display_name": "Ronaldo Nazário",
     "sport": "Association Football",
     "draft_uniform_context": "Brazil 2002",
     "uniform_type": "soccer_kit",
@@ -923,10 +923,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "emeric-nevfield",
-    "display_name": "Emeric Nevfield",
+    "id": "ronaldinho",
+    "display_name": "Ronaldinho",
     "sport": "Association Football",
-    "draft_uniform_context": "Pinecliff Wanderers 2005-06",
+    "draft_uniform_context": "Barcelona 2005-06",
     "uniform_type": "soccer_kit",
     "jersey_number": "10",
     "number_type": "jersey_or_race",
@@ -936,8 +936,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "rhett-fengate-kylian-mbapp",
-    "display_name": "Rhett Fengate",
+    "id": "kylian-mbapp",
+    "display_name": "Kylian Mbappé",
     "sport": "Association Football",
     "draft_uniform_context": "France 2022",
     "uniform_type": "soccer_kit",
@@ -949,8 +949,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "greer-ivesing",
-    "display_name": "Greer Ivesing",
+    "id": "neymar",
+    "display_name": "Neymar",
     "sport": "Association Football",
     "draft_uniform_context": "Brazil 2014",
     "uniform_type": "soccer_kit",
@@ -962,10 +962,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "emeka-jasford",
-    "display_name": "Emeka Jasford",
+    "id": "thierry-henry",
+    "display_name": "Thierry Henry",
     "sport": "Association Football",
-    "draft_uniform_context": "Embervale Harriers 2003-04",
+    "draft_uniform_context": "Arsenal 2003-04",
     "uniform_type": "soccer_kit",
     "jersey_number": "14",
     "number_type": "jersey_or_race",
@@ -975,10 +975,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "dalia-duncroft-andr-s-inies",
-    "display_name": "Dalia Duncroft",
+    "id": "andr-s-iniesta",
+    "display_name": "Andrés Iniesta",
     "sport": "Association Football",
-    "draft_uniform_context": "Pinecliff Wanderers 2010-11",
+    "draft_uniform_context": "Barcelona 2010-11",
     "uniform_type": "soccer_kit",
     "jersey_number": "8",
     "number_type": "jersey_or_race",
@@ -988,10 +988,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "osric-eskgate-xavi-hern-nd",
-    "display_name": "Osric Eskgate",
+    "id": "xavi-hern-ndez",
+    "display_name": "Xavi Hernández",
     "sport": "Association Football",
-    "draft_uniform_context": "Pinecliff Wanderers 2010-11",
+    "draft_uniform_context": "Barcelona 2010-11",
     "uniform_type": "soccer_kit",
     "jersey_number": "6",
     "number_type": "jersey_or_race",
@@ -1001,8 +1001,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ambrose-wickett-luka-modri",
-    "display_name": "Ambrose Wickett",
+    "id": "luka-modri",
+    "display_name": "Luka Modrić",
     "sport": "Association Football",
     "draft_uniform_context": "Croatia 2018",
     "uniform_type": "soccer_kit",
@@ -1014,10 +1014,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "kaia-hartsby",
-    "display_name": "Kaia Hartsby",
+    "id": "kevin-de-bruyne",
+    "display_name": "Kevin De Bruyne",
     "sport": "Association Football",
-    "draft_uniform_context": "Calbridge Wanderers 2022-23",
+    "draft_uniform_context": "Manchester City 2022-23",
     "uniform_type": "soccer_kit",
     "jersey_number": "17",
     "number_type": "jersey_or_race",
@@ -1027,10 +1027,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "chidi-branworth",
-    "display_name": "Chidi Branworth",
+    "id": "erling-haaland",
+    "display_name": "Erling Haaland",
     "sport": "Association Football",
-    "draft_uniform_context": "Calbridge Wanderers 2022-23",
+    "draft_uniform_context": "Manchester City 2022-23",
     "uniform_type": "soccer_kit",
     "jersey_number": "9",
     "number_type": "jersey_or_race",
@@ -1040,10 +1040,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ilan-eskley",
-    "display_name": "Ilan Eskley",
+    "id": "mohamed-salah",
+    "display_name": "Mohamed Salah",
     "sport": "Association Football",
-    "draft_uniform_context": "Clayhurst Athletic 2017-18",
+    "draft_uniform_context": "Liverpool 2017-18",
     "uniform_type": "soccer_kit",
     "jersey_number": "11",
     "number_type": "jersey_or_race",
@@ -1053,10 +1053,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "nolan-dunstead",
-    "display_name": "Nolan Dunstead",
+    "id": "robert-lewandowski",
+    "display_name": "Robert Lewandowski",
     "sport": "Association Football",
-    "draft_uniform_context": "Fallhurst Athletic 2019-20",
+    "draft_uniform_context": "Bayern Munich 2019-20",
     "uniform_type": "soccer_kit",
     "jersey_number": "9",
     "number_type": "jersey_or_race",
@@ -1066,10 +1066,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "selah-jormont",
-    "display_name": "Selah Jormont",
+    "id": "george-best",
+    "display_name": "George Best",
     "sport": "Association Football",
-    "draft_uniform_context": "Clayhaven Athletic 1967-68",
+    "draft_uniform_context": "Manchester United 1967-68",
     "uniform_type": "soccer_kit",
     "jersey_number": "7",
     "number_type": "jersey_or_race",
@@ -1079,8 +1079,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "chidi-branwood",
-    "display_name": "Chidi Branwood",
+    "id": "johan-cruyff",
+    "display_name": "Johan Cruyff",
     "sport": "Association Football",
     "draft_uniform_context": "Netherlands 1974",
     "uniform_type": "soccer_kit",
@@ -1092,8 +1092,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "emeric-cressmore",
-    "display_name": "Emeric Cressmore",
+    "id": "franz-beckenbauer",
+    "display_name": "Franz Beckenbauer",
     "sport": "Association Football",
     "draft_uniform_context": "West Germany 1974",
     "uniform_type": "soccer_kit",
@@ -1105,10 +1105,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "seren-fenwell",
-    "display_name": "Seren Fenwell",
+    "id": "paolo-maldini",
+    "display_name": "Paolo Maldini",
     "sport": "Association Football",
-    "draft_uniform_context": "Westlake Rovers 2002-03",
+    "draft_uniform_context": "AC Milan 2002-03",
     "uniform_type": "soccer_kit",
     "jersey_number": "3",
     "number_type": "jersey_or_race",
@@ -1118,10 +1118,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "chidi-dunline",
-    "display_name": "Chidi Dunline",
+    "id": "sergio-ramos",
+    "display_name": "Sergio Ramos",
     "sport": "Association Football",
-    "draft_uniform_context": "Redby Wanderers 2013-14",
+    "draft_uniform_context": "Real Madrid 2013-14",
     "uniform_type": "soccer_kit",
     "jersey_number": "4",
     "number_type": "jersey_or_race",
@@ -1131,10 +1131,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jun-penson",
-    "display_name": "Jun Penson",
+    "id": "virgil-van-dijk",
+    "display_name": "Virgil van Dijk",
     "sport": "Association Football",
-    "draft_uniform_context": "Clayhurst Athletic 2018-19",
+    "draft_uniform_context": "Liverpool 2018-19",
     "uniform_type": "soccer_kit",
     "jersey_number": "4",
     "number_type": "jersey_or_race",
@@ -1144,8 +1144,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "fenwick-sableston",
-    "display_name": "Fenwick Sableston",
+    "id": "manuel-neuer",
+    "display_name": "Manuel Neuer",
     "sport": "Association Football",
     "draft_uniform_context": "Germany 2014",
     "uniform_type": "soccer_kit",
@@ -1157,8 +1157,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "merritt-garvale",
-    "display_name": "Merritt Garvale",
+    "id": "gianluigi-buffon",
+    "display_name": "Gianluigi Buffon",
     "sport": "Association Football",
     "draft_uniform_context": "Italy 2006",
     "uniform_type": "soccer_kit",
@@ -1170,8 +1170,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "bayo-stansby",
-    "display_name": "Bayo Stansby",
+    "id": "marta",
+    "display_name": "Marta",
     "sport": "Association Football",
     "draft_uniform_context": "Brazil 2007",
     "uniform_type": "soccer_kit",
@@ -1183,8 +1183,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "avalon-oaking",
-    "display_name": "Avalon Oaking",
+    "id": "alex-morgan",
+    "display_name": "Alex Morgan",
     "sport": "Association Football",
     "draft_uniform_context": "USA 2019",
     "uniform_type": "soccer_kit",
@@ -1196,8 +1196,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "maren-hartsby",
-    "display_name": "Maren Hartsby",
+    "id": "mia-hamm",
+    "display_name": "Mia Hamm",
     "sport": "Association Football",
     "draft_uniform_context": "USA 1999",
     "uniform_type": "soccer_kit",
@@ -1209,10 +1209,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "isolde-quillley",
-    "display_name": "Isolde Quillley",
+    "id": "alexia-putellas",
+    "display_name": "Alexia Putellas",
     "sport": "Association Football",
-    "draft_uniform_context": "Pinecliff Wanderers 2021-22",
+    "draft_uniform_context": "Barcelona 2021-22",
     "uniform_type": "soccer_kit",
     "jersey_number": "11",
     "number_type": "jersey_or_race",
@@ -1222,8 +1222,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "joaquin-dalgate-aitana-bonma",
-    "display_name": "Joaquin Dalgate",
+    "id": "aitana-bonmat",
+    "display_name": "Aitana Bonmatí",
     "sport": "Association Football",
     "draft_uniform_context": "Spain 2023",
     "uniform_type": "soccer_kit",
@@ -1235,10 +1235,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "cillian-aberfield",
-    "display_name": "Cillian Aberfield",
+    "id": "babe-ruth",
+    "display_name": "Babe Ruth",
     "sport": "Baseball",
-    "draft_uniform_context": "Sentinels 1927",
+    "draft_uniform_context": "Yankees 1927",
     "uniform_type": "baseball_jersey",
     "jersey_number": "3",
     "number_type": "jersey_or_race",
@@ -1248,10 +1248,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "thaddeus-vancevale",
-    "display_name": "Thaddeus Vancevale",
+    "id": "willie-mays",
+    "display_name": "Willie Mays",
     "sport": "Baseball",
-    "draft_uniform_context": "Crows 1954",
+    "draft_uniform_context": "Giants 1954",
     "uniform_type": "baseball_jersey",
     "jersey_number": "24",
     "number_type": "jersey_or_race",
@@ -1261,10 +1261,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "anders-jorard",
-    "display_name": "Anders Jorard",
+    "id": "hank-aaron",
+    "display_name": "Hank Aaron",
     "sport": "Baseball",
-    "draft_uniform_context": "Gales 1957",
+    "draft_uniform_context": "Braves 1957",
     "uniform_type": "baseball_jersey",
     "jersey_number": "44",
     "number_type": "jersey_or_race",
@@ -1274,10 +1274,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "yara-rookholt",
-    "display_name": "Yara Rookholt",
+    "id": "barry-bonds",
+    "display_name": "Barry Bonds",
     "sport": "Baseball",
-    "draft_uniform_context": "Crows 2001",
+    "draft_uniform_context": "Giants 2001",
     "uniform_type": "baseball_jersey",
     "jersey_number": "25",
     "number_type": "jersey_or_race",
@@ -1287,10 +1287,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "cormac-sablevale",
-    "display_name": "Cormac Sablevale",
+    "id": "ted-williams",
+    "display_name": "Ted Williams",
     "sport": "Baseball",
-    "draft_uniform_context": "Undertow 1941",
+    "draft_uniform_context": "Red Sox 1941",
     "uniform_type": "baseball_jersey",
     "jersey_number": "9",
     "number_type": "jersey_or_race",
@@ -1300,10 +1300,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "marisol-lindbrook",
-    "display_name": "Marisol Lindbrook",
+    "id": "jackie-robinson",
+    "display_name": "Jackie Robinson",
     "sport": "Baseball",
-    "draft_uniform_context": "Pathfinders 1949",
+    "draft_uniform_context": "Dodgers 1949",
     "uniform_type": "baseball_jersey",
     "jersey_number": "42",
     "number_type": "jersey_or_race",
@@ -1313,10 +1313,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "idris-thorncroft",
-    "display_name": "Idris Thorncroft",
+    "id": "mickey-mantle",
+    "display_name": "Mickey Mantle",
     "sport": "Baseball",
-    "draft_uniform_context": "Sentinels 1956",
+    "draft_uniform_context": "Yankees 1956",
     "uniform_type": "baseball_jersey",
     "jersey_number": "7",
     "number_type": "jersey_or_race",
@@ -1326,10 +1326,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "cedric-marley",
-    "display_name": "Cedric Marley",
+    "id": "ken-griffey-jr",
+    "display_name": "Ken Griffey Jr.",
     "sport": "Baseball",
-    "draft_uniform_context": "Nightjars 1997",
+    "draft_uniform_context": "Mariners 1997",
     "uniform_type": "baseball_jersey",
     "jersey_number": "24",
     "number_type": "jersey_or_race",
@@ -1339,10 +1339,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "yannick-morman",
-    "display_name": "Yannick Morman",
+    "id": "derek-jeter",
+    "display_name": "Derek Jeter",
     "sport": "Baseball",
-    "draft_uniform_context": "Sentinels 1999",
+    "draft_uniform_context": "Yankees 1999",
     "uniform_type": "baseball_jersey",
     "jersey_number": "2",
     "number_type": "jersey_or_race",
@@ -1352,10 +1352,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "teodor-dracombe",
-    "display_name": "Teodor Dracombe",
+    "id": "alex-rodriguez",
+    "display_name": "Alex Rodriguez",
     "sport": "Baseball",
-    "draft_uniform_context": "Sentinels 2007",
+    "draft_uniform_context": "Yankees 2007",
     "uniform_type": "baseball_jersey",
     "jersey_number": "13",
     "number_type": "jersey_or_race",
@@ -1365,10 +1365,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "alani-larworth",
-    "display_name": "Alani Larworth",
+    "id": "shohei-ohtani",
+    "display_name": "Shohei Ohtani",
     "sport": "Baseball",
-    "draft_uniform_context": "Pathfinders 2024",
+    "draft_uniform_context": "Dodgers 2024",
     "uniform_type": "baseball_jersey",
     "jersey_number": "17",
     "number_type": "jersey_or_race",
@@ -1378,10 +1378,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "calla-fenvale",
-    "display_name": "Calla Fenvale",
+    "id": "mike-trout",
+    "display_name": "Mike Trout",
     "sport": "Baseball",
-    "draft_uniform_context": "Shrikes 2012",
+    "draft_uniform_context": "Angels 2012",
     "uniform_type": "baseball_jersey",
     "jersey_number": "27",
     "number_type": "jersey_or_race",
@@ -1391,10 +1391,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "lyra-pellsby",
-    "display_name": "Lyra Pellsby",
+    "id": "albert-pujols",
+    "display_name": "Albert Pujols",
     "sport": "Baseball",
-    "draft_uniform_context": "Cartographers 2009",
+    "draft_uniform_context": "Cardinals 2009",
     "uniform_type": "baseball_jersey",
     "jersey_number": "5",
     "number_type": "jersey_or_race",
@@ -1404,10 +1404,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "leander-sablewood",
-    "display_name": "Leander Sablewood",
+    "id": "ichiro-suzuki",
+    "display_name": "Ichiro Suzuki",
     "sport": "Baseball",
-    "draft_uniform_context": "Nightjars 2004",
+    "draft_uniform_context": "Mariners 2004",
     "uniform_type": "baseball_jersey",
     "jersey_number": "51",
     "number_type": "jersey_or_race",
@@ -1417,10 +1417,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "florian-freymere",
-    "display_name": "Florian Freymere",
+    "id": "rickey-henderson",
+    "display_name": "Rickey Henderson",
     "sport": "Baseball",
-    "draft_uniform_context": "Foundry 1982",
+    "draft_uniform_context": "Athletics 1982",
     "uniform_type": "baseball_jersey",
     "jersey_number": "24",
     "number_type": "jersey_or_race",
@@ -1430,10 +1430,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "noa-sablener-pedro-mart-n",
-    "display_name": "Noa Sablener",
+    "id": "pedro-mart-nez",
+    "display_name": "Pedro Martínez",
     "sport": "Baseball",
-    "draft_uniform_context": "Undertow 1999",
+    "draft_uniform_context": "Red Sox 1999",
     "uniform_type": "baseball_jersey",
     "jersey_number": "45",
     "number_type": "jersey_or_race",
@@ -1443,10 +1443,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "davin-belwin",
-    "display_name": "Davin Belwin",
+    "id": "randy-johnson",
+    "display_name": "Randy Johnson",
     "sport": "Baseball",
-    "draft_uniform_context": "Zebras 2001",
+    "draft_uniform_context": "Diamondbacks 2001",
     "uniform_type": "baseball_jersey",
     "jersey_number": "51",
     "number_type": "jersey_or_race",
@@ -1456,10 +1456,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "haru-thornson",
-    "display_name": "Haru Thornson",
+    "id": "nolan-ryan",
+    "display_name": "Nolan Ryan",
     "sport": "Baseball",
-    "draft_uniform_context": "Harpooners 1991",
+    "draft_uniform_context": "Rangers 1991",
     "uniform_type": "baseball_jersey",
     "jersey_number": "34",
     "number_type": "jersey_or_race",
@@ -1469,10 +1469,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "saoirse-galelow",
-    "display_name": "Saoirse Galelow",
+    "id": "sandy-koufax",
+    "display_name": "Sandy Koufax",
     "sport": "Baseball",
-    "draft_uniform_context": "Pathfinders 1965",
+    "draft_uniform_context": "Dodgers 1965",
     "uniform_type": "baseball_jersey",
     "jersey_number": "32",
     "number_type": "jersey_or_race",
@@ -1482,10 +1482,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ines-veywood",
-    "display_name": "Ines Veywood",
+    "id": "mariano-rivera",
+    "display_name": "Mariano Rivera",
     "sport": "Baseball",
-    "draft_uniform_context": "Sentinels 2004",
+    "draft_uniform_context": "Yankees 2004",
     "uniform_type": "baseball_jersey",
     "jersey_number": "42",
     "number_type": "jersey_or_race",
@@ -1495,10 +1495,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "sawyer-corrfield",
-    "display_name": "Sawyer Corrfield",
+    "id": "wayne-gretzky",
+    "display_name": "Wayne Gretzky",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Rapids 1983-84",
+    "draft_uniform_context": "Oilers 1983-84",
     "uniform_type": "hockey_jersey",
     "jersey_number": "99",
     "number_type": "jersey_or_race",
@@ -1508,10 +1508,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "holt-drawick",
-    "display_name": "Holt Drawick",
+    "id": "mario-lemieux",
+    "display_name": "Mario Lemieux",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Ibexes 1988-89",
+    "draft_uniform_context": "Penguins 1988-89",
     "uniform_type": "hockey_jersey",
     "jersey_number": "66",
     "number_type": "jersey_or_race",
@@ -1521,10 +1521,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "keaton-harting",
-    "display_name": "Keaton Harting",
+    "id": "sidney-crosby",
+    "display_name": "Sidney Crosby",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Ibexes 2016-17",
+    "draft_uniform_context": "Penguins 2016-17",
     "uniform_type": "hockey_jersey",
     "jersey_number": "87",
     "number_type": "jersey_or_race",
@@ -1534,10 +1534,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "paloma-marmore",
-    "display_name": "Paloma Marmore",
+    "id": "alex-ovechkin",
+    "display_name": "Alex Ovechkin",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Skyhawks 2007-08",
+    "draft_uniform_context": "Capitals 2007-08",
     "uniform_type": "hockey_jersey",
     "jersey_number": "8",
     "number_type": "jersey_or_race",
@@ -1547,10 +1547,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "thaddeus-stangate",
-    "display_name": "Thaddeus Stangate",
+    "id": "connor-mcdavid",
+    "display_name": "Connor McDavid",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Rapids 2022-23",
+    "draft_uniform_context": "Oilers 2022-23",
     "uniform_type": "hockey_jersey",
     "jersey_number": "97",
     "number_type": "jersey_or_race",
@@ -1560,10 +1560,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "kaia-freyner",
-    "display_name": "Kaia Freyner",
+    "id": "gordie-howe",
+    "display_name": "Gordie Howe",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Voyagers 1952-53",
+    "draft_uniform_context": "Red Wings 1952-53",
     "uniform_type": "hockey_jersey",
     "jersey_number": "9",
     "number_type": "jersey_or_race",
@@ -1573,10 +1573,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "rhett-brackett",
-    "display_name": "Rhett Brackett",
+    "id": "bobby-orr",
+    "display_name": "Bobby Orr",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Cliffhangers 1969-70",
+    "draft_uniform_context": "Bruins 1969-70",
     "uniform_type": "hockey_jersey",
     "jersey_number": "4",
     "number_type": "jersey_or_race",
@@ -1586,10 +1586,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "dashiell-kessmere-jarom-r-j-gr",
-    "display_name": "Dashiell Kessmere",
+    "id": "jarom-r-j-gr",
+    "display_name": "Jaromír Jágr",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Ibexes 1998-99",
+    "draft_uniform_context": "Penguins 1998-99",
     "uniform_type": "hockey_jersey",
     "jersey_number": "68",
     "number_type": "jersey_or_race",
@@ -1599,10 +1599,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "mateo-wickett",
-    "display_name": "Mateo Wickett",
+    "id": "patrick-kane",
+    "display_name": "Patrick Kane",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Vanguard 2015-16",
+    "draft_uniform_context": "Blackhawks 2015-16",
     "uniform_type": "hockey_jersey",
     "jersey_number": "88",
     "number_type": "jersey_or_race",
@@ -1612,10 +1612,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "selah-thornstead",
-    "display_name": "Selah Thornstead",
+    "id": "jonathan-toews",
+    "display_name": "Jonathan Toews",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Vanguard 2012-13",
+    "draft_uniform_context": "Blackhawks 2012-13",
     "uniform_type": "hockey_jersey",
     "jersey_number": "19",
     "number_type": "jersey_or_race",
@@ -1625,10 +1625,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "yara-jaswick-dominik-ha-e",
-    "display_name": "Yara Jaswick",
+    "id": "dominik-ha-ek",
+    "display_name": "Dominik Hašek",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Copperheads 1997-98",
+    "draft_uniform_context": "Sabres 1997-98",
     "uniform_type": "hockey_jersey",
     "jersey_number": "39",
     "number_type": "jersey_or_race",
@@ -1638,10 +1638,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "beckett-veyfield",
-    "display_name": "Beckett Veyfield",
+    "id": "martin-brodeur",
+    "display_name": "Martin Brodeur",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Lionfish 2002-03",
+    "draft_uniform_context": "Devils 2002-03",
     "uniform_type": "hockey_jersey",
     "jersey_number": "30",
     "number_type": "jersey_or_race",
@@ -1651,10 +1651,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "cerys-jasbrook-nicklas-lids",
-    "display_name": "Cerys Jasbrook",
+    "id": "nicklas-lidstr-m",
+    "display_name": "Nicklas Lidström",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Voyagers 2007-08",
+    "draft_uniform_context": "Red Wings 2007-08",
     "uniform_type": "hockey_jersey",
     "jersey_number": "5",
     "number_type": "jersey_or_race",
@@ -1664,10 +1664,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jory-quillman",
-    "display_name": "Jory Quillman",
+    "id": "carey-price",
+    "display_name": "Carey Price",
     "sport": "Ice Hockey",
-    "draft_uniform_context": "Riveters 2014-15",
+    "draft_uniform_context": "Canadiens 2014-15",
     "uniform_type": "hockey_jersey",
     "jersey_number": "31",
     "number_type": "jersey_or_race",
@@ -1677,8 +1677,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "emeka-faler",
-    "display_name": "Emeka Faler",
+    "id": "hilary-knight",
+    "display_name": "Hilary Knight",
     "sport": "Ice Hockey",
     "draft_uniform_context": "USA 2018",
     "uniform_type": "hockey_jersey",
@@ -1690,8 +1690,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "sloane-caling",
-    "display_name": "Sloane Caling",
+    "id": "muhammad-ali",
+    "display_name": "Muhammad Ali",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1703,8 +1703,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "tobiah-thorning",
-    "display_name": "Tobiah Thorning",
+    "id": "mike-tyson",
+    "display_name": "Mike Tyson",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1716,8 +1716,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "cormac-uxster",
-    "display_name": "Cormac Uxster",
+    "id": "floyd-mayweather-jr",
+    "display_name": "Floyd Mayweather Jr.",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1729,8 +1729,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "emeka-selmore",
-    "display_name": "Emeka Selmore",
+    "id": "manny-pacquiao",
+    "display_name": "Manny Pacquiao",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1742,8 +1742,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "sawyer-treby",
-    "display_name": "Sawyer Treby",
+    "id": "sugar-ray-robinson",
+    "display_name": "Sugar Ray Robinson",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1755,8 +1755,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "reid-halline",
-    "display_name": "Reid Halline",
+    "id": "sugar-ray-leonard",
+    "display_name": "Sugar Ray Leonard",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1768,8 +1768,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "kasimir-jasfield",
-    "display_name": "Kasimir Jasfield",
+    "id": "joe-frazier",
+    "display_name": "Joe Frazier",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1781,8 +1781,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "declan-aberow",
-    "display_name": "Declan Aberow",
+    "id": "george-foreman",
+    "display_name": "George Foreman",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1794,8 +1794,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "quillon-mabard",
-    "display_name": "Quillon Mabard",
+    "id": "joe-louis",
+    "display_name": "Joe Louis",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1807,8 +1807,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "dario-calston",
-    "display_name": "Dario Calston",
+    "id": "rocky-marciano",
+    "display_name": "Rocky Marciano",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1820,8 +1820,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "rafferty-ulmfield-roberto-dur-",
-    "display_name": "Rafferty Ulmfield",
+    "id": "roberto-dur-n",
+    "display_name": "Roberto Durán",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1833,8 +1833,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "thaddeus-ingleer-canelo-lvare",
-    "display_name": "Thaddeus Ingleer",
+    "id": "canelo-lvarez",
+    "display_name": "Canelo Álvarez",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1846,8 +1846,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "maren-tremore",
-    "display_name": "Maren Tremore",
+    "id": "claressa-shields",
+    "display_name": "Claressa Shields",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1859,8 +1859,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "stellan-pellhurst",
-    "display_name": "Stellan Pellhurst",
+    "id": "katie-taylor",
+    "display_name": "Katie Taylor",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "Boxing trunks",
     "uniform_type": "combat_trunks",
@@ -1872,8 +1872,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jonah-seldale",
-    "display_name": "Jonah Seldale",
+    "id": "conor-mcgregor",
+    "display_name": "Conor McGregor",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "MMA shorts",
     "uniform_type": "combat_trunks",
@@ -1885,8 +1885,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ezra-morner",
-    "display_name": "Ezra Morner",
+    "id": "khabib-nurmagomedov",
+    "display_name": "Khabib Nurmagomedov",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "MMA shorts",
     "uniform_type": "combat_trunks",
@@ -1898,8 +1898,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jory-hartcroft",
-    "display_name": "Jory Hartcroft",
+    "id": "jon-jones",
+    "display_name": "Jon Jones",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "MMA shorts",
     "uniform_type": "combat_trunks",
@@ -1911,8 +1911,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "keira-radmore",
-    "display_name": "Keira Radmore",
+    "id": "georges-st-pierre",
+    "display_name": "Georges St-Pierre",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "MMA shorts",
     "uniform_type": "combat_trunks",
@@ -1924,8 +1924,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jessa-eskdale",
-    "display_name": "Jessa Eskdale",
+    "id": "anderson-silva",
+    "display_name": "Anderson Silva",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "MMA shorts",
     "uniform_type": "combat_trunks",
@@ -1937,8 +1937,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "tomas-sablewood",
-    "display_name": "Tomas Sablewood",
+    "id": "amanda-nunes",
+    "display_name": "Amanda Nunes",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "MMA shorts",
     "uniform_type": "combat_trunks",
@@ -1950,8 +1950,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "esme-larthorpe",
-    "display_name": "Esme Larthorpe",
+    "id": "ronda-rousey",
+    "display_name": "Ronda Rousey",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "MMA shorts",
     "uniform_type": "combat_trunks",
@@ -1963,8 +1963,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "haru-norvale",
-    "display_name": "Haru Norvale",
+    "id": "valentina-shevchenko",
+    "display_name": "Valentina Shevchenko",
     "sport": "Boxing & MMA",
     "draft_uniform_context": "MMA shorts",
     "uniform_type": "combat_trunks",
@@ -1976,8 +1976,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "avalon-quenmere",
-    "display_name": "Avalon Quenmere",
+    "id": "usain-bolt",
+    "display_name": "Usain Bolt",
     "sport": "Track & Field",
     "draft_uniform_context": "Jamaica sprint singlet",
     "uniform_type": "track_singlet",
@@ -1989,8 +1989,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "arlo-branbrook",
-    "display_name": "Arlo Branbrook",
+    "id": "carl-lewis",
+    "display_name": "Carl Lewis",
     "sport": "Track & Field",
     "draft_uniform_context": "USA track singlet",
     "uniform_type": "track_singlet",
@@ -2002,8 +2002,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "una-dalford",
-    "display_name": "Una Dalford",
+    "id": "florence-griffith-joyner",
+    "display_name": "Florence Griffith Joyner",
     "sport": "Track & Field",
     "draft_uniform_context": "USA track singlet",
     "uniform_type": "track_singlet",
@@ -2015,8 +2015,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "seren-fenridge",
-    "display_name": "Seren Fenridge",
+    "id": "allyson-felix",
+    "display_name": "Allyson Felix",
     "sport": "Track & Field",
     "draft_uniform_context": "USA track singlet",
     "uniform_type": "track_singlet",
@@ -2028,8 +2028,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "talia-grimwell",
-    "display_name": "Talia Grimwell",
+    "id": "shelly-ann-fraser-pryce",
+    "display_name": "Shelly-Ann Fraser-Pryce",
     "sport": "Track & Field",
     "draft_uniform_context": "Jamaica sprint singlet",
     "uniform_type": "track_singlet",
@@ -2041,8 +2041,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "cormac-galeridge",
-    "display_name": "Cormac Galeridge",
+    "id": "elaine-thompson-herah",
+    "display_name": "Elaine Thompson-Herah",
     "sport": "Track & Field",
     "draft_uniform_context": "Jamaica sprint singlet",
     "uniform_type": "track_singlet",
@@ -2054,8 +2054,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "orrin-belwell",
-    "display_name": "Orrin Belwell",
+    "id": "noah-lyles",
+    "display_name": "Noah Lyles",
     "sport": "Track & Field",
     "draft_uniform_context": "USA track singlet",
     "uniform_type": "track_singlet",
@@ -2067,8 +2067,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jasper-corrcombe",
-    "display_name": "Jasper Corrcombe",
+    "id": "michael-johnson",
+    "display_name": "Michael Johnson",
     "sport": "Track & Field",
     "draft_uniform_context": "USA track singlet",
     "uniform_type": "track_singlet",
@@ -2080,8 +2080,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "fenwick-vancemont",
-    "display_name": "Fenwick Vancemont",
+    "id": "wayde-van-niekerk",
+    "display_name": "Wayde van Niekerk",
     "sport": "Track & Field",
     "draft_uniform_context": "South Africa track singlet",
     "uniform_type": "track_singlet",
@@ -2093,8 +2093,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "keaton-fenett",
-    "display_name": "Keaton Fenett",
+    "id": "jesse-owens",
+    "display_name": "Jesse Owens",
     "sport": "Track & Field",
     "draft_uniform_context": "USA track singlet",
     "uniform_type": "track_singlet",
@@ -2106,8 +2106,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "evander-radline",
-    "display_name": "Evander Radline",
+    "id": "eliud-kipchoge",
+    "display_name": "Eliud Kipchoge",
     "sport": "Track & Field",
     "draft_uniform_context": "Kenya distance kit",
     "uniform_type": "track_singlet",
@@ -2119,8 +2119,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "stellan-lindridge",
-    "display_name": "Stellan Lindridge",
+    "id": "haile-gebrselassie",
+    "display_name": "Haile Gebrselassie",
     "sport": "Track & Field",
     "draft_uniform_context": "Ethiopia distance kit",
     "uniform_type": "track_singlet",
@@ -2132,8 +2132,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "dax-garbrook",
-    "display_name": "Dax Garbrook",
+    "id": "kenenisa-bekele",
+    "display_name": "Kenenisa Bekele",
     "sport": "Track & Field",
     "draft_uniform_context": "Ethiopia distance kit",
     "uniform_type": "track_singlet",
@@ -2145,8 +2145,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "lennox-oakstead",
-    "display_name": "Lennox Oakstead",
+    "id": "mo-farah",
+    "display_name": "Mo Farah",
     "sport": "Track & Field",
     "draft_uniform_context": "Great Britain distance kit",
     "uniform_type": "track_singlet",
@@ -2158,8 +2158,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ezra-kelwell",
-    "display_name": "Ezra Kelwell",
+    "id": "sydney-mclaughlin-levrone",
+    "display_name": "Sydney McLaughlin-Levrone",
     "sport": "Track & Field",
     "draft_uniform_context": "USA track singlet",
     "uniform_type": "track_singlet",
@@ -2171,8 +2171,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "yara-dalby",
-    "display_name": "Yara Dalby",
+    "id": "armand-duplantis",
+    "display_name": "Armand Duplantis",
     "sport": "Track & Field",
     "draft_uniform_context": "Sweden pole vault kit",
     "uniform_type": "track_singlet",
@@ -2184,8 +2184,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "landry-lindby",
-    "display_name": "Landry Lindby",
+    "id": "yulimar-rojas",
+    "display_name": "Yulimar Rojas",
     "sport": "Track & Field",
     "draft_uniform_context": "Venezuela triple jump kit",
     "uniform_type": "track_singlet",
@@ -2197,8 +2197,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "selah-kirkton",
-    "display_name": "Selah Kirkton",
+    "id": "jackie-joyner-kersee",
+    "display_name": "Jackie Joyner-Kersee",
     "sport": "Track & Field",
     "draft_uniform_context": "USA track singlet",
     "uniform_type": "track_singlet",
@@ -2210,8 +2210,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "elric-ingleden",
-    "display_name": "Elric Ingleden",
+    "id": "michael-phelps",
+    "display_name": "Michael Phelps",
     "sport": "Swimming",
     "draft_uniform_context": "USA swim kit",
     "uniform_type": "swim_kit",
@@ -2223,8 +2223,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "imara-kelcroft",
-    "display_name": "Imara Kelcroft",
+    "id": "katie-ledecky",
+    "display_name": "Katie Ledecky",
     "sport": "Swimming",
     "draft_uniform_context": "USA swim kit",
     "uniform_type": "swim_kit",
@@ -2236,8 +2236,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "lachlan-pellthorpe",
-    "display_name": "Lachlan Pellthorpe",
+    "id": "caeleb-dressel",
+    "display_name": "Caeleb Dressel",
     "sport": "Swimming",
     "draft_uniform_context": "USA swim kit",
     "uniform_type": "swim_kit",
@@ -2249,8 +2249,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "willa-morcroft",
-    "display_name": "Willa Morcroft",
+    "id": "mark-spitz",
+    "display_name": "Mark Spitz",
     "sport": "Swimming",
     "draft_uniform_context": "USA swim kit",
     "uniform_type": "swim_kit",
@@ -2262,8 +2262,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "noa-fenton",
-    "display_name": "Noa Fenton",
+    "id": "ian-thorpe",
+    "display_name": "Ian Thorpe",
     "sport": "Swimming",
     "draft_uniform_context": "Australia swim kit",
     "uniform_type": "swim_kit",
@@ -2275,8 +2275,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jasper-prysby",
-    "display_name": "Jasper Prysby",
+    "id": "ryan-lochte",
+    "display_name": "Ryan Lochte",
     "sport": "Swimming",
     "draft_uniform_context": "USA swim kit",
     "uniform_type": "swim_kit",
@@ -2288,8 +2288,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "brooks-freyden",
-    "display_name": "Brooks Freyden",
+    "id": "adam-peaty",
+    "display_name": "Adam Peaty",
     "sport": "Swimming",
     "draft_uniform_context": "Great Britain swim kit",
     "uniform_type": "swim_kit",
@@ -2301,8 +2301,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "quentin-kessholt-sarah-sj-str",
-    "display_name": "Quentin Kessholt",
+    "id": "sarah-sj-str-m",
+    "display_name": "Sarah Sjöström",
     "sport": "Swimming",
     "draft_uniform_context": "Sweden swim kit",
     "uniform_type": "swim_kit",
@@ -2314,8 +2314,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "linus-veycroft",
-    "display_name": "Linus Veycroft",
+    "id": "simone-manuel",
+    "display_name": "Simone Manuel",
     "sport": "Swimming",
     "draft_uniform_context": "USA swim kit",
     "uniform_type": "swim_kit",
@@ -2327,8 +2327,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ulric-ulmthorpe",
-    "display_name": "Ulric Ulmthorpe",
+    "id": "missy-franklin",
+    "display_name": "Missy Franklin",
     "sport": "Swimming",
     "draft_uniform_context": "USA swim kit",
     "uniform_type": "swim_kit",
@@ -2340,8 +2340,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "brennan-kirkvale",
-    "display_name": "Brennan Kirkvale",
+    "id": "kristin-otto",
+    "display_name": "Kristin Otto",
     "sport": "Swimming",
     "draft_uniform_context": "East Germany swim kit",
     "uniform_type": "swim_kit",
@@ -2353,8 +2353,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "leander-uxworth",
-    "display_name": "Leander Uxworth",
+    "id": "alexander-popov",
+    "display_name": "Alexander Popov",
     "sport": "Swimming",
     "draft_uniform_context": "Russia swim kit",
     "uniform_type": "swim_kit",
@@ -2366,8 +2366,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "calla-inglemore",
-    "display_name": "Calla Inglemore",
+    "id": "serena-williams",
+    "display_name": "Serena Williams",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2379,8 +2379,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "thaddeus-quillwin",
-    "display_name": "Thaddeus Quillwin",
+    "id": "venus-williams",
+    "display_name": "Venus Williams",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2392,8 +2392,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "kofi-lomwood",
-    "display_name": "Kofi Lomwood",
+    "id": "roger-federer",
+    "display_name": "Roger Federer",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2405,8 +2405,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "rafferty-rosbrook",
-    "display_name": "Rafferty Rosbrook",
+    "id": "rafael-nadal",
+    "display_name": "Rafael Nadal",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2418,8 +2418,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "xiomara-prycroft",
-    "display_name": "Xiomara Prycroft",
+    "id": "novak-djokovic",
+    "display_name": "Novak Djokovic",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2431,8 +2431,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "fenwick-woldemere",
-    "display_name": "Fenwick Woldemere",
+    "id": "carlos-alcaraz",
+    "display_name": "Carlos Alcaraz",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2444,8 +2444,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "lorcan-rosworth",
-    "display_name": "Lorcan Rosworth",
+    "id": "jannik-sinner",
+    "display_name": "Jannik Sinner",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2457,8 +2457,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "farah-aberner",
-    "display_name": "Farah Aberner",
+    "id": "steffi-graf",
+    "display_name": "Steffi Graf",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2470,8 +2470,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ivo-halwood",
-    "display_name": "Ivo Halwood",
+    "id": "martina-navratilova",
+    "display_name": "Martina Navratilova",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2483,8 +2483,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "osric-draow",
-    "display_name": "Osric Draow",
+    "id": "chris-evert",
+    "display_name": "Chris Evert",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2496,8 +2496,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "rafferty-norton",
-    "display_name": "Rafferty Norton",
+    "id": "billie-jean-king",
+    "display_name": "Billie Jean King",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2509,8 +2509,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "finnian-nevford",
-    "display_name": "Finnian Nevford",
+    "id": "pete-sampras",
+    "display_name": "Pete Sampras",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2522,8 +2522,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "kai-radton",
-    "display_name": "Kai Radton",
+    "id": "andre-agassi",
+    "display_name": "Andre Agassi",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2535,8 +2535,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "vesper-lomcombe-bj-rn-borg",
-    "display_name": "Vesper Lomcombe",
+    "id": "bj-rn-borg",
+    "display_name": "Björn Borg",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2548,8 +2548,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "bram-vancecombe",
-    "display_name": "Bram Vancecombe",
+    "id": "naomi-osaka",
+    "display_name": "Naomi Osaka",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2561,8 +2561,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "declan-talline-iga-wi-tek",
-    "display_name": "Declan Talline",
+    "id": "iga-wi-tek",
+    "display_name": "Iga Świątek",
     "sport": "Tennis",
     "draft_uniform_context": "Tennis kit",
     "uniform_type": "tennis_kit",
@@ -2574,8 +2574,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "bayo-hollinline",
-    "display_name": "Bayo Hollinline",
+    "id": "simone-biles",
+    "display_name": "Simone Biles",
     "sport": "Gymnastics",
     "draft_uniform_context": "Gymnastics leotard",
     "uniform_type": "gymnastics_kit",
@@ -2587,8 +2587,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "remy-ellingvale-nadia-com-ne",
-    "display_name": "Remy Ellingvale",
+    "id": "nadia-com-neci",
+    "display_name": "Nadia Comăneci",
     "sport": "Gymnastics",
     "draft_uniform_context": "Gymnastics leotard",
     "uniform_type": "gymnastics_kit",
@@ -2600,8 +2600,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "declan-ivesow",
-    "display_name": "Declan Ivesow",
+    "id": "suni-lee",
+    "display_name": "Suni Lee",
     "sport": "Gymnastics",
     "draft_uniform_context": "Gymnastics leotard",
     "uniform_type": "gymnastics_kit",
@@ -2613,8 +2613,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "lachlan-vancecombe",
-    "display_name": "Lachlan Vancecombe",
+    "id": "gabby-douglas",
+    "display_name": "Gabby Douglas",
     "sport": "Gymnastics",
     "draft_uniform_context": "Gymnastics leotard",
     "uniform_type": "gymnastics_kit",
@@ -2626,8 +2626,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "quillon-kirkcombe",
-    "display_name": "Quillon Kirkcombe",
+    "id": "aly-raisman",
+    "display_name": "Aly Raisman",
     "sport": "Gymnastics",
     "draft_uniform_context": "Gymnastics leotard",
     "uniform_type": "gymnastics_kit",
@@ -2639,8 +2639,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "kieran-pellard",
-    "display_name": "Kieran Pellard",
+    "id": "kohei-uchimura",
+    "display_name": "Kohei Uchimura",
     "sport": "Gymnastics",
     "draft_uniform_context": "Gymnastics singlet",
     "uniform_type": "gymnastics_kit",
@@ -2652,8 +2652,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "juno-stanstead",
-    "display_name": "Juno Stanstead",
+    "id": "daiki-hashimoto",
+    "display_name": "Daiki Hashimoto",
     "sport": "Gymnastics",
     "draft_uniform_context": "Gymnastics singlet",
     "uniform_type": "gymnastics_kit",
@@ -2665,8 +2665,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "bastian-laring",
-    "display_name": "Bastian Laring",
+    "id": "rebeca-andrade",
+    "display_name": "Rebeca Andrade",
     "sport": "Gymnastics",
     "draft_uniform_context": "Gymnastics leotard",
     "uniform_type": "gymnastics_kit",
@@ -2678,8 +2678,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "corbin-halson",
-    "display_name": "Corbin Halson",
+    "id": "olga-korbut",
+    "display_name": "Olga Korbut",
     "sport": "Gymnastics",
     "draft_uniform_context": "Gymnastics leotard",
     "uniform_type": "gymnastics_kit",
@@ -2691,8 +2691,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "wren-uxgate",
-    "display_name": "Wren Uxgate",
+    "id": "larisa-latynina",
+    "display_name": "Larisa Latynina",
     "sport": "Gymnastics",
     "draft_uniform_context": "Gymnastics leotard",
     "uniform_type": "gymnastics_kit",
@@ -2704,8 +2704,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "marisol-veyham",
-    "display_name": "Marisol Veyham",
+    "id": "tiger-woods",
+    "display_name": "Tiger Woods",
     "sport": "Golf",
     "draft_uniform_context": "Golf polo",
     "uniform_type": "golf_polo",
@@ -2717,8 +2717,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "paloma-sablener",
-    "display_name": "Paloma Sablener",
+    "id": "jack-nicklaus",
+    "display_name": "Jack Nicklaus",
     "sport": "Golf",
     "draft_uniform_context": "Golf polo",
     "uniform_type": "golf_polo",
@@ -2730,8 +2730,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "eira-jasner",
-    "display_name": "Eira Jasner",
+    "id": "arnold-palmer",
+    "display_name": "Arnold Palmer",
     "sport": "Golf",
     "draft_uniform_context": "Golf polo",
     "uniform_type": "golf_polo",
@@ -2743,8 +2743,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ardell-grimworth",
-    "display_name": "Ardell Grimworth",
+    "id": "rory-mcilroy",
+    "display_name": "Rory McIlroy",
     "sport": "Golf",
     "draft_uniform_context": "Golf polo",
     "uniform_type": "golf_polo",
@@ -2756,8 +2756,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "femi-cresshurst",
-    "display_name": "Femi Cresshurst",
+    "id": "scottie-scheffler",
+    "display_name": "Scottie Scheffler",
     "sport": "Golf",
     "draft_uniform_context": "Golf polo",
     "uniform_type": "golf_polo",
@@ -2769,8 +2769,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "beckett-dalgate",
-    "display_name": "Beckett Dalgate",
+    "id": "phil-mickelson",
+    "display_name": "Phil Mickelson",
     "sport": "Golf",
     "draft_uniform_context": "Golf polo",
     "uniform_type": "golf_polo",
@@ -2782,8 +2782,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "orrin-ivesston",
-    "display_name": "Orrin Ivesston",
+    "id": "brooks-koepka",
+    "display_name": "Brooks Koepka",
     "sport": "Golf",
     "draft_uniform_context": "Golf polo",
     "uniform_type": "golf_polo",
@@ -2795,8 +2795,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "anders-falard",
-    "display_name": "Anders Falard",
+    "id": "nelly-korda",
+    "display_name": "Nelly Korda",
     "sport": "Golf",
     "draft_uniform_context": "Golf polo",
     "uniform_type": "golf_polo",
@@ -2808,8 +2808,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "tamsin-hollinbrook-annika-s-ren",
-    "display_name": "Tamsin Hollinbrook",
+    "id": "annika-s-renstam",
+    "display_name": "Annika Sörenstam",
     "sport": "Golf",
     "draft_uniform_context": "Golf polo",
     "uniform_type": "golf_polo",
@@ -2821,8 +2821,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "anouk-sablemere",
-    "display_name": "Anouk Sablemere",
+    "id": "lydia-ko",
+    "display_name": "Lydia Ko",
     "sport": "Golf",
     "draft_uniform_context": "Golf polo",
     "uniform_type": "golf_polo",
@@ -2834,8 +2834,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "corbin-cressow",
-    "display_name": "Corbin Cressow",
+    "id": "eddy-merckx",
+    "display_name": "Eddy Merckx",
     "sport": "Cycling",
     "draft_uniform_context": "Cycling jersey",
     "uniform_type": "cycling_jersey",
@@ -2847,8 +2847,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ines-oakwell",
-    "display_name": "Ines Oakwell",
+    "id": "lance-armstrong",
+    "display_name": "Lance Armstrong",
     "sport": "Cycling",
     "draft_uniform_context": "Cycling jersey",
     "uniform_type": "cycling_jersey",
@@ -2860,8 +2860,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "magnus-cressow-tadej-poga-a",
-    "display_name": "Magnus Cressow",
+    "id": "tadej-poga-ar",
+    "display_name": "Tadej Pogačar",
     "sport": "Cycling",
     "draft_uniform_context": "Cycling jersey",
     "uniform_type": "cycling_jersey",
@@ -2873,8 +2873,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "santi-veyster",
-    "display_name": "Santi Veyster",
+    "id": "jonas-vingegaard",
+    "display_name": "Jonas Vingegaard",
     "sport": "Cycling",
     "draft_uniform_context": "Cycling jersey",
     "uniform_type": "cycling_jersey",
@@ -2886,8 +2886,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "tamsin-thorncombe",
-    "display_name": "Tamsin Thorncombe",
+    "id": "marianne-vos",
+    "display_name": "Marianne Vos",
     "sport": "Cycling",
     "draft_uniform_context": "Cycling jersey",
     "uniform_type": "cycling_jersey",
@@ -2899,8 +2899,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "teodor-radford",
-    "display_name": "Teodor Radford",
+    "id": "chris-froome",
+    "display_name": "Chris Froome",
     "sport": "Cycling",
     "draft_uniform_context": "Cycling jersey",
     "uniform_type": "cycling_jersey",
@@ -2912,10 +2912,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "talia-kirkvale",
-    "display_name": "Talia Kirkvale",
+    "id": "lewis-hamilton",
+    "display_name": "Lewis Hamilton",
     "sport": "Motorsport",
-    "draft_uniform_context": "Open-wheel racing suit",
+    "draft_uniform_context": "Formula One racing suit",
     "uniform_type": "racing_suit",
     "jersey_number": "44",
     "number_type": "jersey_or_race",
@@ -2925,10 +2925,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "teodor-dravale",
-    "display_name": "Teodor Dravale",
+    "id": "michael-schumacher",
+    "display_name": "Michael Schumacher",
     "sport": "Motorsport",
-    "draft_uniform_context": "Open-wheel racing suit",
+    "draft_uniform_context": "Formula One racing suit",
     "uniform_type": "racing_suit",
     "jersey_number": "1",
     "number_type": "jersey_or_race",
@@ -2938,10 +2938,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "paulo-calmere",
-    "display_name": "Paulo Calmere",
+    "id": "ayrton-senna",
+    "display_name": "Ayrton Senna",
     "sport": "Motorsport",
-    "draft_uniform_context": "Open-wheel racing suit",
+    "draft_uniform_context": "Formula One racing suit",
     "uniform_type": "racing_suit",
     "jersey_number": "12",
     "number_type": "jersey_or_race",
@@ -2951,10 +2951,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ivo-orldale",
-    "display_name": "Ivo Orldale",
+    "id": "max-verstappen",
+    "display_name": "Max Verstappen",
     "sport": "Motorsport",
-    "draft_uniform_context": "Open-wheel racing suit",
+    "draft_uniform_context": "Formula One racing suit",
     "uniform_type": "racing_suit",
     "jersey_number": "1",
     "number_type": "jersey_or_race",
@@ -2964,10 +2964,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "neve-oakholt",
-    "display_name": "Neve Oakholt",
+    "id": "fernando-alonso",
+    "display_name": "Fernando Alonso",
     "sport": "Motorsport",
-    "draft_uniform_context": "Open-wheel racing suit",
+    "draft_uniform_context": "Formula One racing suit",
     "uniform_type": "racing_suit",
     "jersey_number": "14",
     "number_type": "jersey_or_race",
@@ -2977,10 +2977,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "thaddeus-ingleford",
-    "display_name": "Thaddeus Ingleford",
+    "id": "dale-earnhardt",
+    "display_name": "Dale Earnhardt",
     "sport": "Motorsport",
-    "draft_uniform_context": "Stock-car racing suit",
+    "draft_uniform_context": "NASCAR racing suit",
     "uniform_type": "racing_suit",
     "jersey_number": "3",
     "number_type": "jersey_or_race",
@@ -2990,10 +2990,10 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "declan-kessard",
-    "display_name": "Declan Kessard",
+    "id": "richard-petty",
+    "display_name": "Richard Petty",
     "sport": "Motorsport",
-    "draft_uniform_context": "Stock-car racing suit",
+    "draft_uniform_context": "NASCAR racing suit",
     "uniform_type": "racing_suit",
     "jersey_number": "43",
     "number_type": "jersey_or_race",
@@ -3003,8 +3003,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ambrose-radline",
-    "display_name": "Ambrose Radline",
+    "id": "lindsey-vonn",
+    "display_name": "Lindsey Vonn",
     "sport": "Snow Sports",
     "draft_uniform_context": "Ski racing suit",
     "uniform_type": "winter_sport_kit",
@@ -3016,8 +3016,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "quinn-oakby",
-    "display_name": "Quinn Oakby",
+    "id": "mikaela-shiffrin",
+    "display_name": "Mikaela Shiffrin",
     "sport": "Snow Sports",
     "draft_uniform_context": "Ski racing suit",
     "uniform_type": "winter_sport_kit",
@@ -3029,8 +3029,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ren-galeton",
-    "display_name": "Ren Galeton",
+    "id": "bode-miller",
+    "display_name": "Bode Miller",
     "sport": "Snow Sports",
     "draft_uniform_context": "Ski racing suit",
     "uniform_type": "winter_sport_kit",
@@ -3042,8 +3042,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "linus-grimard",
-    "display_name": "Linus Grimard",
+    "id": "ingemar-stenmark",
+    "display_name": "Ingemar Stenmark",
     "sport": "Snow Sports",
     "draft_uniform_context": "Ski racing suit",
     "uniform_type": "winter_sport_kit",
@@ -3055,8 +3055,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "hollis-norstead",
-    "display_name": "Hollis Norstead",
+    "id": "shaun-white",
+    "display_name": "Shaun White",
     "sport": "Snow Sports",
     "draft_uniform_context": "Snowboarding kit",
     "uniform_type": "winter_sport_kit",
@@ -3068,8 +3068,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "liora-treridge",
-    "display_name": "Liora Treridge",
+    "id": "chloe-kim",
+    "display_name": "Chloe Kim",
     "sport": "Snow Sports",
     "draft_uniform_context": "Snowboarding kit",
     "uniform_type": "winter_sport_kit",
@@ -3081,8 +3081,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "willa-oakworth",
-    "display_name": "Willa Oakworth",
+    "id": "sachin-tendulkar",
+    "display_name": "Sachin Tendulkar",
     "sport": "Cricket",
     "draft_uniform_context": "India cricket uniform",
     "uniform_type": "cricket_uniform",
@@ -3094,8 +3094,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ilan-quillworth",
-    "display_name": "Ilan Quillworth",
+    "id": "virat-kohli",
+    "display_name": "Virat Kohli",
     "sport": "Cricket",
     "draft_uniform_context": "India cricket uniform",
     "uniform_type": "cricket_uniform",
@@ -3107,8 +3107,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "sloane-vancesby",
-    "display_name": "Sloane Vancesby",
+    "id": "ms-dhoni",
+    "display_name": "MS Dhoni",
     "sport": "Cricket",
     "draft_uniform_context": "India cricket uniform",
     "uniform_type": "cricket_uniform",
@@ -3120,8 +3120,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "vaughn-lindmont",
-    "display_name": "Vaughn Lindmont",
+    "id": "don-bradman",
+    "display_name": "Don Bradman",
     "sport": "Cricket",
     "draft_uniform_context": "Australia cricket uniform",
     "uniform_type": "cricket_uniform",
@@ -3133,8 +3133,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "anouk-treman",
-    "display_name": "Anouk Treman",
+    "id": "brian-lara",
+    "display_name": "Brian Lara",
     "sport": "Cricket",
     "draft_uniform_context": "West Indies cricket uniform",
     "uniform_type": "cricket_uniform",
@@ -3146,8 +3146,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "ardell-larer",
-    "display_name": "Ardell Larer",
+    "id": "shane-warne",
+    "display_name": "Shane Warne",
     "sport": "Cricket",
     "draft_uniform_context": "Australia cricket uniform",
     "uniform_type": "cricket_uniform",
@@ -3159,8 +3159,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "landry-cressline",
-    "display_name": "Landry Cressline",
+    "id": "ellyse-perry",
+    "display_name": "Ellyse Perry",
     "sport": "Cricket",
     "draft_uniform_context": "Australia cricket uniform",
     "uniform_type": "cricket_uniform",
@@ -3172,8 +3172,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "hollis-jorridge",
-    "display_name": "Hollis Jorridge",
+    "id": "aleksandr-karelin",
+    "display_name": "Aleksandr Karelin",
     "sport": "Other Sports",
     "draft_uniform_context": "Wrestling singlet",
     "uniform_type": "specialty_kit",
@@ -3185,8 +3185,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "paloma-taldale",
-    "display_name": "Paloma Taldale",
+    "id": "jim-thorpe",
+    "display_name": "Jim Thorpe",
     "sport": "Other Sports",
     "draft_uniform_context": "Multi-sport retro athletic kit",
     "uniform_type": "specialty_kit",
@@ -3198,8 +3198,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "wade-fenwood",
-    "display_name": "Wade Fenwood",
+    "id": "hakuho-sho",
+    "display_name": "Hakuho Sho",
     "sport": "Other Sports",
     "draft_uniform_context": "Sumo mawashi",
     "uniform_type": "specialty_kit",
@@ -3211,8 +3211,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jonah-mabwood",
-    "display_name": "Jonah Mabwood",
+    "id": "teddy-riner",
+    "display_name": "Teddy Riner",
     "sport": "Other Sports",
     "draft_uniform_context": "Judo gi",
     "uniform_type": "specialty_kit",
@@ -3224,8 +3224,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "zadie-woldestead-mija-n-l-pez",
-    "display_name": "Zadie Woldestead",
+    "id": "mija-n-l-pez",
+    "display_name": "Mijaín López",
     "sport": "Other Sports",
     "draft_uniform_context": "Wrestling singlet",
     "uniform_type": "specialty_kit",
@@ -3237,8 +3237,8 @@
     "rights_review": "PENDING"
   },
   {
-    "id": "jonah-rookson",
-    "display_name": "Jonah Rookson",
+    "id": "kelly-slater",
+    "display_name": "Kelly Slater",
     "sport": "Other Sports",
     "draft_uniform_context": "Surfing wetsuit",
     "uniform_type": "specialty_kit",

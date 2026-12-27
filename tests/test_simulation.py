@@ -6,8 +6,8 @@ from engine.simulation import Simulation,PRESETS,FIELD_WEIGHTS,logistic,draw,nar
 DATA=json.loads((ROOT/'data'/'athletes_252.json').read_text())['athletes']
 PERKS=json.loads((ROOT/'data'/'signature_perks_252.json').read_text())['perks']
 SECOND=json.loads((ROOT/'data'/'secondary_perks.json').read_text())['perks']
-ORIGINAL=['cassius-veyner','dario-brackster','odessa-sablemore','jensen-corrstead','merritt-branmont','kieran-lommont','avalon-quenmere','tobiah-thorning','sloane-caling','elric-ingleden','calla-inglemore','bayo-hollinline']
-ADDED=['jarrah-thornline','tomas-jorford']
+ORIGINAL=['lebron-james','michael-jordan','kobe-bryant','tom-brady','tyreek-hill','lionel-messi','usain-bolt','mike-tyson','muhammad-ali','michael-phelps','serena-williams','simone-biles']
+ADDED=['tyrese-haliburton','aaron-judge']
 
 class DataContract(unittest.TestCase):
     def test_roster_size_and_new_athletes(self):
@@ -35,7 +35,7 @@ class DataContract(unittest.TestCase):
             self.assertTrue(0<=p['stamina_cost']<=10)
     def test_verified_numbers_only(self):
         verified={a['id']:a['appearance']['display_number'] for a in DATA if a['appearance']['verification_status']=='VERIFIED'}
-        self.assertEqual(verified,{'jarrah-thornline':'0','tomas-jorford':'99'})
+        self.assertEqual(verified,{'tyrese-haliburton':'0','aaron-judge':'99'})
         for a in DATA:
             if a['appearance']['verification_status']!='VERIFIED':self.assertIsNone(a['appearance']['display_number'])
             else:self.assertTrue(a['appearance']['verification_sources'])
@@ -105,22 +105,22 @@ class SimulationContract(unittest.TestCase):
         from xml.etree import ElementTree
         preview=(ROOT/'preview'/'index.html').read_text()
         game=json.loads(re.search(r'<script>\nconst G=(\{.*?\});let cursor=0',preview,re.S).group(1))
-        self.assertIn('jarrah-thornline',game['profiles'])
-        self.assertIn('tomas-jorford',game['profiles'])
-        self.assertEqual(game['profiles']['jarrah-thornline']['number'],'0')
-        self.assertEqual(game['profiles']['tomas-jorford']['number'],'99')
-        self.assertIsNone(game['profiles']['tobiah-thorning']['number'])
+        self.assertIn('tyrese-haliburton',game['profiles'])
+        self.assertIn('aaron-judge',game['profiles'])
+        self.assertEqual(game['profiles']['tyrese-haliburton']['number'],'0')
+        self.assertEqual(game['profiles']['aaron-judge']['number'],'99')
+        self.assertIsNone(game['profiles']['mike-tyson']['number'])
         self.assertEqual(len(game['roster']),12)
         ElementTree.parse(ROOT/'preview'/'verified_kit_encounter.svg')
     def test_perk_activation_only_with_correct_trigger(self):
         sim=Simulation(ORIGINAL,seed=44)
-        a=sim.actors['avalon-quenmere']
+        a=sim.actors['usain-bolt']
         before=a.stamina
-        bonus,perks=sim.signature_bonus('avalon-quenmere','water_crossing','test')
+        bonus,perks=sim.signature_bonus('usain-bolt','water_crossing','test')
         self.assertEqual(bonus,0);self.assertEqual(perks,[]);self.assertEqual(a.stamina,before)
-        bonus,perks=sim.signature_bonus('avalon-quenmere','open_sprint','test')
+        bonus,perks=sim.signature_bonus('usain-bolt','open_sprint','test')
         self.assertEqual(bonus,9);self.assertEqual(a.stamina,before-6)
-        bonus2,_=sim.signature_bonus('avalon-quenmere','open_sprint','test')
+        bonus2,_=sim.signature_bonus('usain-bolt','open_sprint','test')
         self.assertEqual(bonus2,0)
 
 if __name__=='__main__':unittest.main()

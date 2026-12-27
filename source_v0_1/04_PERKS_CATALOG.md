@@ -4,18 +4,18 @@
 ## Signature athlete perks (provisional fantasy gameplay, not factual personality claims)
 | Athlete | Signature | Trigger | Engine effect & tradeoff |
 |---|---|---|---|
-| Cassius Veyner | The Floor General | Coordinating 1+ consenting allies | +7 tactical_iq effective score on team coordination; no bonus alone |
-| Dario Brackster | The Closer | Last 4 alive, first decisive contested event | +7 clutch-derived check, one activation per match |
-| Odessa Sablemore | Viper Focus | Behind in a contested objective | +6 composure/check, -6 stamina upon use |
-| Jensen Corrstead | Film Room | Has spent a tick observing opponent | +7 threat anticipation next encounter only |
-| Avalon Quenmere | Lightning Start | First 2 actions of an open-lane escape | +9 burst-based contest, additional 7 stamina spent |
-| Merritt Branmont | Cheetah Burst | First open-space pursuit/escape exchange | +8 speed contest; immediate recovery penalty next tick |
-| Tobiah Thorning | Explosive Entry | First close-range skirmish beat | +9 striking-based attack; costs 8 stamina |
-| Sloane Caling | Rope-a-Dope | Defense after surviving earlier skirmish beat | +8 defense, no opening-beat attack buff |
-| Elric Ingleden | Water Mastery | Swimming through a water tile | +10 water traversal and escape; no land bonus |
-| Kieran Lommont | Tight-Space Control | Narrow urban/ruins passage | +8 agility-based evasion; no open-field sprint bonus |
-| Calla Inglemore | Return of Serve | Ambushed but has line of sight | +7 reflex-based defense, once per encounter |
-| Bayo Hollinline | Perfect Landing | Elevated/obstacle terrain | +9 balance/coordination hazard check, no contact-combat bonus |
+| LeBron James | The Floor General | Coordinating 1+ consenting allies | +7 tactical_iq effective score on team coordination; no bonus alone |
+| Michael Jordan | The Closer | Last 4 alive, first decisive contested event | +7 clutch-derived check, one activation per match |
+| Kobe Bryant | Mamba Focus | Behind in a contested objective | +6 composure/check, -6 stamina upon use |
+| Tom Brady | Film Room | Has spent a tick observing opponent | +7 threat anticipation next encounter only |
+| Usain Bolt | Lightning Start | First 2 actions of an open-lane escape | +9 burst-based contest, additional 7 stamina spent |
+| Tyreek Hill | Cheetah Burst | First open-space pursuit/escape exchange | +8 speed contest; immediate recovery penalty next tick |
+| Mike Tyson | Explosive Entry | First close-range skirmish beat | +9 striking-based attack; costs 8 stamina |
+| Muhammad Ali | Rope-a-Dope | Defense after surviving earlier skirmish beat | +8 defense, no opening-beat attack buff |
+| Michael Phelps | Water Mastery | Swimming through a water tile | +10 water traversal and escape; no land bonus |
+| Lionel Messi | Tight-Space Control | Narrow urban/ruins passage | +8 agility-based evasion; no open-field sprint bonus |
+| Serena Williams | Return of Serve | Ambushed but has line of sight | +7 reflex-based defense, once per encounter |
+| Simone Biles | Perfect Landing | Elevated/obstacle terrain | +9 balance/coordination hazard check, no contact-combat bonus |
 
 ## Global secondary perks (assign based on reasoned sport capability)
 | Key | Name | Trigger and bounded effect |

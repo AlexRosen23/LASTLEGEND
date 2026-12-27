@@ -20,7 +20,7 @@ Status as of 2026-10-23. Features under review are not considered published with
 - Desktop/390px e2e for all controls and no horizontal overflow; 2–100 match engine and V10 parity unchanged
 
 ## V11.1 — Full Big Four Roster Expansion (not implemented yet)
-- Import date-stamped current FHL, GFL, HBL, DBL rosters using authorized, attributable, license-reviewed sources
+- Import date-stamped current NHL, NFL, NBA, MLB rosters using authorized, attributable, license-reviewed sources
 - Current active-roster scope; canonical ID, team, sport, status, retrieval timestamp, source URL, edition; handle injured/two-way/call-up, trades, diacritics and duplicates
 - Preserve 1,203 historical/crossover originals and seven additional eras; keep catalogs searchable and paginated instead of dumping thousands of DOM cards
 - Verify rights to real athlete likenesses, team marks and marketing use before broad launch
