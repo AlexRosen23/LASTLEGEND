@@ -4,7 +4,7 @@
 Hand-drawn-clean vector stick figures, readable at tiny map scale and large interaction scale. Round head; simple animated joints; torso overlaid with a *recognizable sport silhouette* (basketball sleeveless jersey, football pads jersey, soccer shirt/shorts, baseball uniform, hockey sweater, boxing trunks/gloves, track singlet, swim kit, tennis kit, gymnastics leotard/singlet, golf polo, cycling jersey, racing suit, ski kit, cricket shirt, judo gi/wrestling kit). Accessibility toggle offers reduced motion/high contrast.
 
 ### Number placement rule (important)
-Number is placed on torso only if it is historically valid for the chosen athlete appearance edition and source-verified. Non-numbered sports show no numeral. Example: LeBron `23` with explicitly selected Cavaliers appearance; Brady `12` with Patriots appearance; Messi `10` Barcelona era; Tyson plain boxing trunks (no invented jersey); Bolt track singlet **without invented permanent bib number**. Race bib numbers are allowed only for a documented event-specific edition.
+Number is placed on torso only if it is historically valid for the chosen athlete appearance edition and source-verified. Non-numbered sports show no numeral. Example: Cassius `23` with explicitly selected Zephyrs appearance; Corrstead `12` with Egrets appearance; Lommont `10` Pinecliff Wanderers era; Thorning plain boxing trunks (no invented jersey); Quenmere track singlet **without invented permanent bib number**. Race bib numbers are allowed only for a documented event-specific edition.
 
 ### Sprite system
 - SVG-based modular renderer, source-of-truth `appearance_version` and event animation state.
@@ -59,8 +59,8 @@ At 1×, 1 notable scene every several visual seconds (time compression if necess
 - Avoid epilepsy-risk flickers, loud autoplay and gratuitous visual shaking.
 
 ## Story-grounding acceptance criteria
-1. An event showing Tyson and LeBron together visibly renders boxer trunks vs basketball jersey #23 (after that outfit verified).
-2. An event with Bolt shows a track singlet and **no fabricated #1**.
+1. An event showing Thorning and Cassius together visibly renders boxer trunks vs basketball jersey #23 (after that outfit verified).
+2. An event with Quenmere shows a track singlet and **no fabricated #1**.
 3. Three-actor alliance scenes show all three, not just the initiator and target.
 4. Damage/escape text matches health/position deltas exactly.
 5. An eliminated athlete is removed from map immediately after event resolves.

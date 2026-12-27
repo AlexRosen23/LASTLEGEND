@@ -36,26 +36,26 @@ class TestSeasonWindow(unittest.TestCase):
 
 class TestRosterSizeGuard(unittest.TestCase):
     def test_in_season_floor_is_unchanged(self):
-        failures, notices = sync.roster_size_failures("MLB", mlb(**{"Milwaukee Brewers": 25}), offseason=False)
-        self.assertEqual(failures, ["MLB:Milwaukee Brewers:only 25 athletes"])
+        failures, notices = sync.roster_size_failures("MLB", mlb(**{"Harborbrook Phoenixes": 25}), offseason=False)
+        self.assertEqual(failures, ["MLB:Harborbrook Phoenixes:only 25 athletes"])
         self.assertEqual(notices, [])
-        failures, _ = sync.roster_size_failures("MLB", mlb(**{"Milwaukee Brewers": 26}), offseason=False)
+        failures, _ = sync.roster_size_failures("MLB", mlb(**{"Harborbrook Phoenixes": 26}), offseason=False)
         self.assertEqual(failures, [])
 
     def test_2026_world_series_club_after_free_agency(self):
         # Observed 2026-10-30..11-03: Milwaukee 20 (World Series 26-man list minus six free agents).
-        counts = mlb(**{"Milwaukee Brewers": 20, "Kansas City Royals": 33})
+        counts = mlb(**{"Harborbrook Phoenixes": 20, "Redford Tarpons": 33})
         failures, notices = sync.roster_size_failures("MLB", counts, offseason=True)
         self.assertEqual(failures, [])
         self.assertEqual(len(notices), 1)
-        self.assertIn("Milwaukee Brewers lists 20", notices[0])
+        self.assertIn("Harborbrook Phoenixes lists 20", notices[0])
         # The same list still fails in season.
         failures, _ = sync.roster_size_failures("MLB", counts, offseason=False)
-        self.assertEqual(failures, ["MLB:Milwaukee Brewers:only 20 athletes"])
+        self.assertEqual(failures, ["MLB:Harborbrook Phoenixes:only 20 athletes"])
 
     def test_offseason_still_fails_a_collapsed_team_feed(self):
         for size in (0, 3, 14):
-            failures, _ = sync.roster_size_failures("MLB", mlb(**{"Milwaukee Brewers": size}), offseason=True)
+            failures, _ = sync.roster_size_failures("MLB", mlb(**{"Harborbrook Phoenixes": size}), offseason=True)
             self.assertEqual(len(failures), 1, size)
             self.assertIn(f"only {size} athletes", failures[0])
 

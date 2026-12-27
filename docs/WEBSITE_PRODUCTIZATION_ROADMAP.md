@@ -45,7 +45,7 @@ C. Performance and mobile polish, loading/error states, SEO, accessibility, cont
 D. Optional accounts, cross-device history, daily/shared public competitions only after building actual backend and moderation architecture.
 
 ## Scheduling relative to other plans
-The user's current next-phase list also includes **500 unique contextual encounters, improved storm escape/survival AI, public launch QA, and every current NHL/NFL/NBA/MLB player**. Website productization is a cross-cutting product foundation that should be built before or alongside high-volume content import, to support thousands of athletes gracefully. Do not claim those features ship yet.
+The user's current next-phase list also includes **500 unique contextual encounters, improved storm escape/survival AI, public launch QA, and every current FHL/GFL/HBL/DBL player**. Website productization is a cross-cutting product foundation that should be built before or alongside high-volume content import, to support thousands of athletes gracefully. Do not claim those features ship yet.
 
 ## Acceptance criteria
 - Navigation leads to real pages and all controls function.

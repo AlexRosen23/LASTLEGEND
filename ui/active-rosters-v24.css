@@ -1,4 +1,4 @@
-/* V24 ESPN-reported active team roster source label. Not an official league endorsement. */
+/* V24 fictional league roster label. */
 .v24-roster-freshness{position:relative;z-index:2;display:flex;align-items:center;flex-wrap:wrap;gap:6px 15px;margin-top:18px;padding:12px 16px;border:1px solid #486a68;border-radius:9px;background:linear-gradient(110deg,#172d33,#1d3429);color:#e8f5f2;max-width:100%}
 .v24-roster-freshness strong{font:900 10px "DM Sans",sans-serif;letter-spacing:.12em;color:#d7ff4a}
 .v24-roster-freshness span{font:800 11px "DM Sans",sans-serif;color:#c6f7e4}

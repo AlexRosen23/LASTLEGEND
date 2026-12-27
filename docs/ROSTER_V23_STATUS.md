@@ -22,7 +22,7 @@ The original 1,203 records include multiple legitimately repeated mascot display
 3. Expand multi-team/multi-era profiles with sourced team + season mappings. Do not collapse separate career editions into one ID.
 4. Verify source links, team affiliations, historical uniforms, numbers, identity ambiguity and permissions. Preserve a per-record review state.
 5. Add incremental ingestion/QA to handle thousands of athletes without bloating the initial page, while retaining deterministic seeded gameplay and performant search.
-6. Keep the current mascot, Bears, Indiana, custom, fantasy and cross-sport collections intact and separately discoverable.
+6. Keep the current mascot, Pioneers, Indiana, custom, fantasy and cross-sport collections intact and separately discoverable.
 
 ## Verification
 

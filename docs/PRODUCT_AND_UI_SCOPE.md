@@ -7,7 +7,7 @@
 - Four arenas: Wilderness, City, Ruins, Frozen; each should materially change the terrain rules.
 - Realistic/Balanced/Chaos randomness. Stats and contexts bias outcomes; seeded rolls allow upsets.
 - 2D overhead arena with 12 animated stick figures in sport-correct unbranded kits. During **any 2+ person interaction**, enlarge the **actual participants** with jerseys, caps, trunks, singlets, gloves and correct verified number or **no number**, including dialogue-free alliance and chase scenes.
-- Sport-aware kit silhouettes: NBA basketball jerseys, NFL padded uniforms, baseball buttoned jerseys + caps, soccer shirts/shorts, hockey sweaters, cricket shirts, motorsport jumpsuits, cycling/skiing gear, swimming suit, tennis outfit, track singlet, gymnastics attire, boxing trunks/gloves, MMA/wrestling variants and non-numbered uniforms.
+- Sport-aware kit silhouettes: HBL basketball jerseys, GFL padded uniforms, baseball buttoned jerseys + caps, soccer shirts/shorts, hockey sweaters, cricket shirts, motorsport jumpsuits, cycling/skiing gear, swimming suit, tennis outfit, track singlet, gymnastics attire, boxing trunks/gloves, MMA/wrestling variants and non-numbered uniforms.
 - Side panels: roster/alive/HP/stamina; live map/safe-zone overlay; narrated story with event IDs; controls; inspector for roll probability, relevant ratings, active context bonuses and roll; postgame results and rematch.
 - Dark, clean, tongue-in-cheek sports-broadcast aesthetic. No 3D. No graphic real-world violence. No imaginary direct quotes spoken by named real athletes.
 
@@ -21,9 +21,9 @@
 
 ## Game-invariant scenarios Claude must test
 - 12 selection slots; >12 is blocked, same athlete twice is blocked; different input order alone doesn't alter seed/result.
-- Every actor visually dressed for their sport; #0 Haliburton and #99 Judge; Tyson no number; unreviewed candidates no visible numerals (may show one after human verification, tied to appearance edition).
+- Every actor visually dressed for their sport; #0 Thornline and #99 Jorford; Thorning no number; unreviewed candidates no visible numerals (may show one after human verification, tied to appearance edition).
 - Three people approaching a cache display **three**, not a cherry-picked pair; aggregate scene roles reflect each actor's intent and actual outcome.
-- Bolt's open sprint can beat bigger athletes, but not guaranteed. Tyson's close-range fight skill matters without making him unbeatable. Phelps receives water advantage in actual water terrain when port is finished, not dry roads.
+- Quenmere's open sprint can beat bigger athletes, but not guaranteed. Thorning's close-range fight skill matters without making him unbeatable. Ingleden receives water advantage in actual water terrain when port is finished, not dry roads.
 - A two-actor contest shows probability and sampled roll; user can replay with identical seed and see identical result.
 - Alliance needs proximity/visibility and consent; alliance effects persist into movement and future decisions and can terminate for logged reasons.
 - Injuries, fatigue, resources, map, cover and zone contraction propagate through later decisions.

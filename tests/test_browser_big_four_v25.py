@@ -11,10 +11,10 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 LEAGUES = {
-    "NBA": (30, 18, "Guard"),
-    "NFL": (32, 59, "Quarterback"),
-    "MLB": (30, 30, "Starting Pitcher"),
-    "NHL": (32, 24, "Goaltender"),
+    "HBL": (30, 18, "Guard"),
+    "GFL": (32, 59, "Quarterback"),
+    "DBL": (30, 30, "Starting Pitcher"),
+    "FHL": (32, 24, "Goaltender"),
 }
 
 class Quiet(SimpleHTTPRequestHandler):
@@ -83,7 +83,7 @@ def run():
                     "(expected)=>typeof opts!=='undefined' && opts.athletes.filter(a=>a.collection_tags?.includes('ACTIVE_LEAGUES_V24')).length===expected && LastLegendWebsite.shell.route==='legends'",
                     arg=injected, timeout=60000,
                 )
-                page.locator("#site-legend-search").fill("Audit NBA Player 1")
+                page.locator("#site-legend-search").fill("Audit HBL Player 1")
                 profile = page.locator('[data-site-profile="active-nba-1"]')
                 profile.wait_for(timeout=30000)
                 profile.locator(".v11-show-stats").click()

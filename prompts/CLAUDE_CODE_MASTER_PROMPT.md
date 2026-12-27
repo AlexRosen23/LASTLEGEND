@@ -6,9 +6,9 @@ You are acting as the lead game simulation engineer, frontend engineer, designer
 
 ### Canonical user requirements — DO NOT change
 
-1. User picks **exactly 12 athletes per match** from a library of **252 athletes**. The original 250 were kept and **Tyrese Haliburton** and **Aaron Judge** were added. The library may grow later; the 12-person match count is fixed for V1.
+1. User picks **exactly 12 athletes per match** from a library of **252 athletes**. The original 250 were kept and **Jarrah Thornline** and **Tomas Jorford** were added. The library may grow later; the 12-person match count is fixed for V1.
 2. The app simulates an autonomously evolving survival tournament with **one** champion. It is a playful PG-13 sports-fiction game inspired by elimination-survival fiction, not a licensed *Hunger Games* product. The narrative covers the entire match and announces the champion with full standings.
-3. The simulation is **NOT pure random** and **NOT highest-overall-rating-wins**. Sport-informed ability ratings and domain-specific check weights dominate relevant tasks, while terrain, injuries, fatigue, supplies, strategy, alliances, situational perks and reproducible random rolls make genuine upsets possible. LeBron cannot win every match simply because he has many high ratings.
+3. The simulation is **NOT pure random** and **NOT highest-overall-rating-wins**. Sport-informed ability ratings and domain-specific check weights dominate relevant tasks, while terrain, injuries, fatigue, supplies, strategy, alliances, situational perks and reproducible random rolls make genuine upsets possible. Cassius cannot win every match simply because he has many high ratings.
 4. **Barebones animated 2D visuals:** a top-down map with little **stick-figure athletes**. When **two or more athletes interact for any reason**, expand to a panel that visibly shows **all interacting players** as recognizable stick figures wearing the appropriate **sport-specific jerseys / uniforms with their historically verified and edition-appropriate number**. If the sport has no permanent number (boxing, tennis, track outside specific bib editions, etc.) or the number isn't verified, **DO NOT invent a number**. A name label must always display.
 5. Every encounter shows what each actor intended, what happened, the context and meaningful stat/check contributions, seeded roll, and specific consequences. The story **must only narrate immutable facts committed by the simulation**. AI-generated commentary is optional polish only and cannot create events or decide outcomes.
 6. Controls: play/pause, 1×/2×/4×/Instant, seek, next key moment, replay same seed, rematch new seed. All visual clock settings are independent of physics/RNG.
@@ -25,7 +25,7 @@ Read in this order:
 - `data/signature_perks_252.json` — 252 athlete-keyed, typed signature perks with trigger, target, effect size, stamina cost and activation scope. Template-derived but complete data. Use all 252 records.
 - `data/secondary_perks.json` — 25 secondary perk definitions.
 - `data/ruleset_config.json` — all contest weight tables, randomness temperatures and arena cache positions.
-- `data/official_verified_appearance_sources.json` — primary sources for Haliburton Pacers #0 and Judge Yankees #99.
+- `data/official_verified_appearance_sources.json` — primary sources for Thornline Boatmen #0 and Jorford Sentinels #99.
 - `data/appearance_verification_queue.json` — do not confuse unverified `candidate_number` with a display-ready `display_number`.
 - `source_v0_1/*.md` — original design documents, formulas and QA intent.
 - `engine/simulation.py`, `engine/cli.py` — the **working Python headless REFERENCE**, its caveats explicitly listed in `docs/VALIDATION_AND_LIMITS.md`. Do not blindly translate its simplifications as the final game architecture.
@@ -43,7 +43,7 @@ Use React + Vite + TypeScript strict mode (or justified equivalent). Clean black
 Screens:
 
 1. **Home / dashboard:** `NEW BATTLE`, `ROSTER`, `SIMULATION LAB`, `REPLAYS`; preloaded showcase roster; brief disclosure that this is fictional gameplay.
-2. **Athlete draft:** searchable/filterable 252 entries by name/sport/role, inspect 20 attributes and perk explanation; select 12 exactly, each with persistent slot and removal; distinct athlete IDs; include Haliburton and Judge in search with clearly visible sport and rating panel; quickfill and shuffle; never allow 13th athlete, duplicate identity or 11-athlete Start.
+2. **Athlete draft:** searchable/filterable 252 entries by name/sport/role, inspect 20 attributes and perk explanation; select 12 exactly, each with persistent slot and removal; distinct athlete IDs; include Thornline and Jorford in search with clearly visible sport and rating panel; quickfill and shuffle; never allow 13th athlete, duplicate identity or 11-athlete Start.
 3. **Match settings:** arena (Wilderness / City / Ruins / Frozen), randomness (Realistic / Balanced / Chaos), optional manual integer seed, visual speed, reduced-motion preference.
 4. **Live arena:** SVG or Canvas2D 32×20 tile map; nature/urban/ruins/snow environment aesthetics; caches, walkable routes, terrain blockers, safe-zone edge; moving stick figures with a minimum readable silhouette; left status roster and focus athlete; right story feed; bottom replay controls; top survivor/day/tick status. Status changes must be driven by actual simulated state.
 5. **Interaction viewer:** trigger for CONTACT, alliance, negotiation, chase, cache race, hazard affecting groups, fights and finale with **all participants**, typically 2–6 and overflow/pagination up to 12. Modular SVG sprite slots: head, jointed arms/legs, sport-appropriate jersey or singlet/trunks/cap/pads, legitimate `display_number` string only when verified, nickname/name label, health/stamina bars, one simple motion (`approach`, `run`, `brace`, `lunge`, `dodge`, `retreat`, `share`, `celebrate`). All genders correctly supported; no stereotyping required. Accessibility reduced-motion mode shows 2-frame static cards.
@@ -59,7 +59,7 @@ Implement a strict typed pure TypeScript simulation core separate from React, wi
 
 **Actor model:** 20 static attributes + 5 fictitious tendencies from data; dynamic health, stamina, hydration, hunger, stress, injury effects, supplies/items, perceptual memory, group allegiance/trust, coordinates/heading, active perk cooldowns, intentions, alive/eliminated, counters and survival time.
 
-**Map model:** 32×20 or similarly small logical grid with connected traversable areas, obstacles/cover, resource caches, sightline geometry, weather/special biome, genuinely distinct hazards and traversal costs. Use seeded map variations while retaining coherent landmarks, fair spawn distances, reachable cache paths and nontrapping safe-zone transitions. Wilderness needs a true navigable water feature so Phelps/water specialist perks matter. City/Ruins need actual narrow passages/cover. Frozen needs actual cold/ice hazards.
+**Map model:** 32×20 or similarly small logical grid with connected traversable areas, obstacles/cover, resource caches, sightline geometry, weather/special biome, genuinely distinct hazards and traversal costs. Use seeded map variations while retaining coherent landmarks, fair spawn distances, reachable cache paths and nontrapping safe-zone transitions. Wilderness needs a true navigable water feature so Ingleden/water specialist perks matter. City/Ruins need actual narrow passages/cover. Frozen needs actual cold/ice hazards.
 
 **Decision model:** actor picks a legal action from limited *perceived* information, not omniscient opponent positions. Intended actions include explore, seek cache, rest, eat, drink, heal, hide, move, flee, watch, approach, negotiate, share, ally, withdraw or briefly confront. Utility should consider own survival and resource status, last known enemy strength, immediate hazard, risk, available escape routes, tendency profile and short lookahead. Seeded weighted choices allow personality variety. No suicidal/random movement with perfect safety information hidden. Capture top alternative choices to explain major decisions.
 
@@ -77,8 +77,8 @@ Implement a strict typed pure TypeScript simulation core separate from React, wi
 
 ### C. Build the data layer and art rigorously
 
-- Import all 252 records with run-time schema validation and descriptive errors. Do not silently drop Tyrese, Aaron or any sport group. No character needs a fabricated portrait or third-party image download.
-- Preserve `display_number=null` for 250 unverified appearance records; render their sport kit + readable name. Haliburton should wear generic basketball gear with **#0** for the Indiana edition; Judge generic baseball uniform with **#99** for the Yankees edition. Historical kit identifiers may be shown only after source-reviewed edition-specific verification and rights review; sport/club logos are never implicit licensed assets.
+- Import all 252 records with run-time schema validation and descriptive errors. Do not silently drop Jarrah, Tomas or any sport group. No character needs a fabricated portrait or third-party image download.
+- Preserve `display_number=null` for 250 unverified appearance records; render their sport kit + readable name. Thornline should wear generic basketball gear with **#0** for the Indiana edition; Jorford generic baseball uniform with **#99** for the Sentinels edition. Historical kit identifiers may be shown only after source-reviewed edition-specific verification and rights review; sport/club logos are never implicit licensed assets.
 - For boxing/MMA/tennis/gymnastics and runner examples, **do not put random player numbers on shirts**. Race bib is event-specific, not permanent. For confirmed numberless events, store explicit null and show name/kit.
 - Keep potential real-world physical attributes separate and optional. Do not assign claims of inherent violence, moral failing or psychiatric status to real individuals.
 - Add an internal roster review dashboard (source link, review flag, note, data version, rating uncertainty, rights disposition). Treat original 250 draft numbers as candidate **hints only**; no guessing which edition wore a number.
@@ -96,7 +96,7 @@ Create and run modern TypeScript unit/integration tests (Vitest/Jest) and at lea
 
 Required test categories:
 
-1. Data: 252 unique valid IDs; exactly 20 1–100 ratings, 5 0–100 fictional settings, one valid signature + two secondaries per athlete; Haliburton and Judge selectable; original 250 preserved.
+1. Data: 252 unique valid IDs; exactly 20 1–100 ratings, 5 0–100 fictional settings, one valid signature + two secondaries per athlete; Thornline and Jorford selectable; original 250 preserved.
 2. Apparel: verified #0 and #99 visible, unverified numbers hidden, boxing/runner no fake permanent numbers; appropriate silhouette per sport. Test 2, 3, 6 and 8 participant scenes.
 3. Engine: same seed+roster+map+versions produces identical placements and event/state hashes regardless of 1×/4× or UI frame rate; changing the input order of an equivalent set doesn't change results. Other seeds yield a variety of outcomes.
 4. Probabilities: all challenge weights sum 1; monotonic score advantage across temperatures; no invalid probabilities; outcomes binned by predicted win likelihood roughly calibrated in large enough samples; all draws logged and verifiable.
@@ -106,7 +106,7 @@ Required test categories:
 8. Group encounters: real 3-way contested supplies, up to 12 group participants handled, independent intents, valid relationships and agreements, unique scene IDs; no hidden bystander actors or contradictory inventory.
 9. Replay and narrative: every scene matches event participants, HP deltas, location, source and probability; seek displays correct past alive/dead status; every event name in UI is from ledger; champion exactly one; all 12 placed.
 10. Statistical QA: at minimum **1,000 seeds per map/preset using multiple roster compositions** before claiming balanced. Report all win rates, confidence intervals, mean survival ticks, elimination causes, average active encounter count, underdog event rate, perk utilization and pathological scenario frequency. If runtime constrained, run a documented subset and flag remaining cells, do not falsely mark complete.
-11. Manual browser test: selecting Haliburton + Judge with 10 others → starting → multiple interactions with visible sport jerseys/numbers → narration → one winner → replay same seed → rematch new seed → lab run. Verify no console exceptions or missing asset URLs.
+11. Manual browser test: selecting Thornline + Jorford with 10 others → starting → multiple interactions with visible sport jerseys/numbers → narration → one winner → replay same seed → rematch new seed → lab run. Verify no console exceptions or missing asset URLs.
 
 **Do not force an artificially equal 1/12 winning chance across very different athletes.** Diversity of outcomes should arise from context and meaningful uncertainty, not winner equalization or scripted balance.
 

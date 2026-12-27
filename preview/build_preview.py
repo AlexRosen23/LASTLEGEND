@@ -5,7 +5,7 @@ from pathlib import Path
 import json,html
 ROOT=Path(__file__).resolve().parents[1]
 ATHLETES={a['id']:a for a in json.loads((ROOT/'data'/'athletes_252.json').read_text())['athletes']}
-GAME=json.loads((ROOT/'examples'/'haliburton_judge_match.json').read_text())
+GAME=json.loads((ROOT/'examples'/'thornline_jorford_match.json').read_text())
 KITS={'Basketball':('#EFC153','#F8E9C0'),'Baseball':('#A4D4EF','#E8F3F9'),'American Football':('#B5A4E8','#D9CBF2'),'Association Football':('#B4E7B9','#D4F5D5'), 'Boxing & MMA':('#DF8B85','#F4D2C7')}
 
 def stick(x,name,number,outfit,color,bg):
@@ -29,12 +29,12 @@ def stick(x,name,number,outfit,color,bg):
   <text x="{x}" y="251" font-size="13" font-weight="700" fill="#F5F7FC" text-anchor="middle">{short}</text>
   </g>'''
 
-items=[ATHLETES[i] for i in ['tyrese-haliburton','aaron-judge','mike-tyson']]
+items=[ATHLETES[i] for i in ['jarrah-thornline','tomas-jorford','tobiah-thorning']]
 parts=[]
 for i,a in enumerate(items):
     color=KITS.get(a['sport'],('#DBAEEC','#F2DEFA'))[0]
     parts.append(stick(132+228*i,a['display_name'],a['appearance']['display_number'],a['appearance']['outfit_type'],color,''))
-svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-label="Last Legend stick-figure encounter showing Haliburton, Judge and Tyson">
+svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-label="Last Legend stick-figure encounter showing Thornline, Jorford and Thorning">
 <rect width="720" height="310" rx="18" fill="#1B2E27"/><path d="M0 195 Q190 155 365 192 T720 190" stroke="#294F3D" stroke-width="56" fill="none"/>
 <text x="27" y="34" font-size="15" font-weight="800" fill="#EBF5EE">LAST LEGEND / ENCOUNTER SPRITES</text>{''.join(parts)}
 <text x="360" y="293" font-size="11" text-anchor="middle" fill="#A8C6B5">Illustrative unbranded kits · sourced #0 and #99 · boxing has no invented jersey number</text></svg>'''

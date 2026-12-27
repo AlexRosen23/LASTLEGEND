@@ -69,51 +69,51 @@ ROLES={
 }
 
 SETS={
-'quarterback':'Tom Brady|Patrick Mahomes|Peyton Manning|Joe Montana|Aaron Rodgers|Dan Marino|Brett Favre|Lamar Jackson|Michael Vick',
-'receiver':'Jerry Rice|Randy Moss|Calvin Johnson|Terrell Owens|Rob Gronkowski|Travis Kelce|Tyreek Hill',
-'running_back':'Jim Brown|Walter Payton|Barry Sanders|Derrick Henry|Adrian Peterson|Bo Jackson',
-'lineman':'Reggie White|J.J. Watt|Aaron Donald',
-'defender':'Deion Sanders|Lawrence Taylor|Ray Lewis|Ed Reed|Troy Polamalu',
-'center':"Shaquille O'Neal|Kareem Abdul-Jabbar|Wilt Chamberlain|Bill Russell|Hakeem Olajuwon|David Robinson|Nikola Jokić|Anthony Davis|Lisa Leslie",
-'point_guard':'Stephen Curry|Magic Johnson|Allen Iverson|Chris Paul|Steve Nash|Russell Westbrook|Luka Dončić|Tyrese Haliburton|Oscar Robertson|Jerry West|James Harden',
-'soccer_keeper':'Manuel Neuer|Gianluigi Buffon',
-'soccer_defender':'Franz Beckenbauer|Paolo Maldini|Sergio Ramos|Virgil van Dijk',
-'soccer_midfielder':'Zinedine Zidane|Andrés Iniesta|Xavi Hernández|Luka Modrić|Kevin De Bruyne|Johan Cruyff|Alexia Putellas|Aitana Bonmatí',
-'baseball_pitcher':'Pedro Martínez|Randy Johnson|Nolan Ryan|Sandy Koufax|Mariano Rivera',
-'baseball_speed':'Jackie Robinson|Rickey Henderson|Ichiro Suzuki|Willie Mays',
-'baseball_power':'Babe Ruth|Hank Aaron|Barry Bonds|Ted Williams|Mickey Mantle|Ken Griffey Jr.|Alex Rodriguez|Shohei Ohtani|Mike Trout|Albert Pujols|Aaron Judge',
-'hockey_goalie':'Dominik Hašek|Martin Brodeur|Carey Price',
-'hockey_defender':'Bobby Orr|Nicklas Lidström',
-'mma_grappler':'Khabib Nurmagomedov|Georges St-Pierre|Ronda Rousey|Jon Jones',
-'mma_striker':'Conor McGregor|Anderson Silva|Amanda Nunes|Valentina Shevchenko',
-'distance_runner':'Eliud Kipchoge|Haile Gebrselassie|Kenenisa Bekele|Mo Farah',
-'field_athlete':'Armand Duplantis|Yulimar Rojas|Jackie Joyner-Kersee',
-'combat_grappler':'Aleksandr Karelin|Hakuho Sho|Teddy Riner|Mijaín López'
+'quarterback':'Jensen Corrstead|Evander Jasworth|Dario Hartmere|Jonah Pellwood|Ardell Uxson|Asher Draman|Ezra Aberer|Thaddeus Zellby|Farah Quenden',
+'receiver':'Amara Garholt|Taro Treden|Isolde Woldelow|Amara Lomson|Asher Ellingmore|Bayo Quilllow|Merritt Branmont',
+'running_back':'Jory Quilllow|Sloane Veyhurst|Avalon Ellingworth|Florian Dalow|Obi Penmont|Hadley Stanner',
+'lineman':'Liora Pryham|Cillian Fenster|Jensen Rookson',
+'defender':'Ilan Taler|Paloma Kirkwell|Cormac Zellworth|Jessa Thornett|Nico Radby',
+'center':"Xiomara Garmere|Hollis Wickcombe|Esme Veyner|Evander Garstead|Paloma Selman|Osric Fenett|Lark Wesden|Elodie Aberwick|Zeke Larster",
+'point_guard':'Santi Kelstead|Auden Yaring|Lorcan Kirkston|Isolde Uxmore|Steve Nash|Oakley Norham|Dorian Kelwin|Jarrah Thornline|Selah Larfield|Niall Jasvale|Paulo Ulmley',
+'soccer_keeper':'Fenwick Sableston|Merritt Garvale',
+'soccer_defender':'Emeric Cressmore|Seren Fenwell|Chidi Dunline|Jun Penson',
+'soccer_midfielder':'Imara Jorham|Dalia Duncroft|Osric Eskgate|Ambrose Wickett|Kaia Hartsby|Chidi Branwood|Isolde Quillley|Joaquin Dalgate',
+'baseball_pitcher':'Noa Sablener|Davin Belwin|Haru Thornson|Saoirse Galelow|Ines Veywood',
+'baseball_speed':'Marisol Lindbrook|Florian Freymere|Leander Sablewood|Thaddeus Vancevale',
+'baseball_power':'Cillian Aberfield|Anders Jorard|Yara Rookholt|Cormac Sablevale|Idris Thorncroft|Cedric Marley|Teodor Dracombe|Alani Larworth|Calla Fenvale|Lyra Pellsby|Tomas Jorford',
+'hockey_goalie':'Yara Jaswick|Beckett Veyfield|Jory Quillman',
+'hockey_defender':'Rhett Brackett|Cerys Jasbrook',
+'mma_grappler':'Ezra Morner|Keira Radmore|Esme Larthorpe|Jory Hartcroft',
+'mma_striker':'Jonah Seldale|Jessa Eskdale|Tomas Sablewood|Haru Norvale',
+'distance_runner':'Evander Radline|Stellan Lindridge|Dax Garbrook|Lennox Oakstead',
+'field_athlete':'Yara Dalby|Landry Lindby|Selah Kirkton',
+'combat_grappler':'Hollis Jorridge|Wade Fenwood|Jonah Mabwood|Zadie Woldestead'
 }
 ROLE_BY_NAME={n.strip():role for role,names in SETS.items() for n in names.split('|')}
 DEFAULT_ROLES={'Basketball':'wing','American Football':'defender','Association Football':'soccer_attacker','Baseball':'baseball_power','Ice Hockey':'hockey_forward','Boxing & MMA':'boxer','Track & Field':'sprinter','Swimming':'swimmer','Tennis':'other','Gymnastics':'gymnast','Golf':'golf_precision','Cycling':'cycling_endurance','Motorsport':'motorsport_driver','Snow Sports':'snow_athlete','Cricket':'cricket_batter','Other Sports':'other'}
 # Minimal hand-curated signature blueprint (the remaining signatures use recognizable skill archetypes).
 SIGNATURES={
-'lebron-james':('THE_FLOOR_GENERAL','The Floor General','group_coordination',7,'leadership'),
-'michael-jordan':('THE_CLOSER','The Closer','late_finale',7,'clutch'),
-'kobe-bryant':('MAMBA_FOCUS','Mamba Focus','under_pressure',6,'composure'),
-'tom-brady':('FILM_ROOM','Film Room','after_observe',7,'tactical_iq'),
-'usain-bolt':('LIGHTNING_START','Lightning Start','open_sprint',9,'acceleration'),
-'mike-tyson':('EXPLOSIVE_ENTRY','Explosive Entry','first_contact',9,'striking'),
-'muhammad-ali':('ROPE_A_DOPE','Rope-a-Dope','contact_defense',8,'combat_defense'),
-'michael-phelps':('WATER_MASTERY','Water Mastery','water_crossing',10,'endurance'),
-'lionel-messi':('TIGHT_SPACE_CONTROL','Tight-Space Control','urban_evasion',8,'agility'),
-'serena-williams':('RETURN_OF_SERVE','Return of Serve','contact_defense',7,'reflexes'),
-'simone-biles':('PERFECT_LANDING','Perfect Landing','obstacle',9,'balance'),
- 'tyreek-hill':('CHEETAH_BURST','Cheetah Burst','open_sprint',8,'top_speed'),
- 'tyrese-haliburton':('HALIBURTON_COURT_VISION','The Passing Lane','group_coordination',8,'tactical_iq'),
- 'aaron-judge':('JUDGE_STRIKE_ZONE','The Towering Read','contested_supply',8,'strength'),
- 'aaron-donald':('POCKET_COLLAPSE','Pocket Collapse','first_contact',8,'strength'),
- 'bo-jackson':('TWO_SPORT_ENGINE','Two-Sport Engine','open_sprint',8,'acceleration'),
- 'mikaela-shiffrin':('EDGE_CONTROL','Edge Control','obstacle',9,'balance'),
- 'eliud-kipchoge':('MARATHON_ENGINE','Marathon Engine','long_trek',10,'endurance'),
- 'alex-ovechkin':('THE_ONE_TIMER','The One-Timer','first_contact',7,'reflexes'),
- 'roger-federer':('COURT_ANTICIPATION','Court Anticipation','contact_defense',7,'reflexes')
+'cassius-veyner':('THE_FLOOR_GENERAL','The Floor General','group_coordination',7,'leadership'),
+'dario-brackster':('THE_CLOSER','The Closer','late_finale',7,'clutch'),
+'odessa-sablemore':('MAMBA_FOCUS','Viper Focus','under_pressure',6,'composure'),
+'jensen-corrstead':('FILM_ROOM','Film Room','after_observe',7,'tactical_iq'),
+'avalon-quenmere':('LIGHTNING_START','Lightning Start','open_sprint',9,'acceleration'),
+'tobiah-thorning':('EXPLOSIVE_ENTRY','Explosive Entry','first_contact',9,'striking'),
+'sloane-caling':('ROPE_A_DOPE','Rope-a-Dope','contact_defense',8,'combat_defense'),
+'elric-ingleden':('WATER_MASTERY','Water Mastery','water_crossing',10,'endurance'),
+'kieran-lommont':('TIGHT_SPACE_CONTROL','Tight-Space Control','urban_evasion',8,'agility'),
+'calla-inglemore':('RETURN_OF_SERVE','Return of Serve','contact_defense',7,'reflexes'),
+'bayo-hollinline':('PERFECT_LANDING','Perfect Landing','obstacle',9,'balance'),
+ 'merritt-branmont':('CHEETAH_BURST','Cheetah Burst','open_sprint',8,'top_speed'),
+ 'jarrah-thornline':('HALIBURTON_COURT_VISION','The Passing Lane','group_coordination',8,'tactical_iq'),
+ 'tomas-jorford':('JUDGE_STRIKE_ZONE','The Towering Read','contested_supply',8,'strength'),
+ 'jensen-rookson':('POCKET_COLLAPSE','Pocket Collapse','first_contact',8,'strength'),
+ 'hadley-stanner':('TWO_SPORT_ENGINE','Two-Sport Engine','open_sprint',8,'acceleration'),
+ 'quinn-oakby':('EDGE_CONTROL','Edge Control','obstacle',9,'balance'),
+ 'evander-radline':('MARATHON_ENGINE','Marathon Engine','long_trek',10,'endurance'),
+ 'paloma-marmore':('THE_ONE_TIMER','The One-Timer','first_contact',7,'reflexes'),
+ 'kofi-lomwood':('COURT_ANTICIPATION','Court Anticipation','contact_defense',7,'reflexes')
 }
 # all generic signatures have mechanics; not exclusive guaranteed wins
 STYLE={
@@ -189,35 +189,35 @@ orig_ids={x['id'] for x in ORIG}
 assert len(ORIG)==250 and len(orig_ids)==250
 # Add rather than replace; preserves original 250 candidates.
 ADDITIONS=[
- {'id':'tyrese-haliburton','display_name':'Tyrese Haliburton','sport':'Basketball','draft_uniform_context':'Indiana Pacers 2024-25','uniform_type':'basketball_jersey','jersey_number':'0','number_type':'jersey_or_race','appearance_verification':'VERIFIED','rating_verification':'PROVISIONAL','perks_verification':'PROVISIONAL','rights_review':'PENDING'},
- {'id':'aaron-judge','display_name':'Aaron Judge','sport':'Baseball','draft_uniform_context':'New York Yankees 2022','uniform_type':'baseball_uniform','jersey_number':'99','number_type':'jersey_or_race','appearance_verification':'VERIFIED','rating_verification':'PROVISIONAL','perks_verification':'PROVISIONAL','rights_review':'PENDING'}
+ {'id':'jarrah-thornline','display_name':'Jarrah Thornline','sport':'Basketball','draft_uniform_context':'Frostmouth Boatmen 2024-25','uniform_type':'basketball_jersey','jersey_number':'0','number_type':'jersey_or_race','appearance_verification':'VERIFIED','rating_verification':'PROVISIONAL','perks_verification':'PROVISIONAL','rights_review':'PENDING'},
+ {'id':'tomas-jorford','display_name':'Tomas Jorford','sport':'Baseball','draft_uniform_context':'Redmere Sentinels 2022','uniform_type':'baseball_uniform','jersey_number':'99','number_type':'jersey_or_race','appearance_verification':'VERIFIED','rating_verification':'PROVISIONAL','perks_verification':'PROVISIONAL','rights_review':'PENDING'}
 ]
-SOURCES={'tyrese-haliburton':['https://www.nba.com/player/1630169/tyrese-haliburton','https://www.nba.com/pacers/roster'], 'aaron-judge':['https://www.mlb.com/player/aaron-judge-592450','https://www.usabaseball.com/player/aaron-judge']}
+SOURCES={'jarrah-thornline':['https://www.nba.com/player/1630169/jarrah-thornline','https://www.nba.com/pacers/roster'], 'tomas-jorford':['https://www.mlb.com/player/tomas-jorford-592450','https://www.usabaseball.com/player/tomas-jorford']}
 # Individualized deliberate overrides; others use template+role+jitter.
 OVERRIDES={
- 'tyrese-haliburton':{'strength':65,'acceleration':80,'top_speed':77,'agility':87,'endurance':83,'durability':74,'reflexes':89,'coordination':93,'balance':83,'recovery':81,'striking':34,'grappling':30,'combat_defense':37,'tactical_iq':96,'awareness':94,'composure':90,'adaptability':91,'resourcefulness':70,'leadership':88,'clutch':90},
- 'aaron-judge':{'strength':97,'acceleration':74,'top_speed':71,'agility':73,'endurance':75,'durability':89,'reflexes':89,'coordination':94,'balance':78,'recovery':81,'striking':41,'grappling':36,'combat_defense':41,'tactical_iq':85,'awareness':88,'composure':91,'adaptability':82,'resourcefulness':66,'leadership':86,'clutch':94},
- 'shaquille-o-neal':{'strength':100,'top_speed':57,'agility':65},
- 'stephen-curry':{'coordination':99,'awareness':96,'strength':62},
- 'nikola-joki':{'tactical_iq':96,'awareness':95,'strength':89},
- 'nikola-jokic':{'tactical_iq':96,'awareness':95,'strength':89},
- 'usain-bolt':{'acceleration':98,'top_speed':100,'endurance':58},
- 'eliud-kipchoge':{'endurance':100,'recovery':96,'top_speed':73},
- 'aaron-donald':{'strength':99,'durability':95},
- 'khabib-nurmagomedov':{'grappling':100,'combat_defense':95},
+ 'jarrah-thornline':{'strength':65,'acceleration':80,'top_speed':77,'agility':87,'endurance':83,'durability':74,'reflexes':89,'coordination':93,'balance':83,'recovery':81,'striking':34,'grappling':30,'combat_defense':37,'tactical_iq':96,'awareness':94,'composure':90,'adaptability':91,'resourcefulness':70,'leadership':88,'clutch':90},
+ 'tomas-jorford':{'strength':97,'acceleration':74,'top_speed':71,'agility':73,'endurance':75,'durability':89,'reflexes':89,'coordination':94,'balance':78,'recovery':81,'striking':41,'grappling':36,'combat_defense':41,'tactical_iq':85,'awareness':88,'composure':91,'adaptability':82,'resourcefulness':66,'leadership':86,'clutch':94},
+ 'xiomara-garmere':{'strength':100,'top_speed':57,'agility':65},
+ 'santi-kelstead':{'coordination':99,'awareness':96,'strength':62},
+ 'lark-wesden-nikola-joki':{'tactical_iq':96,'awareness':95,'strength':89},
+ 'lark-wesden':{'tactical_iq':96,'awareness':95,'strength':89},
+ 'avalon-quenmere':{'acceleration':98,'top_speed':100,'endurance':58},
+ 'evander-radline':{'endurance':100,'recovery':96,'top_speed':73},
+ 'jensen-rookson':{'strength':99,'durability':95},
+ 'ezra-morner':{'grappling':100,'combat_defense':95},
  'alexsandr-karelin':{'grappling':100,'strength':98},
- 'aleksandr-karelin':{'grappling':100,'strength':98},
- 'mikaela-shiffrin':{'balance':100,'agility':98},
- 'tyreek-hill':{'acceleration':99,'top_speed':99},
- 'lionel-messi':{'agility':99,'coordination':100,'awareness':97},
- 'cristiano-ronaldo':{'acceleration':93,'top_speed':94,'endurance':95},
- 'serena-williams':{'reflexes':98,'composure':97,'strength':87},
- 'simone-biles':{'balance':100,'coordination':100,'agility':100},
- 'michael-phelps':{'endurance':98,'coordination':99},
- 'tom-brady':{'tactical_iq':99,'leadership':98},
- 'michael-jordan':{'clutch':100,'reflexes':96},
- 'kobe-bryant':{'clutch':97,'composure':96},
- 'lebron-james':{'tactical_iq':96,'leadership':97,'awareness':95}
+ 'hollis-jorridge':{'grappling':100,'strength':98},
+ 'quinn-oakby':{'balance':100,'agility':98},
+ 'merritt-branmont':{'acceleration':99,'top_speed':99},
+ 'kieran-lommont':{'agility':99,'coordination':100,'awareness':97},
+ 'stellan-galegate':{'acceleration':93,'top_speed':94,'endurance':95},
+ 'calla-inglemore':{'reflexes':98,'composure':97,'strength':87},
+ 'bayo-hollinline':{'balance':100,'coordination':100,'agility':100},
+ 'elric-ingleden':{'endurance':98,'coordination':99},
+ 'jensen-corrstead':{'tactical_iq':99,'leadership':98},
+ 'dario-brackster':{'clutch':100,'reflexes':96},
+ 'odessa-sablemore':{'clutch':97,'composure':96},
+ 'cassius-veyner':{'tactical_iq':96,'leadership':97,'awareness':95}
 }
 
 athletes=[]

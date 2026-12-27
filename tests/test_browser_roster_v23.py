@@ -25,7 +25,7 @@ def run():
     assert page.locator('#collection-filter option[value="EXPANSION_V23"]').count()==1
     page.goto(url+"#/legends",wait_until="domcontentloaded",timeout=60000)
     page.wait_for_function("LastLegendWebsite.shell.route==='legends'")
-    page.locator("#site-legend-search").fill("Yao Ming")
+    page.locator("#site-legend-search").fill("Dorian Trestead")
     assert page.locator('[data-site-profile="v23-yao-ming"]').count()==1
     page.locator('[data-site-profile="v23-yao-ming"] .v11-show-stats').click()
     assert page.locator("#site-profile-dialog").evaluate("(el)=>el.open")
@@ -35,7 +35,7 @@ def run():
     page.wait_for_function("LastLegendWebsite.shell.route==='play'")
     assert page.evaluate("opts.selected.length===1 && opts.selected[0]==='v23-yao-ming'")
     page.locator('#collection-filter').select_option('EXPANSION_V23')
-    page.locator('#search').fill("Sue Bird")
+    page.locator('#search').fill("Mateo Calston")
     assert page.locator('[data-athlete="v23-sue-bird"]').count()==1
     page.locator('[data-athlete="v23-sue-bird"] [data-draft-add]').click()
     assert page.evaluate("opts.selected.length===2 && opts.selected[1]==='v23-sue-bird'")

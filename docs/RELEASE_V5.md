@@ -4,14 +4,14 @@ Date: 2026-10-23
 ## Requested visual behavior
 - Different cartoon stick figures rather than the same generic head and single-color sport shirt. Figures now distinguish by skin tone, hairstyles, facial hair, team/era color, sport uniform, sport accessories and, only when known, uniform number.
 - Explicit artist-directed examples:
-  - LeBron James: dark skin, full beard, #23 in the selected Cavaliers-era wine-and-gold basketball uniform.
-  - Trey McBride: lighter skin, Cardinals red #85 football jersey, helmet, faceguard, and eye black.
+  - Cassius Veyner: dark skin, full beard, #23 in the selected Cavaliers-era wine-and-gold basketball uniform.
+  - Elric Dalcombe: lighter skin, Cartographers red #85 football jersey, helmet, faceguard, and eye black.
 - Team/era palettes for the most common Big Four teams and Indiana.
 - Visible arena leaders: top 3 living athletes by current HP and top 3 competitors by eliminations (including eliminated athletes labeled OUT). Both are computed from the *current replay frame*, not the match's final stats.
 - Desktop leaderboard is pinned in the sidebar above STORY/SURVIVORS; mobile has a sticky 2-column compact leaderboard immediately above the map and encounter camera.
 
 ## Fidelity / data policy
-- Artist-directed presets are included for a small set of notable competitors; only specific cited uniform details for LeBron and Trey were independently checked this pass.
+- Artist-directed presets are included for a small set of notable competitors; only specific cited uniform details for Cassius and Elric were independently checked this pass.
 - Default skin tones, hair and facial hair for the remainder are stable deterministic cartoon styling based on ID, **not verified portrayals or claims about a real person's appearance**.
 - Unverified player numbers remain unnumbered. Do not silently assign a guessed uniform number.
 - Nonhuman characters retain their existing dedicated silhouettes from V4.
@@ -23,6 +23,6 @@ Date: 2026-10-23
 - The corrupted font import at the start of V4's stylesheet was corrected so the dark-mode page colors render consistently.
 
 ## Sources
-- LeBron #23 (official Lakers player profile): https://www.nba.com/lakers/team/player-pages/lebron-james-2544
-- Trey McBride Cardinals #85 (official Cardinals roster): https://www.azcardinals.com/team/players-roster/
+- Cassius #23 (official Emberhawks player profile): https://www.nba.com/lakers/team/player-pages/cassius-veyner-2544
+- Elric Dalcombe Cartographers #85 (official Cartographers roster): https://www.azcardinals.com/team/players-roster/
 - Additional skin/hair/accessory art remains illustrative until individually reviewed.
