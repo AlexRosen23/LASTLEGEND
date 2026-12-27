@@ -41,7 +41,7 @@ function build(a){
  const showAdd=!picked&&!full,verified=a.verification_status==='VERIFIED';
  const affiliation=a.team||((root.LastLegendSpectator&&root.LastLegendSpectator.teamFor(a))||a.era)||'Independent';
  const sourceUrl=source(a);
- const currentLeagueProfile=['NBA','NFL','MLB','NHL'].includes(a.league);
+ const currentLeagueProfile=['HBL','GFL','DBL','FHL'].includes(a.league);
  const reportedHeight=Number.isInteger(a.heightInches)&&a.heightInches>=48&&a.heightInches<=100?
     Math.floor(a.heightInches/12)+"' "+(a.heightInches%12)+'"':'NOT LISTED';
  const reportedWeight=Number.isInteger(a.weightLbs)&&a.weightLbs>=75&&a.weightLbs<=550?
