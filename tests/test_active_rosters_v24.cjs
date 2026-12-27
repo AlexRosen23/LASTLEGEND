@@ -31,7 +31,7 @@ for(const [league,[teams,playersPerTeam]] of Object.entries(expected)){
   for(let j=0;j<playersPerTeam;j++){
    const id=String(i*playersPerTeam+j+1);
    people.push({id,name:'Fixture '+league+' Player '+id,memberships:[{
-    teamId,team,abbr:league+String(i),position:gamePositions[league][0],status:j===0?'injured':'active',jersey:String(j+1),heightInches:72,weightLbs:215,season:'2026-27',url:'https://www.espn.com/'+league.toLowerCase()+'/player/'+id
+    teamId,team,abbr:league+String(i),position:gamePositions[league][0],status:j===0?'injured':'active',jersey:String(j+1),heightInches:72,weightLbs:215,season:'2026-27'+league.toLowerCase()+'/player/'+id
    }]});
   }
  }
@@ -60,7 +60,7 @@ for(const league of Object.keys(expected)){
   assert.equal(a.roster_position_role,gamePositions[league][1]);
   assert.equal(a.heightInches,72);
   assert.equal(a.weightLbs,215);
-  assert(a.source_url&&a.provider_player_id&&a.verification_status.includes('NOT_OFFICIAL'));
+  assert(!a.source_url&&a.provider_player_id&&a.verification_status==='FICTIONAL_GENERATED');
   assert(a.data_quality.personality_is_fictional);
  }
 }

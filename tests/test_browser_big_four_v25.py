@@ -43,7 +43,7 @@ def fixture():
                         "teamId": team_id, "team": name, "abbr": abbr,
                         "position": position, "status": "active",
                         "jersey": str((p % 99) + 1), "heightInches": 75, "weightLbs": 225, "season": "2026",
-                        "url": f"https://www.espn.com/{code.lower()}/player/{player_id}",
+                        "url": f")}/player/{player_id}",
                     }],
                 })
         data["leagues"][code] = {
@@ -84,7 +84,7 @@ def run():
                     arg=injected, timeout=60000,
                 )
                 page.locator("#site-legend-search").fill("Audit HBL Player 1")
-                profile = page.locator('[data-site-profile="active-nba-1"]')
+                profile = page.locator('[data-site-profile="active-hbl-1"]')
                 profile.wait_for(timeout=30000)
                 profile.locator(".v11-show-stats").click()
                 assert page.locator("#site-profile-dialog").evaluate("(element)=>element.open")
@@ -93,11 +93,11 @@ def run():
                 assert page.locator("#site-profile-body").get_by_text('HEIGHT: 6\' 3"').count() == 1
                 assert page.locator("#site-profile-body").get_by_text("WEIGHT: 225 LB").count() == 1
                 assert page.locator("#site-profile-body").get_by_text("JERSEY: #1").count() == 1
-                page.locator('#site-profile-body [data-site-draft="active-nba-1"]').click()
-                page.wait_for_function("opts.selected.includes('active-nba-1')", timeout=30000)
-                assert page.evaluate("opts.athletes.find(a=>a.id==='active-nhl-1').role") == "hockey_goalie"
-                assert page.evaluate("opts.athletes.find(a=>a.id==='active-mlb-1').role") == "baseball_pitcher"
-                assert page.evaluate("opts.athletes.find(a=>a.id==='active-nfl-1').role") == "quarterback"
+                page.locator('#site-profile-body [data-site-draft="active-hbl-1"]').click()
+                page.wait_for_function("opts.selected.includes('active-hbl-1')", timeout=30000)
+                assert page.evaluate("opts.athletes.find(a=>a.id==='active-fhl-1').role") == "hockey_goalie"
+                assert page.evaluate("opts.athletes.find(a=>a.id==='active-dbl-1').role") == "baseball_pitcher"
+                assert page.evaluate("opts.athletes.find(a=>a.id==='active-gfl-1').role") == "quarterback"
                 assert not failures, f"V25 {width}px page errors: {failures}"
                 print(f"V25 BROWSER PASS {width}px: {injected} injected four-league athletes, all teams, complete dossier, draft, positional archetypes")
                 page.close()

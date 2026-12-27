@@ -23,6 +23,6 @@ Date: 2026-10-23
 - The corrupted font import at the start of V4's stylesheet was corrected so the dark-mode page colors render consistently.
 
 ## Sources
-- Cassius #23 (official Emberhawks player profile): https://www.nba.com/lakers/team/player-pages/cassius-veyner-2544
-- Elric Dalcombe Cartographers #85 (official Cartographers roster): https://www.azcardinals.com/team/players-roster/
+- Cassius #23 (official Emberhawks player profile): (source link removed in v31)
+- Elric Dalcombe Cartographers #85 (official Cartographers roster): (source link removed in v31)
 - Additional skin/hair/accessory art remains illustrative until individually reviewed.

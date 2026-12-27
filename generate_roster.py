@@ -192,7 +192,7 @@ ADDITIONS=[
  {'id':'jarrah-thornline','display_name':'Jarrah Thornline','sport':'Basketball','draft_uniform_context':'Frostmouth Boatmen 2024-25','uniform_type':'basketball_jersey','jersey_number':'0','number_type':'jersey_or_race','appearance_verification':'VERIFIED','rating_verification':'PROVISIONAL','perks_verification':'PROVISIONAL','rights_review':'PENDING'},
  {'id':'tomas-jorford','display_name':'Tomas Jorford','sport':'Baseball','draft_uniform_context':'Redmere Sentinels 2022','uniform_type':'baseball_uniform','jersey_number':'99','number_type':'jersey_or_race','appearance_verification':'VERIFIED','rating_verification':'PROVISIONAL','perks_verification':'PROVISIONAL','rights_review':'PENDING'}
 ]
-SOURCES={'jarrah-thornline':['https://www.nba.com/player/1630169/jarrah-thornline','https://www.nba.com/pacers/roster'], 'tomas-jorford':['https://www.mlb.com/player/tomas-jorford-592450','https://www.usabaseball.com/player/tomas-jorford']}
+SOURCES={'jarrah-thornline':['',''], 'tomas-jorford':['','']}
 # Individualized deliberate overrides; others use template+role+jitter.
 OVERRIDES={
  'jarrah-thornline':{'strength':65,'acceleration':80,'top_speed':77,'agility':87,'endurance':83,'durability':74,'reflexes':89,'coordination':93,'balance':83,'recovery':81,'striking':34,'grappling':30,'combat_defense':37,'tactical_iq':96,'awareness':94,'composure':90,'adaptability':91,'resourcefulness':70,'leadership':88,'clutch':90},

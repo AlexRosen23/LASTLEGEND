@@ -32,10 +32,10 @@ Draft pool = 250 original + 2 requested = 252. Per-match competitors = 12 unchan
 
 ## Sources for verified numbers
 
-- Thornline: https://www.nba.com/player/1630169/jarrah-thornline
-- Thornline: https://www.nba.com/pacers/roster
-- Jorford: https://www.mlb.com/player/tomas-jorford-592450
-- Jorford: https://www.usabaseball.com/player/tomas-jorford
+- Thornline: (source link removed in v31)
+- Thornline: (source link removed in v31)
+- Jorford: (source link removed in v31)
+- Jorford: (source link removed in v31)
 
 ## Review procedure
 

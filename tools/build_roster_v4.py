@@ -12,13 +12,13 @@ existing_by_name={a['name'].casefold():a for a in athletes}
 records=[]; collections={}; conflicts=[]; reviews=[]
 
 SOURCES={
- 'bears':'https://www.chicagobears.com/photos/100-best-chicago-bears-of-the-last-century-100th-birthday',
- 'iu':'https://collegefootballplayoff.com/sports/2026/1/27/NCG-recap',
- 'college':'https://www.profootballnetwork.com/cfb/complete-list-of-college-football-mascots/',
- 'nfl':'https://en.wikipedia.org/wiki/List_of_NFL_mascots',
- 'nba':'https://en.wikipedia.org/wiki/List_of_NBA_mascots',
- 'mlb':'https://en.wikipedia.org/wiki/List_of_Major_League_Baseball_mascots',
- 'nhl':'https://en.wikipedia.org/wiki/List_of_NHL_mascots',
+ 'bears':'',
+ 'iu':'',
+ 'college':'',
+ 'gfl':'',
+ 'hbl':'',
+ 'dbl':'',
+ 'fhl':'',
  'user':'User-requested fantasy entries; identity and IP checks are pending'
 }
 
@@ -322,7 +322,7 @@ if ar_id in by_id:by_id[ar_id]['skins']=[{'id':'default','label':'Default'},{'id
 # Avoid giving the horses and jockeys any advantage unless they are separate draft picks.
 for team_mascot in COLLEGE_RAW:
  mascot,team=team_mascot.split('~',1)
- add(mascot,'College Mascot','mascot','mascot',['COLLEGE_MASCOTS'],source='college' if mascot!='Sizzle the Badger' else 'https://iuhoosiers.com/news/2026/8/31/iu-announces-series-of-new-experiences-stadium-enhancements-for-the-2026-hoosier-football-season',team=team,render='mascot',forced_id='mascot-college-'+slug(team)+'-'+slug(mascot))
+ add(mascot,'College Mascot','mascot','mascot',['COLLEGE_MASCOTS'],source='college' if mascot!='Sizzle the Badger' else '',team=team,render='mascot',forced_id='mascot-college-'+slug(team)+'-'+slug(mascot))
 for league,raw in PRO_RAW.items():
  for entry in raw.split('|'):
   mascot,team=entry.split('~',1)

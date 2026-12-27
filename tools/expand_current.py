@@ -99,8 +99,8 @@ def create(sp,name,role,team,src):
  perk={'id':key,'athlete_id':sid,'name':f'{name.split()[-1]}: {perk_name}','trigger':trigger,'bonus':bonus,'target_stat':stat,'stamina_cost':3 if bonus<=7 else 6,'activation_limit':'once_per_encounter' if trigger in ('open_sprint','first_contact','contact_defense','contested_supply','urban_evasion','group_coordination','under_pressure') else 'once_per_match','source':'gameplay_design_provisional','description':f'Fictional sport-inspired ability: {trigger.replace("_"," ")} confers +{bonus} {stat} bonus at stamina cost.','validated_against_athlete_biography':False}
  a_list.append(a);perks.append(perk)
 
-nba_source='https://www.nba.com/news/2026-27-international-players-opening-night'
-nfl_source='https://www.profootballnetwork.com/nfl-hq/depth-charts'
+nba_source=''
+nfl_source=''
 for n in chosen_nba:create('Basketball',n, 'point_guard' if n in ('Teodor Dalson','Malcolm Kelett','Ambrose Selby','Nico Cressmore','Ardell Morby','Farah Oakden','Soren Fenham') else 'center' if n in ('Soren Kirkmore','Landry Rosham','Juno Selmont','Griffin Corrbrook','Cassius Veyvale','Emeric Belden','Eamon Lindmere','Greer Drathorpe','Leander Ulmwell') else 'wing', '2026–27 HBL',nba_source)
 for t,n,r in chosen_nfl:create('American Football',n,r,t,nfl_source)
 assert len(a_list)==700 and len(perks)==700
