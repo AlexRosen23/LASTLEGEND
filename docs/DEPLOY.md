@@ -17,7 +17,7 @@ site kept rejecting every roster snapshot until the same file was committed to `
 | `data/roster_v4.json` (read by the Identity Lab) | `main` | `deploy-pages.yml` | Same |
 | `.nojekyll` | created if missing | `deploy-pages.yml` | Same |
 | `data/active_rosters_v24.json` (current NBA/NFL/MLB/NHL team rosters) | ESPN's public feed, captured in CI | [`roster-sync-v24.yml`](../.github/workflows/roster-sync-v24.yml) | Daily schedule, manual run, or a push to `main` that changes the sync code; committed only if the data changed |
-| `preview-v8/` … `preview-v30/` | historical review builds, kept only on `gh-pages` | nobody (frozen) | Never changed by either workflow |
+| `preview-v8/` … `preview-v30/` | historical review builds; removed from `gh-pages` on 2026-12-27 (they had hand-tuned real-person looks; they stay in its history) | nobody | Never changed by either workflow |
 
 Nothing else on `main` (tests, tools, docs, the Python engine, `data/` except `roster_v4.json`) is published.
 

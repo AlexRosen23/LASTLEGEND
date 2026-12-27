@@ -31,115 +31,115 @@ IU_EXTRA="""Andrew Turvy|Alberto Mendoza|Lee Beebe Jr.|Davion Chandler|LeBron Bo
 
 # College list: verified school+mascot pairings; exactly 100 distinct programs.
 COLLEGE_RAW="""
-Mule~Army Black Knights
-Norm the Niner~Charlotte 49ers
-PeeDee the Pirate~East Carolina Pirates
-Owlsley the Owl~Florida Atlantic Owls
-Pouncer~Memphis Tigers
-Bill the Goat~Navy Midshipmen
-Scrappy~North Texas Mean Green
-Sammy the Owl~Rice Owls
-Rocky D. Bull~South Florida Bulls
-Hooter the Owl~Temple Owls
-Riptide the Pelican~Tulane Green Wave
-Captain Cane~Tulsa Golden Hurricane
-Blaze the Dragon~UAB Blazers
-Rowdy the Roadrunner~UTSA Roadrunners
-Baldwin the Eagle~Boston College Eagles
-Oski~California Golden Bears
-The Tiger~Clemson Tigers
-The Blue Devil~Duke Blue Devils
-Renegade~Florida State Seminoles
-Buzz~Georgia Tech Yellow Jackets
-Cardinal Bird~Louisville Cardinals
-Sebastian the Ibis~Miami Hurricanes
-Mr. Wuf~NC State Wolfpack
-Rameses~North Carolina Tar Heels
-Roc the Panther~Pittsburgh Panthers
-Peruna~SMU Mustangs
-Stanford Tree~Stanford Cardinal
-Otto the Orange~Syracuse Orange
-The Cavalier~Virginia Cavaliers
-Hokie Bird~Virginia Tech Hokies
-Demon Deacon~Wake Forest Demon Deacons
-Wilbur the Wildcat~Arizona Wildcats
-Sparky the Sun Devil~Arizona State Sun Devils
-Bruiser~Baylor Bears
-The Bearcat~Cincinnati Bearcats
-Ralphie the Buffalo~Colorado Buffaloes
-Shasta~Houston Cougars
-Cy~Iowa State Cyclones
-Big Jay~Kansas Jayhawks
-Willie the Wildcat~Kansas State Wildcats
-Pistol Pete~Oklahoma State Cowboys
-Super Frog~TCU Horned Frogs
-Raider Red~Texas Tech Red Raiders
-Knightro~UCF Knights
-Swoop~Utah Utes
-Mountaineer~West Virginia Mountaineers
-Hoosier the Bison~Indiana Hoosiers
-Herky the Hawk~Iowa Hawkeyes
-Testudo~Maryland Terrapins
-Biff the Wolverine~Michigan Wolverines
-Sparty~Michigan State Spartans
-Goldy Gopher~Minnesota Gophers
-Herbie Husker~Nebraska Cornhuskers
-Willie the Wildcat~Northwestern Wildcats
-Brutus the Buckeye~Ohio State Buckeyes
-The Oregon Duck~Oregon Ducks
-Nittany Lion~Penn State Nittany Lions
-Boilermaker Special~Purdue Boilermakers
-Scarlet Knight~Rutgers Scarlet Knights
-Joe Bruin~UCLA Bruins
-Traveler~USC Trojans
-Harry the Husky~Washington Huskies
-Bucky the Badger~Wisconsin Badgers
-Roary the Panther~FIU Panthers
-Cocky the Gamecock~Jacksonville State Gamecocks
-Scrappy~Kennesaw State Owls
-Sparky~Liberty Flames
-Tech~Louisiana Tech Bulldogs
-Lightning~Middle Tennessee Blue Raiders
-Pistol Pete~New Mexico State Aggies
-Sammy Bearkat~Sam Houston Bearkats
-Paydirt Pete~UTEP Miners
-Big Red~WKU Hilltoppers
-YoUDee~Delaware Blue Hens
-Boomer the Bear~Missouri State Bears
-Leprechaun~Notre Dame Fighting Irish
-Jonathan the Husky~UConn Huskies
-Zippy~Akron Zips
-Charlie Cardinal~Ball State Cardinals
-Freddie Falcon~Bowling Green Falcons
-Victor E. Bull~Buffalo Bulls
-Flying C~Central Michigan Chippewas
-Swoop~Eastern Michigan Eagles
-The Golden Eagle~Kent State Golden Flashes
-Swoop~Miami (OH) RedHawks
-Mission~Northern Illinois Huskies
-Rufus~Ohio Bobcats
-Rocky~Toledo Rockets
-Buster Bronco~Western Michigan Broncos
-Sam the Minuteman~UMass Minutemen
-Big Al~Alabama Crimson Tide
-Aubie the Tiger~Auburn Tigers
-Uga~Georgia Bulldogs
-Bevo~Texas Longhorns
-Boomer and Sooner~Oklahoma Sooners
-Smokey~Tennessee Volunteers
-Mike the Tiger~LSU Tigers
-Reveille~Texas A&M Aggies
-Albert the Alligator~Florida Gators
-Bully~Mississippi State Bulldogs
+Yodel the Shark~Army Black Knights
+Honk the Wombat~Charlotte 49ers
+Yodel the Toad~East Carolina Pirates
+Gizmo the Narwhal~Florida Atlantic Owls
+Flint the Moose~Memphis Tigers
+Bolt the Sloth~Navy Midshipmen
+Jinx the Gator~North Texas Mean Green
+Whirl the Crow~Rice Owls
+Yodel the Stag~South Florida Bulls
+Juniper the Narwhal~Temple Owls
+Waffle the Puffin~Tulane Green Wave
+Honk the Raccoon~Tulsa Golden Hurricane
+Gizmo the Crow~UAB Blazers
+Mango the Dragon~UTSA Roadrunners
+Gizmo the Comet~Boston College Eagles
+Biscuit the Robot~California Golden Bears
+Waffle the Narwhal~Clemson Tigers
+Ziggy the Bison~Duke Blue Devils
+Zap the Otter~Florida State Seminoles
+Cobble the Dragon~Georgia Tech Yellow Jackets
+Knuckles the Puffin~Louisville Cardinals
+Moxie the Hawk~Miami Hurricanes
+Gusto the Badger~NC State Wolfpack
+Waffle the Comet~North Carolina Tar Heels
+Jinx the Ram~Pittsburgh Panthers
+Rumble the Wombat~SMU Mustangs
+Lumen the Goat~Stanford Cardinal
+Bolt the Shark~Syracuse Orange
+Moxie the Toad~Virginia Cavaliers
+Gizmo the Goat~Virginia Tech Hokies
+Juniper the Toad~Wake Forest Demon Deacons
+Fizz the Fox~Arizona Wildcats
+Kip the Raccoon~Arizona State Sun Devils
+Nugget the Shark~Baylor Bears
+Cobble the Toad~Cincinnati Bearcats
+Nugget the Ferret~Colorado Buffaloes
+Flint the Robot~Houston Cougars
+Tumble the Crow~Iowa State Cyclones
+Doodle the Wombat~Kansas Jayhawks
+Tumble the Comet~Kansas State Wildcats
+Bramble the Dragon~Oklahoma State Cowboys
+Juniper the Moose~TCU Horned Frogs
+Sprocket the Bison~Texas Tech Red Raiders
+Echo the Goat~UCF Knights
+Tumble the Shark~Utah Utes
+Biscuit the Hawk~West Virginia Mountaineers
+Sizzle the Badger~Indiana Hoosiers
+Sizzle the Robot~Iowa Hawkeyes
+Gusto the Shark~Maryland Terrapins
+Cobble the Goat~Michigan Wolverines
+Echo the Otter~Michigan State Spartans
+Gizmo the Raccoon~Minnesota Gophers
+Rumble the Shark~Nebraska Cornhuskers
+Tumble the Comet~Northwestern Wildcats
+Whirl the Llama~Ohio State Buckeyes
+Ziggy the Puffin~Oregon Ducks
+Dizzy the Pelican~Penn State Nittany Lions
+Bramble the Pelican~Purdue Boilermakers
+Tumble the Bison~Rutgers Scarlet Knights
+Gusto the Fox~UCLA Bruins
+Bramble the Narwhal~USC Trojans
+Yodel the Gator~Washington Huskies
+Lumen the Hawk~Wisconsin Badgers
+Fizz the Ferret~FIU Panthers
+Kip the Badger~Jacksonville State Gamecocks
+Jinx the Gator~Kennesaw State Owls
+Yodel the Otter~Liberty Flames
+Cobble the Bison~Louisiana Tech Bulldogs
+Flint the Raccoon~Middle Tennessee Blue Raiders
+Bramble the Dragon~New Mexico State Aggies
+Ziggy the Ram~Sam Houston Bearkats
+Lumen the Shark~UTEP Miners
+Honk the Hawk~WKU Hilltoppers
+Dizzy the Shark~Delaware Blue Hens
+Zap the Stag~Missouri State Bears
+Kip the Yak~Notre Dame Fighting Irish
+Moxie the Panda~UConn Huskies
+Thimble the Ferret~Akron Zips
+Flint the Wombat~Ball State Cardinals
+Juniper the Stag~Bowling Green Falcons
+Bramble the Raccoon~Buffalo Bulls
+Mango the Crow~Central Michigan Chippewas
+Tumble the Shark~Eastern Michigan Eagles
+Pebble the Stag~Kent State Golden Flashes
+Tumble the Shark~Miami (OH) RedHawks
+Hopper the Walrus~Northern Illinois Huskies
+Moxie the Raccoon~Ohio Bobcats
+Pebble the Moose~Toledo Rockets
+Juniper the Otter~Western Michigan Broncos
+Jinx the Ferret~UMass Minutemen
+Honk the Panda~Alabama Crimson Tide
+Mango the Hawk~Auburn Tigers
+Quirk the Moose~Georgia Bulldogs
+Biscuit the Pelican~Texas Longhorns
+Cinder the Otter~Oklahoma Sooners
+Quirk the Wombat~Tennessee Volunteers
+Fizz the Narwhal~LSU Tigers
+Tumble the Goat~Texas A&M Aggies
+Honk the Badger~Florida Gators
+Gizmo the Robot~Mississippi State Bulldogs
 """.strip().splitlines()
 assert len(COLLEGE_RAW)==100,len(COLLEGE_RAW)
 
 # Each current mascot is represented by its named identity and team. We do not invent characters for teams without official mascots.
 PRO_RAW={
-'NFL':"""Big Red~Arizona Cardinals|Freddie Falcon~Atlanta Falcons|Poe~Baltimore Ravens|Edgar~Baltimore Ravens|Allen~Baltimore Ravens|Billy Buffalo~Buffalo Bills|Sir Purr~Carolina Panthers|Staley Da Bear~Chicago Bears|Who Dey~Cincinnati Bengals|Chomps~Cleveland Browns|Brownie the Elf~Cleveland Browns|Rowdy~Dallas Cowboys|Miles~Denver Broncos|Thunder~Denver Broncos|Roary~Detroit Lions|Toro~Houston Texans|Blue~Indianapolis Colts|Jaxson de Ville~Jacksonville Jaguars|K. C. Wolf~Kansas City Chiefs|Raider Rusher~Las Vegas Raiders|Rampage~Los Angeles Rams|T. D.~Miami Dolphins|Viktor~Minnesota Vikings|Pat Patriot~New England Patriots|Gumbo~New Orleans Saints|Sir Saint~New Orleans Saints|Swoop~Philadelphia Eagles|Steely McBeam~Pittsburgh Steelers|Sourdough Sam~San Francisco 49ers|Blitz~Seattle Seahawks|Boom~Seattle Seahawks|Taima~Seattle Seahawks|Captain Fear~Tampa Bay Buccaneers|T-Rac~Tennessee Titans|Major Tuddy~Washington Commanders|Air Swoop~Philadelphia Eagles""",
-'NBA':"""Harry the Hawk~Atlanta Hawks|Lucky the Leprechaun~Boston Celtics|Hugo the Hornet~Charlotte Hornets|Super Hugo~Charlotte Hornets|Benny the Bull~Chicago Bulls|Mini Benny~Chicago Bulls|Big Ben~Chicago Bulls|Moondog~Cleveland Cavaliers|Sir CC~Cleveland Cavaliers|Champ~Dallas Mavericks|Mavs Man~Dallas Mavericks|Rocky the Mountain Lion~Denver Nuggets|Hooper~Detroit Pistons|Clutch the Bear~Houston Rockets|Boomer~Indiana Pacers|Mini Boomer~Indiana Pacers|Chuck the Condor~Los Angeles Clippers|Grizz~Memphis Grizzlies|Burnie~Miami Heat|Bango~Milwaukee Bucks|Crunch the Wolf~Minnesota Timberwolves|Pierre the Pelican~New Orleans Pelicans|Rumble the Bison~Oklahoma City Thunder|Stuff the Magic Dragon~Orlando Magic|Franklin the Dog~Philadelphia 76ers|The Gorilla~Phoenix Suns|Blaze the Trail Cat~Portland Trail Blazers|Slamson the Lion~Sacramento Kings|The Coyote~San Antonio Spurs|The Raptor~Toronto Raptors|Jazz Bear~Utah Jazz|G-Wiz~Washington Wizards|Benji~Chicago Bulls|Mama Betty~Chicago Bulls|Inflatabulls~Chicago Bulls|Mini Hooper~Detroit Pistons|Mini Clutch~Houston Rockets|Bango Jr.~Milwaukee Bucks|Lil Bear~Utah Jazz|Douglas Fur~Portland Trail Blazers|G-Man~Washington Wizards""",
-'MLB':"""Baxter the Bobcat~Arizona Diamondbacks|D-backs Luchador~Arizona Diamondbacks|Blooper~Atlanta Braves|The Oriole Bird~Baltimore Orioles|Wally the Green Monster~Boston Red Sox|Tessie the Green Monster~Boston Red Sox|Clark the Cub~Chicago Cubs|Southpaw~Chicago White Sox|Slider~Cleveland Guardians|Dinger~Colorado Rockies|PAWS~Detroit Tigers|Orbit~Houston Astros|Sluggerrr~Kansas City Royals|Billy the Marlin~Miami Marlins|Bernie Brewer~Milwaukee Brewers|The Racing Sausages~Milwaukee Brewers|T. C. Bear~Minnesota Twins|Mr. Met~New York Mets|Mrs. Met~New York Mets|Stomper~Athletics|Phillie Phanatic~Philadelphia Phillies|Pirate Parrot~Pittsburgh Pirates|The Pierogis~Pittsburgh Pirates|Swinging Friar~San Diego Padres|Lou Seal~San Francisco Giants|Mariner Moose~Seattle Mariners|Fredbird~St. Louis Cardinals|Raymond~Tampa Bay Rays|Rangers Captain~Texas Rangers|Ace~Toronto Blue Jays|Screech~Washington Nationals|The Racing Presidents~Washington Nationals|Mr. Red~Cincinnati Reds|Rosie Red~Cincinnati Reds|Barrelman~Milwaukee Brewers|DJ Kitty~Tampa Bay Rays|Gapper~Cincinnati Reds|Junior~Toronto Blue Jays|Mr. Redlegs~Cincinnati Reds|Phoebe Phanatic~Philadelphia Phillies|Phred~Philadelphia Phillies|Rally Squirrel~St. Louis Cardinals|The Salmon Run~Seattle Mariners|Stinger~Tampa Bay Rays|5-Borough Mascot Race~New York Mets""",
-'NHL':"""Wild Wing~Anaheim Ducks|Blades~Boston Bruins|Sabretooth~Buffalo Sabres|Harvey the Hound~Calgary Flames|Stormy the Ice Hog~Carolina Hurricanes|Tommy Hawk~Chicago Blackhawks|Bernie~Colorado Avalanche|Stinger~Columbus Blue Jackets|Victor E. Green~Dallas Stars|Al the Octopus~Detroit Red Wings|Hunter~Edmonton Oilers|Stanley C. Panther~Florida Panthers|Viktor E. Rat~Florida Panthers|Bailey~Los Angeles Kings|Nordy~Minnesota Wild|Youppi!~Montreal Canadiens|Gnash~Nashville Predators|NJ Devil~New Jersey Devils|Sparky the Dragon~New York Islanders|Spartacat~Ottawa Senators|Gritty~Philadelphia Flyers|Iceburgh~Pittsburgh Penguins|S.J. Sharkie~San Jose Sharks|Buoy~Seattle Kraken|Louie~St. Louis Blues|Thunderbug~Tampa Bay Lightning|Carlton the Bear~Toronto Maple Leafs|Tusky~Utah Mammoth|Fin~Vancouver Canucks|Chance~Vegas Golden Knights|Slapshot~Washington Capitals|Mick E. Moose~Winnipeg Jets|Caroline~Carolina Hurricanes|Lil Bern~Colorado Avalanche|METAL!~Montreal Canadiens|Benny~Winnipeg Jets"""
+'NFL':"""Honk the Hawk~Arizona Cardinals|Juniper the Stag~Atlanta Falcons|Zest the Yak~Baltimore Ravens|Tumble the Otter~Baltimore Ravens|Rascal the Puffin~Baltimore Ravens|Rascal the Otter~Buffalo Bills|Bolt the Bison~Carolina Panthers|Gusto the Hawk~Chicago Bears|Mango the Fox~Cincinnati Bengals|Pebble the Owl~Cleveland Browns|Cinder the Ferret~Cleveland Browns|Dizzy the Owl~Dallas Cowboys|Waffle the Ferret~Denver Broncos|Rascal the Wombat~Denver Broncos|Kip the Fox~Detroit Lions|Sprocket the Shark~Houston Texans|Mango the Robot~Indianapolis Colts|Pebble the Crow~Jacksonville Jaguars|Biscuit the Narwhal~Kansas City Chiefs|Rascal the Hawk~Las Vegas Raiders|Waffle the Crow~Los Angeles Rams|Ziggy the Badger~Miami Dolphins|Flint the Bison~Minnesota Vikings|Bramble the Ferret~New England Patriots|Whirl the Robot~New Orleans Saints|Zap the Llama~New Orleans Saints|Tumble the Shark~Philadelphia Eagles|Cobble the Fox~Pittsburgh Steelers|Dizzy the Puffin~San Francisco 49ers|Bramble the Shark~Seattle Seahawks|Waffle the Pelican~Seattle Seahawks|Waffle the Bison~Seattle Seahawks|Whirl the Toad~Tampa Bay Buccaneers|Nugget the Ram~Tennessee Titans|Knuckles the Crow~Washington Commanders|Hopper the Yak~Philadelphia Eagles""",
+'NBA':"""Loopy the Yak~Atlanta Hawks|Gusto the Sloth~Boston Celtics|Bramble the Badger~Charlotte Hornets|Rascal the Narwhal~Charlotte Hornets|Zest the Owl~Chicago Bulls|Knuckles the Bison~Chicago Bulls|Lumen the Yak~Chicago Bulls|Tumble the Sloth~Cleveland Cavaliers|Biscuit the Puffin~Cleveland Cavaliers|Scoot the Owl~Dallas Mavericks|Loopy the Panda~Dallas Mavericks|Pebble the Narwhal~Denver Nuggets|Zap the Bison~Detroit Pistons|Noodle the Fox~Houston Rockets|Hopper the Shark~Indiana Pacers|Scoot the Otter~Indiana Pacers|Honk the Comet~Los Angeles Clippers|Honk the Yak~Memphis Grizzlies|Knuckles the Hawk~Miami Heat|Biscuit the Bison~Milwaukee Bucks|Gusto the Toad~Minnesota Timberwolves|Zest the Moose~New Orleans Pelicans|Fizz the Goat~Oklahoma City Thunder|Gusto the Stag~Orlando Magic|Pebble the Yak~Philadelphia 76ers|Noodle the Robot~Phoenix Suns|Scoot the Pelican~Portland Trail Blazers|Hopper the Sloth~Sacramento Kings|Noodle the Pelican~San Antonio Spurs|Juniper the Bison~Toronto Raptors|Bramble the Robot~Utah Jazz|Sizzle the Narwhal~Washington Wizards|Lumen the Toad~Chicago Bulls|Doodle the Narwhal~Chicago Bulls|Noodle the Walrus~Chicago Bulls|Bolt the Stag~Detroit Pistons|Nugget the Owl~Houston Rockets|Noodle the Moose~Milwaukee Bucks|Waffle the Shark~Utah Jazz|Whirl the Hawk~Portland Trail Blazers|Gizmo the Otter~Washington Wizards""",
+'MLB':"""Kip the Moose~Arizona Diamondbacks|Rascal the Sloth~Arizona Diamondbacks|Ziggy the Otter~Atlanta Braves|Kip the Otter~Baltimore Orioles|Zap the Crow~Boston Red Sox|Dizzy the Bison~Boston Red Sox|Pip the Ferret~Chicago Cubs|Juniper the Llama~Chicago White Sox|Biscuit the Panda~Cleveland Guardians|Bolt the Toad~Colorado Rockies|Thimble the Crow~Detroit Tigers|Quirk the Puffin~Houston Astros|Cobble the Shark~Kansas City Royals|Quirk the Raccoon~Miami Marlins|Cinder the Toad~Milwaukee Brewers|Pip the Stag~Milwaukee Brewers|Noodle the Bison~Minnesota Twins|Cobble the Moose~New York Mets|Echo the Hawk~New York Mets|Yodel the Robot~Athletics|Hopper the Ram~Philadelphia Phillies|Quirk the Hawk~Pittsburgh Pirates|Juniper the Comet~Pittsburgh Pirates|Sizzle the Fox~San Diego Padres|Cobble the Badger~San Francisco Giants|Yodel the Comet~Seattle Mariners|Knuckles the Ferret~St. Louis Cardinals|Gizmo the Moose~Tampa Bay Rays|Knuckles the Owl~Texas Rangers|Ziggy the Stag~Toronto Blue Jays|Doodle the Robot~Washington Nationals|Thimble the Walrus~Washington Nationals|Moxie the Llama~Cincinnati Reds|Yodel the Pelican~Cincinnati Reds|Pebble the Llama~Milwaukee Brewers|Gusto the Ferret~Tampa Bay Rays|Tumble the Ferret~Cincinnati Reds|Cobble the Wombat~Toronto Blue Jays|Rascal the Comet~Cincinnati Reds|Sprocket the Panda~Philadelphia Phillies|Hopper the Ferret~Philadelphia Phillies|Echo the Panda~St. Louis Cardinals|Scoot the Comet~Seattle Mariners|Sprocket the Ferret~Tampa Bay Rays|Biscuit the Sloth~New York Mets""",
+'NHL':"""Whirl the Fox~Anaheim Ducks|Mango the Raccoon~Boston Bruins|Thimble the Moose~Buffalo Sabres|Quirk the Otter~Calgary Flames|Loopy the Owl~Carolina Hurricanes|Sizzle the Goat~Chicago Blackhawks|Dizzy the Llama~Colorado Avalanche|Sprocket the Ferret~Columbus Blue Jackets|Sizzle the Yak~Dallas Stars|Rumble the Pelican~Detroit Red Wings|Echo the Badger~Edmonton Oilers|Loopy the Wombat~Florida Panthers|Scoot the Sloth~Florida Panthers|Mango the Shark~Los Angeles Kings|Tumble the Gator~Minnesota Wild|Bolt the Moose~Montreal Canadiens|Zest the Ferret~Nashville Predators|Rumble the Dragon~New Jersey Devils|Lumen the Otter~New York Islanders|Sizzle the Owl~Ottawa Senators|Moxie the Robot~Philadelphia Flyers|Pip the Narwhal~Pittsburgh Penguins|Ziggy the Llama~San Jose Sharks|Sizzle the Pelican~Seattle Kraken|Flint the Hawk~St. Louis Blues|Yodel the Panda~Tampa Bay Lightning|Whirl the Dragon~Toronto Maple Leafs|Tumble the Moose~Utah Mammoth|Flint the Panda~Vancouver Canucks|Zest the Hawk~Vegas Golden Knights|Fizz the Toad~Washington Capitals|Pip the Moose~Winnipeg Jets|Noodle the Ferret~Carolina Hurricanes|Dizzy the Goat~Colorado Avalanche|Lumen the Pelican~Montreal Canadiens|Zap the Ferret~Winnipeg Jets"""
 }
 # Special requests. Format: name, category, role, identity type, optional character grouping.
 SPECIAL="""
@@ -157,24 +157,24 @@ T.J. McConnell~athlete~guard~human
 Lance Stephenson~athlete~guard~human
 Bobby Knight~coach~coach~human
 Ron Artest~athlete~wing~human
-Chad Powers~fictional~quarterback~human
+Saoirse Morstead~fictional~quarterback~human
 Brian Scalabrine~athlete~forward~human
-Lightning McQueen~fictional~racecar~vehicle
+Quillon Hollinman~fictional~racecar~vehicle
 Eddie Hall~athlete~strongman~human
-Shamu~animal~orca~aquatic
-Doc Hudson~fictional~racecar~vehicle
-Paul Blart~fictional~mall_cop~human
-Thad Castle~fictional~linebacker~human
-Paul Crewe~fictional~quarterback~human
-Kenny Powers~fictional~baseball_pitcher~human
+Hopper the Otter~animal~orca~aquatic
+Evander Norster~fictional~racecar~vehicle
+Una Grimstead~fictional~mall_cop~human
+Seren Kirkton~fictional~linebacker~human
+Dario Faldale~fictional~quarterback~human
+Lyra Ingleridge~fictional~baseball_pitcher~human
 Carson Walton~unverified~unknown~human
-Deacon Moss~fictional~football_player~human
-Ricky Vaughn~fictional~baseball_pitcher~human
-Ricky Bobby~fictional~race_driver~human
-Jackie Moon~fictional~basketball_player~human
+Cerys Wickholt~fictional~football_player~human
+Magnus Tresby~fictional~baseball_pitcher~human
+Rhea Quillett~fictional~race_driver~human
+Reid Wickby~fictional~basketball_player~human
 Jaden Newman~athlete~guard~human
-Vontae Mack~fictional~linebacker~human
-Bo Callahan~fictional~quarterback~human
+Florian Hollinster~fictional~linebacker~human
+Arlo Stanmore~fictional~quarterback~human
 Joey Chestnut~athlete~competitive_eater~human
 Rudy Gillespie~unverified~unknown~human
 Mike Katic~athlete~lineman~human
@@ -199,22 +199,22 @@ Boomer Esiason (Current)~athlete~quarterback~human
 Damien Woody~athlete~lineman~human
 Anthony Richardson~athlete~quarterback~human
 Amari Skolnik~athlete~track~human
-Vinny Chase~fictional~actor~human
-Turtle (Entourage)~fictional~actor~human
-Drama (Entourage)~fictional~actor~human
-E (Entourage)~fictional~actor~human
-Ari Gold~fictional~agent~human
-Tony Soprano~fictional~mob_boss~human
-Jon Snow~fictional~knight~human
-Arya Stark~fictional~knight~human
-The Night King~fictional~fantasy_magic~undead
-Hodor~fictional~gentle_giant~human
-Tyrion Lannister~fictional~strategist~human
-Batman~fictional~superhero~human
-Superman~fictional~superhero~human
-Homelander~fictional~superhero~human
-Billy Butcher~fictional~antihero~human
-A-Train (The Boys)~fictional~super_speedster~human
+Brooks Ellingmore~fictional~actor~human
+Mateo Quenline~fictional~actor~human
+Landry Norden~fictional~actor~human
+Ulric Quillner~fictional~actor~human
+Cillian Zellbrook~fictional~agent~human
+Anders Zellow~fictional~mob_boss~human
+Thaddeus Kelfield~fictional~knight~human
+Jasper Hartford~fictional~knight~human
+Hagen Garston~fictional~fantasy_magic~undead
+Joaquin Norvale~fictional~gentle_giant~human
+Jory Norner~fictional~strategist~human
+Dashiell Galeson~fictional~superhero~human
+Keira Quening~fictional~superhero~human
+Ren Weshurst~fictional~superhero~human
+Santi Eskwood~fictional~antihero~human
+Brooks Yarlow~fictional~super_speedster~human
 Dominik Szoboszlai~athlete~soccer_midfielder~human
 Dustin Brown (Tennis)~athlete~tennis~human
 Learner Tien~athlete~tennis~human
@@ -314,15 +314,15 @@ for suffix in ('prime','current'):
     else:
         for k in ['tactical_iq','leadership','composure']:a['ratings'][k]=min(96,a['ratings'][k]+9)
 # Shamu competes with a fictional movable water tank as separate game equipment, not an actual animal welfare claim.
-by_id['shamu']['required_equipment']=['fictional_portable_tank']
-by_id['shamu']['tank_portable']=True
+by_id['hopper-the-otter']['required_equipment']=['fictional_portable_tank']
+by_id['hopper-the-otter']['tank_portable']=True
 # Anthony Richardson alternate skin is NOT a separate athlete slot and carries no special gameplay perk.
 ar_id='anthony-richardson';
 if ar_id in by_id:by_id[ar_id]['skins']=[{'id':'default','label':'Default'},{'id':'alt-green','label':'Anthony Richardson with Weed','description':'Fictional humorous costume only; identical abilities and ratings.'}]
 # Avoid giving the horses and jockeys any advantage unless they are separate draft picks.
 for team_mascot in COLLEGE_RAW:
  mascot,team=team_mascot.split('~',1)
- add(mascot,'College Mascot','mascot','mascot',['COLLEGE_MASCOTS'],source='college' if mascot!='Hoosier the Bison' else 'https://iuhoosiers.com/news/2026/8/31/iu-announces-series-of-new-experiences-stadium-enhancements-for-the-2026-hoosier-football-season',team=team,render='mascot',forced_id='mascot-college-'+slug(team)+'-'+slug(mascot))
+ add(mascot,'College Mascot','mascot','mascot',['COLLEGE_MASCOTS'],source='college' if mascot!='Sizzle the Badger' else 'https://iuhoosiers.com/news/2026/8/31/iu-announces-series-of-new-experiences-stadium-enhancements-for-the-2026-hoosier-football-season',team=team,render='mascot',forced_id='mascot-college-'+slug(team)+'-'+slug(mascot))
 for league,raw in PRO_RAW.items():
  for entry in raw.split('|'):
   mascot,team=entry.split('~',1)

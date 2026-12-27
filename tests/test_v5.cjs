@@ -9,10 +9,11 @@ const opts=get('opts'),Sim=get('Simulation'),look=get('appearanceFor'),figure=ge
 opts.athletes=athletes;opts.profiles=new Map(athletes.map(a=>[a.id,a]));opts.perks=perks;
 const lebron=opts.profiles.get('lebron-james'),trey=opts.profiles.get('trey-mcbride');
 assert(lebron&&trey);
-assert.equal(look(lebron).number,23);assert.equal(look(lebron).beard,'full');assert.equal(look(lebron).skin,'#6a3925');
-assert.equal(look(trey).number,85);assert.equal(look(trey).primary,'#a71930');assert(look(trey).helmet);
-assert(figure(lebron,{large:true}).includes('23'));
-assert(figure(trey,{large:true}).includes('85'));
+// No hand-tuned looks of real people: every look is generated from the id.
+assert.equal(look(lebron).number,lebron.number);assert(!('source' in look(lebron)));assert.deepEqual(look(lebron),look(lebron));
+assert.equal(look(trey).number,trey.number);assert(look(trey).primary);assert(look(trey).helmet);
+assert(figure(lebron,{large:true}).includes('<svg'));
+assert(figure(trey,{large:true}).includes('<svg'));
 assert(figure(trey,{large:true}).includes('face') || figure(trey,{large:true}).includes('M10 -23'));
 let visualVariants=new Set(athletes.filter(a=>(a.render_type||'human')==='human').slice(0,200).map(a=>{const v=look(a);return [v.skin,v.hair,v.beard,v.primary].join('|')}));
 assert(visualVariants.size>160);

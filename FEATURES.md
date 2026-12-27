@@ -8,7 +8,7 @@ LAST LEGEND is a free browser game. Athletes, team mascots and other characters 
 - **Status:** Working and public, live on GitHub Pages · **Version:** the feature modules are named V2 to V30 · **`main`:** `297d283` (2026-11-15)
 - **Last updated:** 2026-11-15, written from the code, README, docs and tests.
 
-> **Fictional game data.** The roster uses real names, but every rating, personality trait, ability and encounter is game design, not a claim about a real person. Mascot and character depictions are provisional interpretations, not licensed likenesses. The project is not affiliated with any league, team or athlete.
+> **Not affiliated with or endorsed by any league, team or player. Names and stats are used for reference.** Real athletes' names with game-design ratings; no photos, likenesses, logos or marks; team mascots and film or TV characters have invented names. Free, with no ads or sales tied to athletes.
 
 **Status words** (a feature with no status word is live):
 
@@ -33,7 +33,7 @@ LAST LEGEND is a free browser game. Athletes, team mascots and other characters 
 | Tests (counted from source) | 24 Node scripts, 4 Python unit-test files (37 test functions), 9 Playwright browser tests |
 | Merged PRs | 30 merged, 1 closed (31 total, #1 to #31) |
 | CI | 3 GitHub Actions workflows (tests, daily roster sync, manual deploy) |
-| License | none; all rights reserved |
+| License | all rights reserved (LICENSE) |
 
 ## Contents
 

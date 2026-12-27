@@ -10,10 +10,7 @@
 'use strict';
 const root=document;const $=id=>root.getElementById(id);
 const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const FEATURED={
- 'lebron-james':{name:'LeBron James',skin:'#6a3925',hair:'#171315',beard:true,kit:'#722f43',trim:'#e2ad54',number:'23',kind:'human',note:'Artist-directed Cavaliers-era styling; #23 supported by official NBA player profile.',source:'https://www.nba.com/lakers/team/player-pages/lebron-james-2544'},
- 'trey-mcbride':{name:'Trey McBride',skin:'#ecc7a8',hair:'#543d2c',beard:false,kit:'#a71930',trim:'#ffffff',number:'85',helmet:true,faceguard:true,kind:'human',note:'Cardinals #85 supported by official team roster; face details are illustrative.',source:'https://www.azcardinals.com/team/players-roster/'}
-};
+const FEATURED={}; /* no hand-tuned looks of real people */
 const palette=['#457b89','#a86a35','#7353a2','#33846d','#a13d59','#a5884b','#4175a8','#8f604a'];
 const tones=['#b88764','#d8ad8c','#84624e','#e3b897','#a27b61','#bc9072'];
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return h>>>0}

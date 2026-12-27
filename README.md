@@ -28,9 +28,10 @@ replays recorded frames, so presentation can never change a result. Everything r
 
 **[Play LAST LEGEND](https://alexrosen23.github.io/LASTLEGEND/)** (GitHub Pages)
 
-> **Fictional game data.** The roster uses real names, but every rating, personality trait, ability and
-> encounter is game design, not a claim about a real person. Mascot and character depictions are provisional
-> interpretations, not licensed likenesses. The project is not affiliated with any league, team or athlete.
+> **Not affiliated with or endorsed by any league, team or player. Names and stats are used for reference.** The roster uses real athletes' names, but every rating, personality trait, ability and
+> encounter is game design, not a claim about a real person. The game uses no athlete photos or likenesses and
+> no team or league logos or marks: every look is generated, and team mascots and film or TV characters have
+> invented names. LAST LEGEND is free, with no ads or sales tied to any athlete.
 
 ## At a glance
 
@@ -40,7 +41,7 @@ replays recorded frames, so presentation can never change a result. Everything r
 | **Stack** | Vanilla JavaScript, HTML, CSS and SVG (one static page plus 29 feature modules); Python 3.12 for the reference engine, roster tooling and browser tests (Playwright); Node 22+ for the feature tests; GitHub Actions and GitHub Pages |
 | **Run it** | Open the [live site](https://alexrosen23.github.io/LASTLEGEND/), or `./scripts/serve` in the repo root and open http://127.0.0.1:8000 |
 | **Verified** | 2026-11-09 against `main` at `8b4641c`; live site and roster fix re-checked 2026-11-10 against `main` at `d501d53`, whose game files (`index.html`, `identity-lab.html`, `ui/`, `data/roster_v4.json`) are byte-identical to the deployed `gh-pages` branch (`650ec6c`). |
-| **License** | No license file; all rights reserved. |
+| **License** | All rights reserved ([LICENSE](LICENSE)). |
 
 ## Why this exists
 
@@ -464,4 +465,4 @@ configuration.
   [website productization](docs/WEBSITE_PRODUCTIZATION_ROADMAP.md)
 - **Constellation world:** "The Gauntlet" (`proj:last-legend`) in the owner's Constellation, a private 3D
   dashboard of the owner's projects (separate private repository; attached in `AlexRosen23/constellation#111`).
-- **License:** no license file; all rights reserved.
+- **License:** all rights reserved; see [LICENSE](LICENSE).
